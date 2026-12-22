@@ -11,6 +11,7 @@ export type InterviewQuestion = {
   mostAsked: boolean;
   prompt: string;
   answer: string;
+  example?: string;
 };
 
 export default function InterviewQuestions({ questions, compact = false }: {
@@ -36,6 +37,7 @@ export default function InterviewQuestions({ questions, compact = false }: {
       {visible.map(question => <details key={question.id}>
         <summary><span>{question.prompt}</span><small data-difficulty={question.difficulty}>{question.difficulty}</small></summary>
         <p>{question.answer}</p>
+        {question.example && <p><strong>Example:</strong> {question.example}</p>}
       </details>)}
     </div>
   </section>;

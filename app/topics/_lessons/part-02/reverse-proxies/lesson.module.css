@@ -1,0 +1,4 @@
+.code { margin: 18px 0 20px; padding: var(--home-card-pad); overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: #101323; color: #e2dcff; font: 13px/1.65 var(--mono); }
+.code code { white-space: pre; }
+
+.resourceLinks { grid-template-columns: minmax(0, 1fr); }

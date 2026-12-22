@@ -1,0 +1,23 @@
+.network { position: relative; padding: 18px clamp(12px, 2.8vw, 28px) 22px; background: #101426; border-block: 1px solid var(--line); }
+.canvas { position: relative; height: 300px; }
+.station { position: absolute; display: grid; justify-items: center; gap: 7px; width: 24%; transform: translate(-50%, -9px); text-align: center; color: var(--copy); font-size: clamp(10px, 1.5vw, 12px); line-height: 1.3; overflow-wrap: anywhere; z-index: 1; }
+.station:nth-of-type(2) { left: 10%; top: 50%; }.station:nth-of-type(3) { left: 35%; top: 50%; }
+.station:nth-of-type(4) { left: 78%; top: 14%; }.station:nth-of-type(5) { left: 78%; top: 46%; }.station:nth-of-type(6) { left: 78%; top: 78%; }
+.node { width: 19px; height: 19px; border-radius: 50%; border: 1px solid #727aa3; background: #242846; }
+.station[data-active] { color: var(--signal); }.station[data-active] .node { border-color: var(--signal); background: #21514f; box-shadow: 0 0 14px #78edde39; }
+.tracks { position: absolute; inset: 0; pointer-events: none; }
+.tracks span { position: absolute; border-top: 1px dashed #62688e; left: 10%; top: 50%; width: 25%; }
+.tracks span:nth-child(2) { left: 35%; width: 21%; }
+.tracks span:nth-child(3) { left: 56%; top: 14%; height: 64%; border: 0; border-left: 1px dashed #62688e; }
+.tracks span:nth-child(4) { left: 56%; top: 14%; width: 22%; }
+.tracks span:nth-child(5) { left: 56%; top: 46%; width: 22%; }
+.tracks span:nth-child(6) { left: 56%; top: 78%; width: 22%; }
+.packet { position: absolute; left: var(--x3); top: var(--y3); width: 9px; height: 9px; margin: -4.5px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 10px var(--signal); z-index: 2; pointer-events: none; }
+.note { display: block; margin: 16px auto 0; max-width: 60ch; text-align: center; color: var(--copy); font: 11px/1.4 var(--font); }
+@media (prefers-reduced-motion: no-preference) {
+  .direct { animation: direct .8s ease-out both; }
+  .branched { animation: branched 1.2s linear both; }
+  @keyframes direct { from { left: var(--x0); top: var(--y0); } to { left: var(--x3); top: var(--y3); } }
+  @keyframes branched { 0% { left: var(--x0); top: var(--y0); } 33.33% { left: var(--x1); top: var(--y1); } 66.66% { left: var(--x2); top: var(--y2); } 100% { left: var(--x3); top: var(--y3); } }
+}
+@media (max-width: 540px) { .canvas { height: 270px; } .station { width: 26%; } }

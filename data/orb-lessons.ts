@@ -58,8 +58,24 @@ export const loadBalancingOrbLesson = {
   ],
 } as const;
 
+export const dnsOrbLesson = {
+  id: "dns-architecture",
+  title: "DNS Architecture",
+  welcome: "Follow a DNS lookup from the client to an authoritative answer. Choose a question or ask your own.",
+  starters: ["How does a DNS lookup work?", "What happens when a DNS answer is cached?", "What is the difference between NXDOMAIN and a timeout?", "How does a CNAME work?", "How do DNS record changes reach clients?", "What is the difference between DNSSEC and encrypted DNS?"],
+} as const;
+
+export const reverseProxyOrbLesson = {
+  id: "reverse-proxies",
+  title: "Reverse Proxies",
+  welcome: "Follow a request through a reverse proxy, or ask about routing, caching, and trusted headers.",
+  starters: ["What is a reverse proxy?", "How does path-based routing work?", "How does a proxy cache work?", "What happens when a backend fails?", "How should forwarded headers be trusted?", "What does TLS termination mean?"],
+} as const;
+
 export const orbLessons = {
   [internetOrbLesson.id]: internetOrbLesson,
+  [dnsOrbLesson.id]: dnsOrbLesson,
+  [reverseProxyOrbLesson.id]: reverseProxyOrbLesson,
   [clientServerOrbLesson.id]: clientServerOrbLesson,
   [loadBalancingOrbLesson.id]: loadBalancingOrbLesson,
 } as const;

@@ -79,11 +79,13 @@
   top: 100px;
   max-height: calc(100dvh - 116px);
   overflow: auto;
+  scrollbar-width: none;
   padding: 4px 4px 4px 12px;
   border-left: 1px solid var(--line);
   color: var(--copy);
   font-size: 13px;
 }
+.sidebar nav::-webkit-scrollbar { display: none; }
 .sidebar h2 { margin: 0 0 6px 9px; font-size: 14px; font-weight: 650; color: white; }
 .contentsLinks { display: grid; gap: 3px; padding: 4px; }
 .contentsLinks a { border: 1px solid transparent; border-radius: 7px; padding: 5px 8px; line-height: 1.45; }

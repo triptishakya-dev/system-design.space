@@ -71,6 +71,7 @@
 .outcomes li { display: flex; gap: 12px; align-items: baseline; }
 .outcomes li span { color: #9adbdc; }
 .tableWrap,.code { margin-top: 18px; overflow: hidden; }
+
 .tableWrap { overflow-x: auto; }
 .tableWrap table { width: 100%; min-width: 480px; border-collapse: collapse; font-size: 14px; text-align: left; }
 .tableWrap td,.tableWrap th { padding: 12px 14px; border-bottom: 1px solid #36364d; vertical-align: top; }
@@ -146,3 +147,50 @@
 
 .note { border-left-color: #ac91e1; }
 .warning { border-left-color: #e8b774; }
+
+.topicExample {
+  margin: 20px 0; padding: var(--home-card-pad); border-radius: var(--home-radius);
+  background: var(--home-card-surface); box-shadow: var(--home-card-shadow);
+}
+.topicExample figcaption { color: #c8b8ff; font: 600 12px/1.5 var(--mono); }
+.exampleFlows { display: grid; gap: 10px; margin-top: 16px; }
+.exampleFlow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exampleStepGroup { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.exampleStep { padding: 8px 11px; border: 1px solid #655b8d; border-radius: 8px; background: #221f38; color: var(--home-ink); font: 500 13px/1.4 var(--font); overflow-wrap: anywhere; }
+.exampleArrow { color: #bcabff; font-size: 18px; }
+.topicExample p { margin-top: 16px; font-size: 14px; }
+
+.exampleStep[data-active="true"] { border-color: #cbb5ff; background: #423460; box-shadow: 0 0 0 2px #b19af560; }
+.topicExample .walkthroughStatus { margin-top: 16px; color: var(--home-copy); font: 12px/1.5 var(--mono); }
+.walkthroughControls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.walkthroughControls button { min-height: 44px; padding: 8px 16px; border: 1px solid #76659d; border-radius: 999px; background: #302542; color: var(--home-ink); font: 550 14px/1.4 var(--font); cursor: pointer; }
+.walkthroughControls button:hover:not(:disabled) { background: #493a62; }
+.walkthroughControls button:disabled { opacity: .45; cursor: not-allowed; }
+.walkthroughControls button:focus-visible { outline: 3px solid var(--home-focus); outline-offset: 3px; }
+
+.simulator { margin: 20px 0; padding: var(--home-card-pad); border-radius: var(--home-radius); background: var(--home-card-surface); box-shadow: var(--home-card-shadow); }
+.simulator figcaption { color: #c8b8ff; font: 600 13px/1.5 var(--mono); }
+.simulator p { font-size: 14px; }
+.simulatorGraphic { display: block; width: 100%; height: auto; margin: 16px 0 4px; overflow: visible; }
+.simulatorLine { fill: none; stroke: #655b8d; stroke-width: 2; }
+.simulatorBox { fill: #142537; stroke: #557793; stroke-width: 1.5; }
+.simulatorBalancer { fill: #302542; stroke: #bca2ef; stroke-width: 1.5; }
+.simulatorSelected { stroke: #8ce2d6; stroke-width: 3; }
+.simulatorOffline { fill: #302137; stroke: #bc7888; }
+.simulatorTitle { fill: #f3efff; font: 600 15px var(--font); }
+.simulatorSub { fill: #bcb8d2; font: 12px var(--font); }
+.requestPacket { fill: none; stroke: #8ce2d6; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 5 95; stroke-dashoffset: 100; animation: packet-travel 700ms linear forwards; }
+.requestBackend { opacity: 0; animation: packet-travel 700ms 700ms linear forwards; }
+@keyframes packet-travel { 0% { stroke-dashoffset: 100; opacity: 1; } 99% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+.simulator .simulatorStatus { color: var(--home-ink); }
+@media (prefers-reduced-motion: reduce) { .requestPacket { animation: none; opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .exampleStepGroup[data-active="true"] .exampleArrow { animation: arrow-arrive 450ms ease-out; }
+  @keyframes arrow-arrive { from { opacity: 0; transform: translateX(-9px); } to { opacity: 1; transform: translateX(0); } }
+}
+
+/* Keep subsection headings and quiz controls comfortably separated. */
+.lessonArticle section > h3 { margin: 24px 0 8px; }
+.quiz details { margin-top: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.quiz summary { padding: 12px 14px; cursor: pointer; }
+.lessonArticle .quiz details p { margin: 0; padding: 0 18px 14px; }

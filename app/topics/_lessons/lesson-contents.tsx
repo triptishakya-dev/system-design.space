@@ -58,15 +58,27 @@ export default function LessonContents({ sections }: {
     function revealActiveLink() {
       const row = links.current;
       const active = row?.querySelector('[aria-current="location"]');
-      if (!row || !active || row.scrollWidth <= row.clientWidth) return;
+      if (!row || !active) return;
 
-      const track = row.getBoundingClientRect();
       const link = active.getBoundingClientRect();
       const inset = 4;
-      if (link.left < track.left + inset) {
-        row.scrollLeft += link.left - track.left - inset;
-      } else if (link.right > track.right - inset) {
-        row.scrollLeft += link.right - track.right + inset;
+      if (row.scrollWidth > row.clientWidth) {
+        const track = row.getBoundingClientRect();
+        if (link.left < track.left + inset) {
+          row.scrollLeft += link.left - track.left - inset;
+        } else if (link.right > track.right - inset) {
+          row.scrollLeft += link.right - track.right + inset;
+        }
+      }
+
+      const nav = row.parentElement;
+      if (nav && nav.scrollHeight > nav.clientHeight) {
+        const track = nav.getBoundingClientRect();
+        if (link.top < track.top + inset) {
+          nav.scrollTop += link.top - track.top - inset;
+        } else if (link.bottom > track.bottom - inset) {
+          nav.scrollTop += link.bottom - track.bottom + inset;
+        }
       }
     }
     revealActiveLink();

@@ -1,5 +1,5 @@
 import { site } from "@/data/site";
-import { clientServerOrbLesson, internetOrbLesson, loadBalancingOrbLesson, orbLessons, type OrbLesson } from "@/data/orb-lessons";
+import { clientServerOrbLesson, dnsOrbLesson, internetOrbLesson, reverseProxyOrbLesson, loadBalancingOrbLesson, orbLessons, type OrbLesson } from "@/data/orb-lessons";
 
 const MAX_MESSAGE_LENGTH = 1_200;
 const MAX_ASSISTANT_MESSAGE_LENGTH = 6_000;
@@ -213,13 +213,36 @@ function loadBalancingLessonReply(question: string) {
     "In this Load Balancing preview, I can trace a request in the diagram, compare Layer 4 and Layer 7, or explain routing algorithms, health checks, and failover. Choose a suggested question or name a balancing decision you want to explore.";
 }
 
+function dnsLessonReply(question: string) {
+  const q = question.toLowerCase();
+  if (/dnssec|encrypted|https|tls/.test(q)) return "DNSSEC lets a validating resolver verify signed DNS data through a chain of trust. DNS over HTTPS or TLS encrypts the connection to the resolver; it does not itself validate DNSSEC or hide queries from that resolver.";
+  if (/nxdomain|timeout|fail|missing/.test(q)) return "NXDOMAIN says the queried name does not exist. A timeout means an answer did not arrive in time; an existing name without the requested type can return NODATA. Try the Name not found and Resolver timeout scenarios.";
+  if (/cname|alias/.test(q)) return "A CNAME makes one name an alias for another name. The resolver follows the alias and obtains the target's requested record, using cached information or further queries as needed.";
+  if (/cache|ttl|change/.test(q)) return "A resolver can reuse a fresh cached answer until its remaining TTL expires. A record change does not erase existing caches; try Cached answer, Expired TTL, and Record change in the journey.";
+  return "A client asks a recursive resolver for a name and record type. On a cache miss, the resolver can follow referrals from root to TLD to the domain's authoritative server, then return and cache the answer. Try the lookup journey above.";
+}
+
+function reverseProxyLessonReply(question: string) {
+  const q = question.toLowerCase();
+  if (/forwarded|client ip|headers|trust/.test(q)) return "Forwarding headers can carry the original client address or scheme, but applications should trust them only from configured proxy hops. A directly exposed proxy can overwrite untrusted client-supplied values; a proxy chain needs an explicit trust policy.";
+  if (/cache/.test(q)) return "A proxy can reuse a fresh matching cached response or forward a miss to the backend. Respect cache keys, freshness, authorization, and cookies; do not share personalized responses between users.";
+  if (/tls|https|encrypt/.test(q)) return "TLS termination ends the client TLS connection at the proxy. The connection to the backend is a separate hop and needs its own TLS configuration and certificate validation if it must be encrypted.";
+  if (/fail|error|timeout|retry/.test(q)) return "When an upstream fails, behavior depends on the configured health checks, timeouts, and retry policy. Retry only when the operation is safe to retry, and limit retry attempts to avoid adding load.";
+  if (/path|host|rout/.test(q)) return "An HTTP reverse proxy can choose an upstream using configured host or path rules. For example, /api can route to an API service and /images to a separate image service; define a default and verify path rewriting.";
+  return "A reverse proxy receives client requests on behalf of backend services and forwards them according to configured rules. Try the request journey to explore routing, caching, TLS, failures, WebSockets, and rate limits.";
+}
+
 const lessonReplies: Record<OrbLesson, (question: string) => string> = {
+  [reverseProxyOrbLesson.id]: reverseProxyLessonReply,
+  [dnsOrbLesson.id]: dnsLessonReply,
   [internetOrbLesson.id]: internetLessonReply,
   [clientServerOrbLesson.id]: clientServerLessonReply,
   [loadBalancingOrbLesson.id]: loadBalancingLessonReply,
 };
 
 const lessonContexts: Record<OrbLesson, string> = {
+  [reverseProxyOrbLesson.id]: "Keep answers tied to reverse proxy routing, TLS termination and upstream TLS, caching, trusted forwarding headers, WebSockets, and failure handling. The interactive journey uses simplified examples.",
+  [dnsOrbLesson.id]: "Keep answers tied to DNS architecture, DNS records, caching and TTL, delegation, lookup failures, DNSSEC, encrypted DNS, and the lesson's interactive lookup scenarios.",
   [internetOrbLesson.id]: "When relevant, connect your answer to its request journey, DNS scenarios, HTTP/2 and HTTP/3 comparison, or rendering step.",
   [clientServerOrbLesson.id]: "When relevant, use the reading-list app to explain the client, application server, and database roles. Its simulator shows GET /api/reading-list, POST /api/reading-list/items with a book title, a 404 for a missing item, a 422 for a blank title, and a 503 with Retry-After. It also covers HTTP messages, cookies and sessions, caches, stateless servers, scaling, and safe retries.",
   [loadBalancingOrbLesson.id]: "Keep the answer tied to the Load Balancing lesson. It covers Layer 4 and Layer 7, round robin, least connections, consistent hashing, health checks, failover, and connection draining. Its diagram shows client HTTPS traffic arriving at a Layer 7 balancer that forwards requests to healthy app-1 or app-2 and skips app-3 after failed health checks. If a question is unrelated to the lesson, suggest a Load Balancing topic the learner can explore.",
