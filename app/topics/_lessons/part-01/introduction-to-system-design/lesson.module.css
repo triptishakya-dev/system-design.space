@@ -1,0 +1,24 @@
+.decisions { display:flex; flex-wrap:wrap; gap:12px; padding: 0 clamp(12px, 2.8vw, 28px) 18px; }
+.decision { min-width:0; border:0; padding:0; margin:0; }
+.decision legend { color:#c4adfa; font:600 11px/1.5 var(--mono); text-transform:uppercase; letter-spacing:.04em; margin-bottom:6px; }
+.decision div { display:flex; flex-wrap:wrap; gap:6px; }
+.decision button { border:1px solid var(--line); border-radius:7px; background:#191d31; color:#e8e6fa; min-height:38px; padding:7px 10px; cursor:pointer; font-size:13px; }
+.decision button[aria-pressed="true"] { background:#39305e; border-color:#a698f4; color:white; }
+.diagram { padding:18px clamp(12px,2.8vw,28px); background:radial-gradient(ellipse at 50% 25%,#222444,#101426 72%); border-block:1px solid var(--line); }
+.diagramLabel { margin:0 0 14px; color:#b9c0d7; font-size:12px; }
+.nodes { display:flex; align-items:stretch; justify-content:center; gap:6px; flex-wrap:wrap; }
+.nodeGroup { display:flex; align-items:center; gap:6px; }
+.arrow { color:#8a8bad; font-size:18px; }
+.node { cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; width:125px; min-height:125px; padding:12px 8px; text-align:center; color:#e8e6fa; border:1px solid #525777; border-radius:12px; background:#191d32; }
+.node strong { font-size:13px; line-height:1.2; }.node small { color:#b8bdd4; font-size:11px; line-height:1.3; }.node[data-active] { border-color:#78edde; background:#16313b; box-shadow:0 0 20px #78edde21; }.node[data-failed] { border-color:#ff9bae; background:#492333; }.node[aria-pressed="true"] { outline:2px solid #bcb1ff; outline-offset:2px; }
+.symbol { display:grid; place-items:center; width:36px; height:36px; color:#a9f6e9; border:1px solid #527d86; border-radius:10px; background:#203443; font-size:21px; }
+.path,.componentInfo { margin:15px 0 0; padding:10px 12px; border:1px solid #343954; background:#111626; border-radius:8px; color:#d3d7e9; font-size:13px; line-height:1.5; }.path > span { display:block; color:#bcb1ff; text-transform:uppercase; letter-spacing:.06em; font-size:10px; font-weight:700; }.componentInfo strong { color:#78edde; }
+.figure { margin:18px 0; border:1px solid var(--line); background:#121626; border-radius:12px; padding:16px; }.figure figcaption { color:#bcb1ff; font:600 11px/1.5 var(--mono); text-transform:uppercase; letter-spacing:.05em; }.flow { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:10px; }.flow span { border:1px solid #474d6d; border-radius:7px; background:#1c2136; color:#e7e7f4; padding:6px 9px; font-size:13px; }.flow b { color:#78edde; }.figure p { font-size:14px; }
+.tableWrap { overflow-x:auto; margin:16px 0; border:1px solid var(--line); border-radius:10px; }.tableWrap table { border-collapse:collapse; width:100%; min-width:490px; font-size:14px; }.tableWrap th,.tableWrap td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }.tableWrap th { color:#eee9ff; background:#1c2036; }.tableWrap tr:last-child td { border-bottom:0; }
+.quiz details { margin:8px 0; padding:12px 15px; border:1px solid var(--line); border-radius:9px; background:#121626; }.quiz summary { cursor:pointer; color:#f4f2ff; font-weight:600; }.quiz details p { margin-bottom:0; }
+.link { color:#bcb1ff; text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:600px) { .node { width:108px; min-height:112px; }.nodes { justify-content:flex-start; }.arrow { font-size:15px; } }
+.quizCard { min-width:0; margin:14px 0; padding:14px 16px; border:1px solid var(--line); border-radius:10px; background:#121626; }.quizCard legend { padding:0 5px; color:#f4f2ff; font-weight:650; }.quizOptions { display:grid; gap:8px; }.quizOptions label { display:flex; align-items:baseline; gap:9px; color:var(--copy); cursor:pointer; }.quizOptions input { accent-color:#bcb1ff; }.quizCard p { color:var(--copy); margin:12px 0 0; }.quizCard p strong { color:#78edde; }
+
+.pathFlow { display:flex; gap:7px; flex-wrap:wrap; align-items:center; margin-top:5px; }.path .pathPart { color:#d3d7e9; font-size:13px; text-transform:none; letter-spacing:0; font-weight:500; }.pathPart b { color:#78edde; margin-right:7px; }
+@media (prefers-reduced-motion:no-preference) { .pathFlow { animation:reveal-path .45s ease-out; } @keyframes reveal-path { from { opacity:.35; transform:translateX(-5px); } to { opacity:1; transform:translateX(0); } } }
