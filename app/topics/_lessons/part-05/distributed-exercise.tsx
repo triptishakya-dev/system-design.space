@@ -8,7 +8,7 @@ import type { Snapshot } from './distributed-states';
 import type { distributedLessons } from './distributed-data';
 
 type Scenario = (typeof distributedLessons)[string]['scenarios'][number];
-export default function DistributedExercise({ scenarios, snapshots, title = 'Explore the distributed system', showStateHeading = false, showJourneyHistory = false }: { scenarios: Scenario[]; snapshots: Record<string, Snapshot[]>; title?: string; showStateHeading?: boolean; showJourneyHistory?: boolean }) {
+export default function DistributedExercise({ scenarios, snapshots, title = 'Explore the distributed system', showStateHeading = false, showJourneyHistory = false, showScenarioComparison = false }: { scenarios: Scenario[]; snapshots: Record<string, Snapshot[]>; title?: string; showStateHeading?: boolean; showJourneyHistory?: boolean; showScenarioComparison?: boolean }) {
   const [choice, setChoice] = useState(0);
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
@@ -30,8 +30,10 @@ export default function DistributedExercise({ scenarios, snapshots, title = 'Exp
     return () => window.clearTimeout(timer);
   }, [playing, end, index, scenario.steps.length]);
   function goTo(next: number) { setPlaying(false); setIndex(next); }
+  function selectScenario(next: number) { setChoice(next); setSelected(null); setAnswer(null); goTo(0); }
   return <section id="exercise" className={styles.simulator} aria-labelledby="exercise-title">
-    <div className={styles.simHeader}><div><span className={styles.label}>Interactive journey</span><h2 id="exercise-title">{title}</h2><p>Choose a scenario, follow the active interaction, and inspect the illustrative state.</p></div><div className={styles.options}><label>Scenario<select value={choice} onChange={event => { setChoice(Number(event.target.value)); setSelected(null); setAnswer(null); goTo(0); }}>{scenarios.map((item, i) => <option key={item.name} value={i}>{item.name}</option>)}</select></label></div></div>
+    <div className={styles.simHeader}><div><span className={styles.label}>Interactive journey</span><h2 id="exercise-title">{title}</h2><p>Choose a scenario, follow the active interaction, and inspect the illustrative state.</p></div><div className={styles.options}><label>Scenario<select value={choice} onChange={event => selectScenario(Number(event.target.value))}>{scenarios.map((item, i) => <option key={item.name} value={i}>{item.name}</option>)}</select></label></div></div>
+    {showScenarioComparison && <details className={diagram.comparison}><summary>Compare scenario outcomes</summary><p>Compare the result and cost of each illustrative path, then select one to explore its steps.</p><div className={diagram.comparisonGrid}>{scenarios.map((item, i) => <article key={item.name} className={diagram.comparisonCard} data-current={choice === i || undefined}><h3>{item.name}</h3><p><strong>Outcome:</strong> {item.outcome}</p><p><strong>Trade-off:</strong> {item.tradeoff}</p><button type="button" aria-pressed={choice === i} onClick={() => selectScenario(i)}>{choice === i ? 'Selected scenario' : 'Explore scenario'}</button></article>)}</div></details>}
     <ol className={styles.steps} aria-label="Journey steps">{scenario.steps.map((item, i) => <li key={item.title}><button type="button" aria-current={i === index ? 'step' : undefined} onClick={() => goTo(i)}><span>{i + 1}</span> {item.title}</button></li>)}</ol>
     <div className={diagram.network}><p className={diagram.hint}>Highlighted participants are involved in this step. Select one to learn its role.</p>
       <div className={diagram.nodes} role="group" aria-label={`${scenario.name} participants`} style={{'--count': scenario.nodes.length} as React.CSSProperties}>{scenario.nodes.map((item, i) => <button type="button" className={diagram.node} data-active={step.active.includes(i) || undefined} aria-pressed={selected === i} onClick={() => setSelected(selected === i ? null : i)} key={item.name}><strong>{item.name}</strong><small>{step.active.includes(i) ? 'In this step' : 'Select to explore'}</small></button>)}</div>
