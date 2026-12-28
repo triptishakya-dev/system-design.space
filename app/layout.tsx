@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: "./",
     description: `${site.motto} ${site.description}`,
   },
-  twitter: { card: "summary" },
+  twitter: { card: "summary_large_image" },
 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return <html lang="en" data-scroll-behavior="smooth">

@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import { site } from "@/data/site";
 import type { Metadata } from "next";
@@ -8,7 +9,7 @@ import { Shell } from "@/components/site";
 import { ReelsLibrary } from "./reels-library";
 import styles from "./reels.module.css";
 
-export const metadata: Metadata = { title: "Reels" };
+export const metadata: Metadata = pageMetadata({title:'Engineering Reels',description:'Browse short engineering videos about system design, architecture and interview preparation.',path:'/reels'});
 
 export default function ReelsPage() {
   return <Shell>

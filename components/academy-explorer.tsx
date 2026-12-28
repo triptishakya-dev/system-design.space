@@ -24,10 +24,10 @@ const curriculum = parts.map((part, partIndex) => ({
 const topics = curriculum.flatMap(group => group.entries);
 const categories = [{ name: "All topics", count: topics.length }, ...curriculum.map(group => ({ name: group.name, count: group.entries.length }))];
 const popular = [
-  ["Design a URL Shortener", "Build in the playground", "Easy", "/playground"],
-  ["Design a Chat System (WhatsApp)", "Architecture overview", "Hard", "/#whatsapp-architecture"],
-  ["Design a News Feed (Instagram)", "Architecture overview", "Medium", "/#instagram-architecture"],
-  ["Design a Ride-Hailing Service (Uber)", "Architecture overview", "Hard", "/#uber-architecture"],
+  ["Design a URL Shortener", "Explore the case study", "Easy", "/topics/design-a-url-shortener"],
+  ["Design a Chat System (WhatsApp)", "Explore the case study", "Hard", "/topics/design-whatsapp"],
+  ["Design a News Feed (Instagram)", "Explore the case study", "Medium", "/topics/design-instagram"],
+  ["Design a Ride-Hailing Service (Uber)", "Explore the case study", "Hard", "/topics/design-uber"],
 ];
 const learningPaths = [
   ["System Design: Beginner to Advanced", "From the first request to a complete system design.", "6 modules · 6 weeks", "Open learning path", "/learning-paths/beginner-to-advanced"],
@@ -165,9 +165,8 @@ export default function AcademyExplorer(){
               <header className={catalog.groupHead}><h3>{group.name}</h3><span className={catalog.badge} data-level={group.level}>{group.level}</span></header>
               <div className={catalog.topics}>{group.entries.map(topic => (
                 <article className={catalog.topic} key={topic.title} id={topic.title === "Load Balancing" ? "load-balancing" : undefined} tabIndex={topic.title === "Load Balancing" ? -1 : undefined}>
-                  <Link className={catalog.topicRoute} href={`/topics/${topic.slug}`} aria-label={`Open ${topic.title} topic page`} />
                   <span className={catalog.number}>{String(topic.number).padStart(2,"0")}</span>
-                  <h4>{topic.title}</h4><p>{topic.copy}</p>
+                  <h4><Link className={catalog.topicRoute} href={`/topics/${topic.slug}`}>{topic.title}</Link></h4><p>{topic.copy}</p>
                   {topic.title === "Load Balancing" && <Link className={catalog.link} href="/topics/load-balancing">Open lesson <NavSymbol name="arrow"/></Link>}
                 </article>
               ))}</div>

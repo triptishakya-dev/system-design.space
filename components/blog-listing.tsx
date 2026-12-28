@@ -89,7 +89,7 @@ export default function BlogListing() {
       <div className={hero.layout}>
         <div className={hero.copy}><span className={hero.eyebrow}>The {site.name} Journal</span>
           <h1 id="journal-title">Engineering,<br/><em>explained properly.</em></h1>
-          <p>Deep dives, postmortem breakdowns and architecture notes. New essays every Tuesday.</p>
+          <p>Practical articles on databases, caching, distributed systems, and reliable APIs.</p>
           <div className={hero.actions}><a href="#latest">Browse the journal <NavSymbol name="arrow"/></a></div>
           <HeroSocialLinks/>
         </div>

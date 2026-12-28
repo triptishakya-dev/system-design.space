@@ -16,7 +16,7 @@ export default function LoadingTopic() {
           <div className={hero.layout}>
             <div className={hero.copy} role="status">
               <span className={hero.eyebrow}>System Design Academy</span>
-              <h1 id="topic-loading-title">Loading lesson…</h1>
+              <p id="topic-loading-title">Loading lesson…</p>
               <p>Preparing the lesson for you.</p>
             </div>
           </div>

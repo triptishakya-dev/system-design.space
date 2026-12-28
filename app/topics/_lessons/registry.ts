@@ -7,6 +7,8 @@ type TopicLesson = {
 };
 
 const lessons: Partial<Record<TopicSlug, TopicLesson>> = {
+  "multi-tenant-architecture": { description: "Explore tenant isolation, data models, access control, and noisy-neighbor protection.", load: () => import("./part-06/remaining-lesson") },
+  "cost-optimization-and-capacity-planning": { description: "Estimate workload capacity and failure headroom while managing infrastructure cost.", load: () => import("./part-06/remaining-lesson") },
   "design-a-url-shortener": { description: "Explore design a url shortener through an illustrative design, interactive scenarios, and interview questions.", load: () => import("./part-07/case-lesson") },
   "design-whatsapp": { description: "Explore design whatsapp through an illustrative design, interactive scenarios, and interview questions.", load: () => import("./part-07/case-lesson") },
   "design-netflix": { description: "Explore design netflix through an illustrative design, interactive scenarios, and interview questions.", load: () => import("./part-07/case-lesson") },

@@ -1,0 +1,2 @@
+.sources a { color: #cfc3ff; text-decoration: underline; text-underline-offset: .2em; }
+.sources a:focus-visible { outline: 2px solid #cfc3ff; outline-offset: 3px; border-radius: 2px; }

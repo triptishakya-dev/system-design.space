@@ -1,0 +1,4 @@
+.crumbs { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.5rem; color: #c9c6dc; font-size: .875rem; }
+.crumbs a, .prose a { color: #c9b8ff; text-decoration: underline; text-underline-offset: .2em; }
+.crumbs a:focus-visible, .prose a:focus-visible { outline: 2px solid #c9b8ff; outline-offset: 3px; border-radius: 2px; }
+.prose { max-width: 76ch; padding-bottom: 4rem; }

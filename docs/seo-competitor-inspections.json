@@ -1,0 +1,2403 @@
+{
+  "date": "2026-12-28",
+  "method": "One selected source per page, preferring an authoritative or recognizable result. Source retrieval is not endorsement or complete evaluation. visibleTerms are case-insensitive textual signals in the returned page excerpt, possibly including navigation; their presence is not a coverage or quality judgment and absence proves nothing.",
+  "inspections": [
+    {
+      "path": "/",
+      "url": "https://docs.outtalent.com/guides/passing-interviews/system-design-interviews",
+      "title": "Systems design interview guide | Outtalent Docs",
+      "query": "system design interview preparation",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "failure",
+        "replication",
+        "caching",
+        "interview",
+        "consistency",
+        "scalability",
+        "distributed",
+        "throughput",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/academy",
+      "url": "https://www.scaler.com/blog/system-design-syllabus/",
+      "title": "System Design Syllabus: A Complete Guide",
+      "query": "system design course topics",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "performance",
+        "replication",
+        "caching",
+        "interview",
+        "consistency",
+        "scalability",
+        "retry",
+        "distributed",
+        "throughput",
+        "recovery",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/companies",
+      "url": "https://www.compileready.com/",
+      "title": "Compile Ready — AI-Powered Interview Preparation",
+      "query": "software engineering company interview preparation",
+      "status": "retrieved",
+      "visibleTerms": [
+        "trade-off",
+        "architecture",
+        "interview",
+        "scalability",
+        "distributed",
+        "pricing",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/blog",
+      "url": "https://thesystemdesign.in/about-us/",
+      "title": "About Us - The System Design",
+      "query": "system design engineering blog",
+      "status": "retrieved",
+      "visibleTerms": [
+        "trade-off",
+        "requirements",
+        "architecture",
+        "caching",
+        "interview",
+        "consistency",
+        "distributed",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/reels",
+      "url": "https://fuzetek.org/system-design-reels/",
+      "title": "System Design Reels",
+      "query": "system design short videos",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "security",
+        "performance",
+        "caching",
+        "interview",
+        "consistency",
+        "scalability",
+        "distributed",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/playground",
+      "url": "https://www.10xarch.com/",
+      "title": "10×arch",
+      "query": "system design architecture diagram playground",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture"
+      ]
+    },
+    {
+      "path": "/learning-paths",
+      "url": "https://algoroq.io/learning/",
+      "title": "Learning Paths - Algoroq",
+      "query": "system design learning paths",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "caching",
+        "interview",
+        "throughput",
+        "pricing",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/learning-paths/beginner-to-advanced",
+      "url": "https://codemia.io/system-design-roadmap",
+      "title": "System Design Roadmap: What to Learn, in Order | Codemia",
+      "query": "system design learning roadmap for beginners",
+      "status": "unavailable",
+      "visibleTerms": []
+    },
+    {
+      "path": "/editorial",
+      "url": "https://hoteldesigns.net/new-structure-at-space-and-hotel-designs/",
+      "title": "New structure at SPACE and Hotel Designs • Hotel Designs",
+      "query": "system design space editorial team",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "performance",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/introduction-to-system-design",
+      "url": "https://www.chatwhole.com/learn/system-design/01-introduction-to-system-design/",
+      "title": "ChatWhole Learn — Free Programming & Data Science Tutorials",
+      "query": "introduction to system design explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "interview",
+        "consistency",
+        "isolation",
+        "scalability",
+        "retry",
+        "distributed",
+        "recovery",
+        "pricing",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/how-the-internet-works",
+      "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
+      "title": "How does the Internet work? | Learning Center",
+      "query": "how the internet works explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "security",
+        "performance",
+        "distributed",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/client-server-architecture",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+      "title": "Client-server overview - Learn web development | MDN",
+      "query": "client server architecture request response example frontend backend",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "security",
+        "performance",
+        "caching",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/application-architecture",
+      "url": "https://digital-skills-jobs.europa.eu/en/learning-space/learning-content/modern-web-application-architecture-explained",
+      "title": "Modern Web Application Architecture Explained | Digital Skills and Jobs Platform",
+      "query": "application architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "security",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/networking-fundamentals",
+      "url": "https://oxford.edu.eu/training/networking-fundamentals/1/?lang=en",
+      "title": "Unit 1: How Networks Communicate — Networking Fundamentals",
+      "query": "computer networking fundamentals TCP IP OSI model ports sockets",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "security",
+        "privacy",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/api-fundamentals",
+      "url": "https://aws.amazon.com/what-is/api/",
+      "title": "What is an API? - Application Programming Interfaces Explained - AWS",
+      "query": "api fundamentals explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "pricing",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/database-fundamentals",
+      "url": "https://skill-maps.com/domains/database-administrator/database-fundamentals",
+      "title": "Database Administrator: 01 - Database Fundamentals",
+      "query": "database fundamentals explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "security",
+        "replication",
+        "recovery",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/data-storage-fundamentals",
+      "url": "https://www.ibm.com/think/topics/data-storage",
+      "title": "What Is Data Storage? | IBM",
+      "query": "data storage fundamentals explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "scalability",
+        "distributed",
+        "throughput",
+        "recovery",
+        "pricing",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/performance-fundamentals",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/non-functional-requirements/performance/",
+      "title": "Performance - Engineering Fundamentals Playbook",
+      "query": "performance fundamentals explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "consistency",
+        "scalability",
+        "distributed",
+        "throughput",
+        "recovery",
+        "code",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/scalability-fundamentals",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/non-functional-requirements/scalability/",
+      "title": "Scalability - Engineering Fundamentals Playbook",
+      "query": "scalability fundamentals explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "security",
+        "performance",
+        "caching",
+        "scalability",
+        "distributed",
+        "recovery",
+        "code",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/reliability-and-availability",
+      "url": "https://www.atlassian.com/incident-management/kpis/reliability-vs-availability",
+      "title": "Reliability vs. Availability: Key System Metrics | Atlassian",
+      "query": "reliability and availability explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "failure",
+        "security",
+        "recovery",
+        "pricing",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/system-design-workflow",
+      "url": "https://www.oflox.com/blog/what-is-system-design-in-software-engineering/",
+      "title": "What Is System Design in Software Engineering? A-to-Z Guide!",
+      "query": "system design workflow explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "interview",
+        "isolation",
+        "scalability",
+        "retry",
+        "distributed",
+        "recovery",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/dns-architecture",
+      "url": "https://learn.microsoft.com/windows-server/networking/dns/dns-architecture?WT.mc_id=studentamb_165290",
+      "title": "DNS Architecture in Windows Server | Microsoft Learn",
+      "query": "dns architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "distributed",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/load-balancing",
+      "url": "https://aws.amazon.com/what-is/load-balancing/",
+      "title": "What is Load Balancing? - Load Balancing Algorithm Explained - AWS",
+      "query": "load balancing architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "scalability",
+        "distributed",
+        "throughput",
+        "recovery",
+        "pricing",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/reverse-proxies",
+      "url": "https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/?utm_source=pocket_mylist",
+      "title": "What Is A Reverse Proxy? | Proxy Servers Explained",
+      "query": "reverse proxies architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "security",
+        "performance",
+        "caching",
+        "distributed",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/caching-fundamentals",
+      "url": "https://learn.microsoft.com/en-sg/azure/architecture/best-practices/caching",
+      "title": "Caching Guidance - Azure Architecture Center | Microsoft Learn",
+      "query": "caching fundamentals architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "consistency",
+        "isolation",
+        "scalability",
+        "retry",
+        "distributed",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/redis-architecture",
+      "url": "https://redis.io/tutorials/what-is-redis/",
+      "title": "What is Redis? In-memory database, cache, and message broker",
+      "query": "redis architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "performance",
+        "caching",
+        "consistency",
+        "scalability",
+        "distributed",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/cdn-architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/cdn",
+      "title": "CDN guidance - Azure Architecture Center | Microsoft Learn",
+      "query": "cdn architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "caching",
+        "distributed",
+        "code"
+      ]
+    },
+    {
+      "path": "/topics/database-indexing",
+      "url": "https://livebook.manning.com/learn/concepts/tensor-indexing--language-feature/grokking-software-architecture",
+      "title": "Indexing in Grokking Software Architecture · liveBook",
+      "query": "database indexing architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "performance",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/database-replication",
+      "url": "https://aws.amazon.com/what-is/data-replication/",
+      "title": "What is Data Replication? - Data Replication Explained - AWS",
+      "query": "database replication architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "consistency",
+        "distributed",
+        "recovery",
+        "pricing",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/database-partitioning",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/partition-data",
+      "title": "Data partitioning recommendations for reliability - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "query": "database partitioning sharding hash range key strategies",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "consistency",
+        "isolation",
+        "scalability",
+        "distributed",
+        "throughput",
+        "recovery",
+        "pricing",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/database-transactions",
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems",
+      "title": "8.3 Relational Database Management Systems - Introduction to Computer Science | OpenStax",
+      "query": "database transaction ACID isolation levels examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "security",
+        "performance",
+        "consistency",
+        "isolation",
+        "recovery",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/message-queues",
+      "url": "https://www.ibm.com/think/topics/message-queues",
+      "title": "What Is a Message Queue? | IBM",
+      "query": "message queues architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "failure",
+        "security",
+        "performance",
+        "distributed",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/event-driven-architecture",
+      "url": "https://www.ibm.com/think/topics/event-driven-architecture",
+      "title": "What Is Event-Driven Architecture? | IBM",
+      "query": "event-driven architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "consistency",
+        "scalability",
+        "scheduling",
+        "retry",
+        "distributed",
+        "throughput",
+        "recovery",
+        "pricing",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/object-storage",
+      "url": "https://cloud.google.com/learn/what-is-object-storage",
+      "title": "What is Object Storage? Use cases & benefits | Google Cloud",
+      "query": "object storage architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "caching",
+        "scalability",
+        "recovery",
+        "pricing",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/rate-limiting",
+      "url": "https://learn.microsoft.com/en-us/Azure/architecture/patterns/rate-limiting-pattern",
+      "title": "Rate Limiting Pattern - Azure Architecture Center | Microsoft Learn",
+      "query": "rate limiting architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "retry",
+        "distributed",
+        "throughput",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/api-gateways",
+      "url": "https://www.ibm.com/think/topics/api-gateway?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+      "title": "What Is an API Gateway? | IBM",
+      "query": "api gateways architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "caching",
+        "consistency",
+        "scalability",
+        "distributed",
+        "throughput",
+        "pricing",
+        "code",
+        "query",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/object-oriented-programming",
+      "url": "https://www.state-machine.com/oop?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "Object-Oriented Programming",
+      "query": "object-oriented programming low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "performance",
+        "code"
+      ]
+    },
+    {
+      "path": "/topics/solid-principles",
+      "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/design-principles",
+      "title": "Design Principles | Hello Interview Low Level Design",
+      "query": "solid principles low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "security",
+        "interview",
+        "pricing",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/uml-diagrams",
+      "url": "https://learn.danishraza.dev/low-level-design/diagrams",
+      "title": "Low-Level Design Diagrams | Learn with Danish",
+      "query": "uml diagrams low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "caching",
+        "interview",
+        "pricing",
+        "code"
+      ]
+    },
+    {
+      "path": "/topics/creational-design-patterns",
+      "url": "https://www.prismhld.com/low-level-design-patterns",
+      "title": "Design Patterns for Low-Level Design (LLD) | PRISM",
+      "query": "creational design patterns low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "interview",
+        "pricing",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/structural-design-patterns",
+      "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/patterns",
+      "title": "Design Patterns | Hello Interview Low Level Design",
+      "query": "structural design patterns low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "security",
+        "caching",
+        "interview",
+        "consistency",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/behavioral-design-patterns",
+      "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/patterns",
+      "title": "Design Patterns | Hello Interview Low Level Design",
+      "query": "behavioral design patterns low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "security",
+        "caching",
+        "interview",
+        "consistency",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/dependency-injection",
+      "url": "https://docs.spring.io/spring-framework/reference/7.0/core/beans/dependencies/factory-collaborators.html",
+      "title": "Dependency Injection :: Spring Framework",
+      "query": "dependency injection constructor injection inversion of control examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "security",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/repository-pattern",
+      "url": "https://www.cosmicpython.com/book/chapter_02_repository",
+      "title": "Repository Pattern",
+      "query": "repository pattern low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "architecture",
+        "consistency",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/clean-architecture",
+      "url": "https://levelup.gitconnected.com/understand-the-theory-behind-clean-architecture-4d4b4e9bfcb3",
+      "title": "Understand the Theory behind Clean Architecture | by Teddy Morin | Level Up Coding",
+      "query": "clean architecture low level design examples",
+      "status": "unavailable",
+      "visibleTerms": []
+    },
+    {
+      "path": "/topics/domain-driven-design",
+      "url": "https://speakerdeck.com/ivanpaulovich/domain-driven-design",
+      "title": "Domain-Driven Design - Speaker Deck",
+      "query": "domain-driven design low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "security",
+        "consistency",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/concurrency-fundamentals",
+      "url": "https://www.hellointerview.com/learn/low-level-design/concurrency/intro?dslateid=cmlz3dswl018d3cad1onzd8au&dslateposition=1",
+      "title": "Introduction to Concurrency | Hello Interview Low Level Design",
+      "query": "concurrency fundamentals low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "failure",
+        "interview",
+        "isolation",
+        "scheduling",
+        "throughput",
+        "pricing",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/lld-interview-practice",
+      "url": "https://www.hellointerview.com/practice/low-level-design",
+      "title": "Low Level Design Guided Practice",
+      "query": "lld interview practice low level design examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "security",
+        "interview",
+        "pricing",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/hld-fundamentals",
+      "url": "https://taukhir.github.io/shopverse-docs/architecture/hld-lld/HLD-FUNDAMENTALS/",
+      "title": "HLD Fundamentals | Backend Engineering Knowledge Base",
+      "query": "hld fundamentals architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "interview",
+        "consistency",
+        "isolation",
+        "retry",
+        "distributed",
+        "throughput",
+        "recovery",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/monolithic-architecture",
+      "url": "https://www.ibm.com/think/topics/monolithic-architecture",
+      "title": "What is Monolithic Architecture? | IBM",
+      "query": "monolithic architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "latency",
+        "security",
+        "caching",
+        "scalability",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/microservices-architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/",
+      "title": "Microservices Architecture Style - Azure Architecture Center | Microsoft Learn",
+      "query": "microservices architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "consistency",
+        "isolation",
+        "scalability",
+        "distributed",
+        "code",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/service-communication",
+      "url": "https://learn.microsoft.com/azure/architecture/microservices/design/interservice-communication",
+      "title": "Interservice communication in microservices - Azure Architecture Center | Microsoft Learn",
+      "query": "microservices synchronous asynchronous communication rest grpc messaging",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "isolation",
+        "retry",
+        "distributed",
+        "throughput",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/service-discovery",
+      "url": "https://developer.hashicorp.com/consul/docs/use-case/service-discovery?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "Service Discovery Explained | Consul | HashiCorp Developer",
+      "query": "service discovery architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "security",
+        "scalability",
+        "code",
+        "query",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/api-design-at-scale",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/design/api-design",
+      "title": "API Design - Azure Architecture Center | Microsoft Learn",
+      "query": "API design versioning pagination idempotency backward compatibility",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "caching",
+        "consistency",
+        "scalability",
+        "distributed",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/database-architecture",
+      "url": "https://redis.io/glossary/database-architecture/",
+      "title": "Database Architecture",
+      "query": "database architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "performance",
+        "replication",
+        "caching",
+        "consistency",
+        "isolation",
+        "scalability",
+        "distributed",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-caching",
+      "url": "https://redis.io/blog/cache-layer-architecture-guide/",
+      "title": "Cache Layer Architecture: A Practical Guide to Speed & Scale",
+      "query": "distributed caching architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "trade-off",
+        "architecture",
+        "latency",
+        "failure",
+        "performance",
+        "replication",
+        "caching",
+        "consistency",
+        "scalability",
+        "distributed",
+        "throughput",
+        "recovery",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/data-consistency",
+      "url": "https://atlan.com/data-consistency-101/?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "Data Consistency Explained: Guide for 2024",
+      "query": "data consistency architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "failure",
+        "security",
+        "consistency",
+        "distributed",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/cap-theorem",
+      "url": "https://hazelcast.com/foundations/distributed-computing/cap-theorem/",
+      "title": "What is the CAP Theorem? | Hazelcast",
+      "query": "cap theorem architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "failure",
+        "performance",
+        "caching",
+        "consistency",
+        "distributed",
+        "pricing",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-transactions",
+      "url": "https://hazelcast.com/foundations/distributed-computing/distributed-transaction/",
+      "title": "What is a Distributed Transaction? | Hazelcast",
+      "query": "distributed transactions architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "performance",
+        "caching",
+        "consistency",
+        "isolation",
+        "retry",
+        "distributed",
+        "pricing",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/eventual-consistency-in-practice",
+      "url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/bf00bcda-4046-4ea9-a027-ebf0d2a5e43c/content#page=44",
+      "title": "Architecting Safe Eventually Consistent Systems",
+      "query": "eventual consistency in practice architecture explained",
+      "status": "unavailable",
+      "visibleTerms": []
+    },
+    {
+      "path": "/topics/distributed-messaging",
+      "url": "https://www.designgurus.io/learn-system-design/introduction-to-messaging-system",
+      "title": "Introduction to Messaging System | Learn System Design",
+      "query": "distributed messaging architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "interview",
+        "consistency",
+        "scalability",
+        "distributed",
+        "throughput",
+        "recovery",
+        "code",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/fault-tolerance",
+      "url": "https://technav.ieee.org/topic/fault-tolerance/",
+      "title": "Fault tolerance | IEEE Technology Navigator",
+      "query": "fault tolerance architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "trade-off",
+        "requirements",
+        "latency",
+        "failure",
+        "performance",
+        "isolation",
+        "recovery",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/high-availability",
+      "url": "https://www.ibm.com/think/topics/high-availability",
+      "title": "What is High Availability? | IBM",
+      "query": "high availability architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "failure",
+        "security",
+        "performance",
+        "distributed",
+        "recovery",
+        "code",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-systems-fundamentals",
+      "url": "https://www.ibm.com/think/topics/distributed-systems/jcr%3Acontent",
+      "title": "What Are Distributed Systems? | IBM",
+      "query": "distributed systems fundamentals architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "scalability",
+        "scheduling",
+        "distributed",
+        "throughput",
+        "code",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-consensus",
+      "url": "https://sre.google/sre-book/managing-critical-state/",
+      "title": "Google SRE: Distributed Consensus algorithms and CAP Theorem",
+      "query": "distributed consensus architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "performance",
+        "replication",
+        "consistency",
+        "isolation",
+        "scheduling",
+        "distributed",
+        "throughput",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-coordination",
+      "url": "https://aws.amazon.com/what-is/distributed-architecture/",
+      "title": "What is a Distributed Architecture? - Distributed Systems Explained - AWS",
+      "query": "distributed coordination leases locks fencing tokens etcd",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "consistency",
+        "scalability",
+        "distributed",
+        "pricing",
+        "code",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-id-generation",
+      "url": "https://papertocode.dev/system-design/distributed-id-generation",
+      "title": "Distributed ID Generation | System Design — Paper to Code",
+      "query": "distributed id generation architecture explained",
+      "status": "unavailable",
+      "visibleTerms": []
+    },
+    {
+      "path": "/topics/apache-kafka-architecture",
+      "url": "https://kafka.apache.org/intro/",
+      "title": "Introduction | Apache Kafka",
+      "query": "apache kafka architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "scalability",
+        "distributed",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/message-delivery-guarantees",
+      "url": "https://www.osti.gov/servlets/purl/1173205#page=44",
+      "title": "SAND2014-20571R",
+      "query": "message delivery at most once at least once effectively once idempotent",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "security",
+        "performance",
+        "caching",
+        "distributed",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/data-replication-strategies",
+      "url": "https://aws.amazon.com/what-is/data-replication/",
+      "title": "What is Data Replication? - Data Replication Explained - AWS",
+      "query": "data replication strategies architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "consistency",
+        "distributed",
+        "recovery",
+        "pricing",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-databases",
+      "url": "https://aws.amazon.com/what-is/distributed-database/",
+      "title": "What is a Distributed Database? - Distributed Databases Explained - AWS",
+      "query": "distributed databases architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "consistency",
+        "isolation",
+        "scalability",
+        "distributed",
+        "throughput",
+        "pricing",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-transaction-patterns",
+      "url": "https://developers.redhat.com/blog/2018/10/01/patterns-for-distributed-transactions-within-a-microservices-architecture",
+      "title": "Patterns for distributed transactions within a microservices architecture | Red Hat Developer",
+      "query": "distributed transaction patterns architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "security",
+        "performance",
+        "consistency",
+        "isolation",
+        "distributed",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/event-sourcing",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "title": "Event Sourcing Pattern - Azure Architecture Center | Microsoft Learn",
+      "query": "event sourcing architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "failure",
+        "security",
+        "performance",
+        "consistency",
+        "scalability",
+        "throughput",
+        "recovery",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/cqrs-architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+      "title": "CQRS Pattern - Azure Architecture Center | Microsoft Learn",
+      "query": "cqrs architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "consistency",
+        "scalability",
+        "distributed",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/distributed-failure-handling",
+      "url": "https://docs.hashicorp.com/well-architected-framework/design-resilient-systems/principles/distributed-systems",
+      "title": "Design resilient systems | Well-Architected Framework | HashiCorp Developer",
+      "query": "distributed failure handling architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "isolation",
+        "distributed",
+        "recovery",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/cloud-architecture",
+      "url": "https://cloud.google.com/learn/what-is-cloud-architecture",
+      "title": "What is cloud architecture? Benefits & Components | Google Cloud",
+      "query": "cloud architecture compute storage networking identity design",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "scalability",
+        "recovery",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/container-architecture",
+      "url": "https://www.mongodb.com/resources/basics/container-orchestration",
+      "title": "What Is Container Orchestration? Kubernetes and MongoDB Explained | MongoDB",
+      "query": "container architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "failure",
+        "security",
+        "replication",
+        "consistency",
+        "isolation",
+        "scalability",
+        "scheduling",
+        "distributed",
+        "throughput",
+        "recovery",
+        "code",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/kubernetes-architecture",
+      "url": "https://kubernetes.io/docs/concepts/architecture/",
+      "title": "Cluster Architecture | Kubernetes",
+      "query": "kubernetes architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "requirements",
+        "architecture",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "scheduling",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/infrastructure-as-code",
+      "url": "https://developer.hashicorp.com/well-architected-framework/define-and-automate-processes/define/as-code/infrastructure",
+      "title": "Use infrastructure as code | Well-Architected Framework | HashiCorp Developer",
+      "query": "infrastructure as code architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "requirements",
+        "failure",
+        "security",
+        "consistency",
+        "code",
+        "query",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/ci-cd-architecture",
+      "url": "https://learn.microsoft.com/azure/architecture/microservices/ci-cd",
+      "title": "CI/CD for Microservices - Azure Architecture Center | Microsoft Learn",
+      "query": "ci/cd architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "failure",
+        "security",
+        "recovery",
+        "code"
+      ]
+    },
+    {
+      "path": "/topics/observability",
+      "url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+      "title": "Observability primer | OpenTelemetry",
+      "query": "observability architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "distributed",
+        "code"
+      ]
+    },
+    {
+      "path": "/topics/monitoring-and-alerting",
+      "url": "https://learn.microsoft.com/azure/architecture/best-practices/monitoring",
+      "title": "Best Practices for Monitoring and Diagnostics - Azure Architecture Center | Microsoft Learn",
+      "query": "monitoring alerting SLI SLO error budget examples",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "isolation",
+        "retry",
+        "distributed",
+        "throughput",
+        "code",
+        "query",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/security-architecture",
+      "url": "https://aws.amazon.com/what-is/security-architecture/",
+      "title": "What is Security Architecture? - Security Architecture Explained - AWS",
+      "query": "software security architecture authentication authorization rbac abac",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "security",
+        "replication",
+        "recovery",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/advanced-network-security",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-96-3596-2_11",
+      "title": "Network Security",
+      "query": "advanced network security architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/disaster-recovery",
+      "url": "https://learn.microsoft.com/azure/well-architected/design-guides/disaster-recovery",
+      "title": "Develop a disaster recovery plan for multi-region deployments - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "query": "disaster recovery architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "consistency",
+        "distributed",
+        "recovery",
+        "pricing",
+        "code",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/multi-tenant-architecture",
+      "url": "https://www.ibm.com/think/topics/multi-tenant/jcr%3Acontent",
+      "title": "What Is Multi-Tenant? | IBM",
+      "query": "multi-tenant architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "security",
+        "performance",
+        "isolation",
+        "scalability",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/cost-optimization-and-capacity-planning",
+      "url": "https://learn.microsoft.com/azure/well-architected/cost-optimization/principles",
+      "title": "Cost Optimization design principles - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "query": "cost optimization and capacity planning architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "scalability",
+        "distributed",
+        "recovery",
+        "pricing",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/design-a-url-shortener",
+      "url": "https://www.aced.io/courses/solution-architect-interview/system-design-interviews/url-shortener",
+      "title": "Design a URL Shortener | System Design - Aced (formerly Exponent)",
+      "query": "design a url shortener system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "performance",
+        "replication",
+        "caching",
+        "interview",
+        "consistency",
+        "retry",
+        "distributed",
+        "pricing",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-whatsapp",
+      "url": "https://builder.aws.com/content/3KhQDPLuhooq1EXAgmNp2m46PE5/how-i-designed-whatsapp-in-a-45-minute-interview",
+      "title": "How I Designed WhatsApp in a 45-Minute Interview | AWS Builder Center",
+      "query": "design whatsapp system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "architecture",
+        "latency",
+        "failure",
+        "interview",
+        "retry",
+        "distributed",
+        "throughput",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-netflix",
+      "url": "https://www.aced.io/courses/ai-engineering/system-design-interviews/design-netflix",
+      "title": "Design Netflix | System Design - Aced (formerly Exponent)",
+      "query": "design netflix system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "requirements",
+        "architecture",
+        "latency",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "interview",
+        "distributed",
+        "pricing",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-youtube",
+      "url": "https://careerhub.ufl.edu/blog/2024/03/21/how-to-nail-the-system-design-interview-top-system-design-interview-questions-and-answers/",
+      "title": "How to Nail the System Design Interview + Top System Design Interview Questions and Answers – Career Connections Center University of Florida",
+      "query": "design youtube system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "performance",
+        "caching",
+        "interview",
+        "consistency",
+        "scalability",
+        "distributed",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-instagram",
+      "url": "https://www.systemdesign.io/question/design-instagram",
+      "title": "Design Instagram - System Design Interview Question",
+      "query": "design instagram system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "performance",
+        "interview",
+        "distributed",
+        "pricing",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-uber",
+      "url": "https://mingdaoschool.com/events/2023-03-12-design_uber/",
+      "title": "Design Uber · Ming Dao School",
+      "query": "design uber system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "requirements",
+        "latency",
+        "security",
+        "interview",
+        "scalability",
+        "throughput",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/design-amazon-e-commerce",
+      "url": "https://sysdesignprep.com/q/e-commerce",
+      "title": "Design Amazon (E-commerce Store): system design interview",
+      "query": "design amazon e-commerce system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "caching",
+        "interview",
+        "retry",
+        "pricing",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-a-notification-system",
+      "url": "https://www.systemdesigninterview.com/guides/system-design-interview-handbook/817-design-a-notification-system",
+      "title": "8.17 Design a notification system - The System Design Interview Handbook | System Design Interview",
+      "query": "design a notification system system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "performance",
+        "caching",
+        "interview",
+        "consistency",
+        "isolation",
+        "retry",
+        "distributed",
+        "throughput",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-a-search-engine",
+      "url": "https://www.systemdesigninterview.com/guides/system-design-interview-handbook/813-design-a-search-engine-google-search",
+      "title": "8.13 Design a search engine (Google Search) - The System Design Interview Handbook | System Design Interview",
+      "query": "design a search engine system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "caching",
+        "interview",
+        "consistency",
+        "distributed",
+        "throughput",
+        "code",
+        "query",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-google-drive",
+      "url": "https://completefrontend.com/system-design/problems/google-drive",
+      "title": "Design Google Drive: Frontend System Design",
+      "query": "design google drive system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "failure",
+        "performance",
+        "caching",
+        "interview",
+        "scheduling",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-a-payment-gateway",
+      "url": "https://interviewsam.com/prepare/system-design/designs/payment-gateway",
+      "title": "Design a payment gateway for merchants (Razorpay) · System Design interview · InterviewSam",
+      "query": "design a payment gateway system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "interview",
+        "isolation",
+        "retry",
+        "distributed",
+        "recovery",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-real-time-location-tracking",
+      "url": "https://codemia.io/practice/design-real-time-vehicle-location-tracking",
+      "title": "Design Real-Time Vehicle Location Tracking | Zoox Backend Engineer Interview | Codemia",
+      "query": "design real-time location tracking system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "interview",
+        "consistency",
+        "scalability",
+        "pricing",
+        "code",
+        "query",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-a-rate-limiter",
+      "url": "https://www.aced.io/courses/engineering-management/system-design-interviews/design-rate-limiter",
+      "title": "Design a Rate Limiter | System Design - Aced (formerly Exponent)",
+      "query": "design a rate limiter system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "interview",
+        "consistency",
+        "retry",
+        "distributed",
+        "pricing",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/design-a-logging-system",
+      "url": "https://practick.io/system-design-interview-questions/design-a-distributed-logging-system",
+      "title": "Design a distributed logging system: System Design Interview",
+      "query": "design a logging system system design interview",
+      "status": "retrieved",
+      "visibleTerms": [
+        "interview",
+        "distributed",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/design-an-ai-inference-platform",
+      "url": "https://inferenceacademy.com/learn/prod-architecture/capstone-design-a-production-inference-platform",
+      "title": "Capstone: design a production LLM inference platform",
+      "query": "LLM inference serving platform design GPU scheduling batching",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "caching",
+        "interview",
+        "scheduling",
+        "pricing",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/serverless-architecture",
+      "url": "https://cloud.google.com/discover/what-is-serverless-architecture",
+      "title": "What is Serverless Architecture? | Google Cloud",
+      "query": "serverless architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "security",
+        "scalability",
+        "pricing",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/edge-computing",
+      "url": "https://developers.cloudflare.com/reference-architecture/architectures/cdn/",
+      "title": "Content Delivery Network (CDN) Reference Architecture · Cloudflare Reference Architecture docs",
+      "query": "edge computing CDN edge execution origin caching architecture",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "security",
+        "performance",
+        "caching",
+        "distributed",
+        "code",
+        "query"
+      ]
+    },
+    {
+      "path": "/topics/multi-region-systems",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/multi-region-architecture.html",
+      "title": "Multi-Region Architecture - AWS Prescriptive Guidance",
+      "query": "multi-region systems architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "performance",
+        "replication",
+        "caching",
+        "isolation",
+        "distributed",
+        "recovery",
+        "code",
+        "privacy",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/real-time-systems",
+      "url": "https://vercel.com/i/websocket-vs-server-sent-events",
+      "title": "WebSocket vs SSE: How to choose for real-time apps - Vercel",
+      "query": "websocket server sent events realtime applications architecture",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "caching",
+        "retry",
+        "throughput",
+        "pricing",
+        "code",
+        "privacy",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/ai-system-architecture",
+      "url": "https://learn.microsoft.com/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic",
+      "title": "Retrieval augmented generation (RAG) and indexes in Microsoft Foundry - Microsoft Foundry | Microsoft Learn",
+      "query": "retrieval augmented generation LLM application architecture",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "security",
+        "performance",
+        "pricing",
+        "query",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/topics/vector-database-architecture",
+      "url": "https://docs.nvidia.com/cuvs/getting-started/introduction/vector-database",
+      "title": "What is a Vector Database? | NVIDIA cuVS",
+      "query": "vector database architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "architecture",
+        "latency",
+        "failure",
+        "security",
+        "replication",
+        "consistency",
+        "distributed",
+        "throughput",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/agentic-system-architecture",
+      "url": "https://www.techradar.com/pro/edge-or-cloud-ai-organizational-capability-decides",
+      "title": "Edge or cloud AI? Organizational capability decides",
+      "query": "agentic system architecture architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "security",
+        "scalability",
+        "code",
+        "privacy",
+        "monitoring"
+      ]
+    },
+    {
+      "path": "/topics/gpu-infrastructure",
+      "url": "https://developer.nvidia.com/blog/scaling-ai-inference-across-multiple-gpus-using-nvidia-tensorrt-with-multi-device-inference-support/",
+      "title": "Scaling AI Inference Across Multiple GPUs Using NVIDIA TensorRT with Multi-Device Inference Support | NVIDIA Technical Blog",
+      "query": "GPU infrastructure machine learning inference batching tensor parallelism",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "architecture",
+        "latency",
+        "performance",
+        "scalability",
+        "distributed",
+        "throughput"
+      ]
+    },
+    {
+      "path": "/topics/large-scale-data-processing",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/databases/guide/big-data-architectures",
+      "title": "Big Data Architectures - Azure Architecture Center | Microsoft Learn",
+      "query": "stream processing event time windows checkpoint spark flink",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "latency",
+        "security",
+        "distributed",
+        "code",
+        "query",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/topics/system-architecture-trade-offs",
+      "url": "https://oxford.edu.eu/training/software-engineering/2",
+      "title": "Unit 2: Software Design and Architecture — Foundations of Software Engineering » Oxford College",
+      "query": "system architecture trade-offs architecture explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "failure",
+        "security",
+        "consistency",
+        "scalability",
+        "scheduling",
+        "distributed",
+        "code",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/companies/google",
+      "url": "https://igotanoffer.com/blogs/tech/google-software-engineer-interview",
+      "title": "Google Software Engineer Interview (questions, process, prep) - IGotAnOffer",
+      "query": "google engineering interview preparation questions",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "performance",
+        "interview",
+        "scheduling",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/companies/amazon",
+      "url": "https://www.aboutamazon.com/news/workplace/amazon-job-interview-software-development-engineer-recruiter-tips",
+      "title": "Amazon job interview for software development engineer: Recruiter tips",
+      "query": "amazon engineering interview preparation questions",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "interview",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/companies/flipkart",
+      "url": "https://www.geeksforgeeks.org/interview-experiences/flipkart-topics-interview-preparation/",
+      "title": "Flipkart SDE Sheet for Interview Preparation - GeeksforGeeks",
+      "query": "flipkart engineering interview preparation questions",
+      "status": "retrieved",
+      "visibleTerms": [
+        "interview",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/companies/atlassian",
+      "url": "https://www.atlassian.com/company/careers/resources/interviewing/engineering",
+      "title": "Atlassian Engineering Interview Guide | Atlassian",
+      "query": "atlassian engineering interview preparation questions",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "security",
+        "interview",
+        "distributed",
+        "pricing",
+        "code",
+        "privacy"
+      ]
+    },
+    {
+      "path": "/companies/meta",
+      "url": "https://www.aced.io/guides/meta-software-engineer-interview",
+      "title": "Meta Software Engineer (SWE) Interview Guide | Sample Questions (2026) - Aced (formerly Exponent)",
+      "query": "meta engineering interview preparation questions",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "security",
+        "performance",
+        "interview",
+        "consistency",
+        "scalability",
+        "scheduling",
+        "distributed",
+        "pricing",
+        "code",
+        "database"
+      ]
+    },
+    {
+      "path": "/companies/uber",
+      "url": "https://www.aced.io/guides/uber-software-engineer-interview",
+      "title": "Uber Software Engineer (SWE) Interview Guide | Sample Questions (2026) - Aced (formerly Exponent)",
+      "query": "uber engineering interview preparation questions",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "trade-off",
+        "requirements",
+        "architecture",
+        "failure",
+        "security",
+        "interview",
+        "scheduling",
+        "pricing",
+        "code",
+        "privacy",
+        "monitoring",
+        "database"
+      ]
+    },
+    {
+      "path": "/blog/transactional-outbox",
+      "url": "https://developer.confluent.io/courses/microservices/the-transactional-outbox-pattern/?creative=&device=c&placement=",
+      "title": "Designing Event-Driven Microservices - The Transactional Outbox Pattern",
+      "query": "transactional outbox explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "requirements",
+        "architecture",
+        "failure",
+        "distributed",
+        "code",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/blog/composite-indexes",
+      "url": "https://www.postgresql.org/docs/19/indexes-multicolumn.html",
+      "title": "PostgreSQL: Documentation: 19: 11.3. Multicolumn Indexes",
+      "query": "postgresql multicolumn btree index column order query plan example",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "code",
+        "query",
+        "database"
+      ]
+    },
+    {
+      "path": "/blog/raft",
+      "url": "https://raft.github.io/?trk=public_post_comment-text",
+      "title": "Raft Consensus Algorithm",
+      "query": "raft consensus algorithm explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "performance",
+        "replication",
+        "distributed",
+        "code"
+      ]
+    },
+    {
+      "path": "/blog/cache-stampede",
+      "url": "https://en.wikipedia.org/wiki/Cache_stampede",
+      "title": "Cache stampede",
+      "query": "cache stampede explained",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "failure",
+        "caching",
+        "retry",
+        "code",
+        "query",
+        "privacy",
+        "database"
+      ]
+    },
+    {
+      "path": "/blog/idempotency-keys",
+      "url": "https://docs.pay.com/developer-resources/idempotency-and-retries",
+      "title": "Idempotency and retries | Pay.com Docs",
+      "query": "payment API idempotency keys retry example",
+      "status": "retrieved",
+      "visibleTerms": [
+        "example",
+        "retry",
+        "code"
+      ]
+    }
+  ]
+}

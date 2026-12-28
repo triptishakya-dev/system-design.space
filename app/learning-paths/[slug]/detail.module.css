@@ -7,14 +7,14 @@
 
 .layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(240px,28%); gap: var(--home-grid-gap); align-items: start; }
 .syllabus { grid-column: 1; grid-row: 1; display: grid; gap: var(--home-section-space); }
-.summary,.outcomes li,.modules li { padding: var(--home-card-pad); border: 1px solid var(--home-line); border-radius: var(--home-radius); background: var(--home-card-surface); }
+.summary,.outcomes > li,.modules > li { padding: var(--home-card-pad); border: 1px solid var(--home-line); border-radius: var(--home-radius); background: var(--home-card-surface); }
 .summary { grid-column: 2; grid-row: 1; position: sticky; top: 96px; }
 .summary h2 { margin-top: 12px; font-size: clamp(22px,2vw,30px); }
 .summary a { width: 100%; }
 .summary > div { margin-bottom: 0; }
 .outcomes,.modules { display: grid; gap: var(--home-grid-gap); margin: 24px 0 0; padding: 0; list-style: none; }
 .outcomes { grid-template-columns: repeat(3,minmax(0,1fr)); }
-.modules li { display: grid; grid-template-columns: auto minmax(0,1fr); align-items: start; gap: var(--home-grid-gap); }
+.modules > li { display: grid; grid-template-columns: auto minmax(0,1fr); align-items: start; gap: var(--home-grid-gap); }
 .modules h3 { margin-top: 5px; }
 .number { display: grid; place-items: center; width: 38px; min-height: 38px; color: #d7c4ff; background: #24203a; border: 1px solid #655487; border-radius: 9px; font: 13px var(--mono); }
 .target { scroll-margin-top: 8px; }
@@ -32,26 +32,29 @@
   .route li + li::before { top: -12px; left: 26px; height: 12px; width: 0; border: 0; border-left: 1px dashed #78749e; }
 }
 
-:is(.summary, .outcomes li, .modules li) {
+:is(.summary, .outcomes > li, .modules > li) {
   border-color: transparent;
   background: var(--home-card-surface);
   box-shadow: var(--home-card-shadow);
 }
 @media (hover: hover) {
-  :is(.summary, .outcomes li, .modules li):not(:disabled):hover {
+  :is(.summary, .outcomes > li, .modules > li):not(:disabled):hover {
     border-color: transparent;
     background: var(--home-card-hover);
     box-shadow: var(--home-card-hover-shadow);
   }
 }
-:is(.summary, .outcomes li, .modules li):focus-within {
+:is(.summary, .outcomes > li, .modules > li):focus-within {
   border-color: transparent;
   background: var(--home-card-hover);
   box-shadow: var(--home-card-hover-shadow);
 }
 @media (prefers-reduced-motion: no-preference) {
-  :is(.summary, .outcomes li, .modules li) { transition: box-shadow .18s, transform .18s; }
+  :is(.summary, .outcomes > li, .modules > li) { transition: box-shadow .18s, transform .18s; }
 }
 @media (prefers-reduced-motion: reduce) {
-  :is(.summary, .outcomes li, .modules li) { transition: none; transform: none; }
+  :is(.summary, .outcomes > li, .modules > li) { transition: none; transform: none; }
 }
+
+.lessonLinks { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; }
+.lessonLinks a:focus-visible { outline: 2px solid var(--home-focus); outline-offset: 3px; }

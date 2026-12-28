@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -25,14 +26,19 @@ export async function generateMetadata({ params }: TopicPageProps): Promise<Meta
 
   const lesson = getTopicLesson(topic.slug);
   const title = `${topic.title} | System Design Academy`;
-  const description = lesson?.description ??
-    `Explore the ${topic.title} lesson in the System Design Academy. This lesson page is being prepared.`;
-  return {
-    title,
-    description,
-    alternates: { canonical: `/topics/${slug}` },
-    openGraph: { title, description: lesson?.description ?? `System Design Academy lesson page for ${topic.title}.` },
+  const descriptions: Partial<Record<AcademyTopic["slug"], string>> = {
+    "clean-architecture": "Learn the dependency rule, entities, use cases, adapters, and testing with a library checkout example.",
+    "eventual-consistency-in-practice": "Explore replica lag, read-your-writes, concurrent updates, and reconciliation with an order-status example.",
+    "distributed-id-generation": "Compare UUIDs, sequences, and Snowflake-style IDs, including worker identity, clock rollback, and restart safety.",
+    "design-youtube": "Design an illustrative video platform with resumable uploads, transcoding, CDN playback, and approximate view counts.",
+    "real-time-systems": "Learn real-time web architecture with WebSockets, SSE, WebRTC, presence, reconnection, and practical trade-offs.",
+    "design-an-ai-inference-platform": "Design an illustrative AI inference platform: model serving, GPU scheduling, queues, batching, autoscaling, and failure handling.",
+    "database-indexing": "Learn database indexing with B-trees, composite indexes, query plans, write costs, and practical examples.",
+    "distributed-coordination": "Understand distributed locks, leases, leader coordination, fencing tokens, and stale-owner failures through examples.",
+    "message-delivery-guarantees": "Compare at-most-once and at-least-once delivery, idempotency, deduplication, acknowledgements, and effectively-once effects.",
   };
+  const description = lesson ? descriptions[topic.slug] ?? `${topic.title}: ${topic.summary} Explore explanations, examples and interview questions.` : `The ${topic.title} lesson is being prepared.`;
+  return pageMetadata({title,description,path:`/topics/${slug}`,noindex:!lesson});
 }
 
 export default async function TopicPage({ params }: TopicPageProps) {

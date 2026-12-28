@@ -1,3 +1,4 @@
+import { pageMetadata, ArticleData, BreadcrumbData } from "@/lib/seo";
 import ArticleContents from '../_components/article-contents';
 import BlogExercise from '../_components/blog-exercise';
 import { HeroSocialLinks } from "@/components/hero-social-links";
@@ -13,7 +14,7 @@ import { CopyArticleLink } from "./copy-article-link";
 import styles from "./article.module.css";
 import { Flow } from "../_components/article-layout";
 
-export const metadata: Metadata = { title: "The transactional outbox, without the hand-waving" };
+export const metadata: Metadata = pageMetadata({title:"The transactional outbox, without the hand-waving",description:"Learn how the transactional outbox handles database and broker writes, duplicate delivery, ordering, and recovery.",path:"/blog/transactional-outbox",type:"article"});
 
 const sections = [
   ["problem", "The problem"], ["pattern", "The pattern"], ["delivery", "Delivery and duplicates"], ["relay", "Polling vs CDC"],
@@ -36,7 +37,7 @@ function OutboxDiagram() {
 }
 
 export default function Article() {
-  return <Shell><div className={`journal-page ${journal.page}`}><HomeChatbot>
+  return <Shell><ArticleData title="The transactional outbox, without the hand-waving" description="Commit business changes and events together, then deliver them asynchronously." path="/blog/transactional-outbox"/><BreadcrumbData items={[{name:"Home",path:"/"},{name:"Journal",path:"/blog"},{name:"Transactional outbox",path:"/blog/transactional-outbox"}]}/><div className={`journal-page ${journal.page}`}><HomeChatbot>
     <section className={hero.hero} aria-labelledby="article-title">
       <div className={hero.wrap}>
         <nav className={journal.crumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/blog">Journal</Link><span aria-hidden="true">/</span><span aria-current="page">Transactional outbox</span></nav>
@@ -45,7 +46,7 @@ export default function Article() {
             <span className={hero.eyebrow}>Architecture</span>
             <h1 id="article-title">The transactional outbox, <em>without the hand-waving</em></h1>
             <p>Commit business changes and events together, then deliver them asynchronously with a relay that expects the real world.</p>
-            <div className={styles.byline}>{site.name} Editorial <span>·</span> 12 min read <span>·</span> <time dateTime="2025-10-14">Oct 14, 2025</time></div>
+            <div className={styles.byline}><Link href="/editorial">{site.name} Editorial</Link> <span>·</span> 12 min read <span>·</span> <time dateTime="2025-10-14">Oct 14, 2025</time></div>
             <CopyArticleLink/>
             <HeroSocialLinks/>
           </div>
@@ -107,6 +108,7 @@ COMMIT;`}</code></pre>
         </ul></section>
         <nav className={styles.related} aria-label="Related reading">
           <Link href="/blog/idempotency-keys">Idempotency keys, explained with a payment retry <NavSymbol name="arrow"/></Link>
+          <Link href="/topics/distributed-transaction-patterns">Distributed transaction patterns <NavSymbol name="arrow"/></Link>
           <Link href="/blog">Browse all articles <NavSymbol name="arrow"/></Link>
         </nav>
       </article>

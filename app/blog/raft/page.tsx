@@ -1,8 +1,9 @@
+import { pageMetadata } from "@/lib/seo";
 import BlogExercise from '../_components/blog-exercise';
 import type { Metadata } from 'next';
 import ArticleLayout, { Citation, Diagram, Flow } from '../_components/article-layout';
 import styles from '../_components/article-extras.module.css';
-export const metadata: Metadata = {title:'Raft in 12 diagrams',description:'A visual guide to Raft elections, log replication, commitment, and recovery.'};
+export const metadata: Metadata = pageMetadata({title:'Raft Consensus Algorithm: Elections and Log Replication',description:'A visual guide to Raft elections, log replication, commitment, and recovery.',path:"/blog/raft",type:"article"});
 const sources = [
  {title:'Ongaro and Ousterhout: In Search of an Understandable Consensus Algorithm',href:'https://raft.github.io/raft.pdf',note:'The original Raft paper, especially sections 5–7.'},
  {title:'Raft consensus algorithm',href:'https://raft.github.io/',note:'Research, visualizations and implementation resources.'},
@@ -23,7 +24,7 @@ const figures = [
  ['A recovered follower catches up','A leader:  [1] [2] [3] [4]\nC returns: [1] ── entries or snapshot ──▶ [1]…[4]','A returning follower uses its persistent state and receives missing entries. If the required prefix has been compacted, the leader can send a snapshot before subsequent log entries.'],
 ] as const;
 function Figures({start,end}:{start:number;end:number}){return <div className={styles.raftGrid}>{figures.slice(start,end).map(([title,chart,description],i)=><Diagram key={title} title={`${start+i+1}. ${title}`}><div className={styles.raftStep}><pre aria-label={`Diagram ${start+i+1}: ${title}`}>{chart}</pre><p>{description}</p></div></Diagram>)}</div>}
-export default function Page(){return <ArticleLayout title="Raft in 12 diagrams" category="Distributed Systems" intro="Follow one replicated command through an election, a partition and recovery, with the safety rules made explicit." minutes={18} sections={sections} sources={sources} diagram={<Flow title="The Raft lifecycle" steps={['Elect leader','Replicate log','Commit on quorum','Apply in order']}/>} related={[{title:'Consensus and Raft',href:'/topics/distributed-consensus'},{title:'The transactional outbox',href:'/blog/transactional-outbox'}]}>
+export default function Page(){return <ArticleLayout path="/blog/raft" title="Raft in 12 diagrams" category="Distributed Systems" intro="Follow one replicated command through an election, a partition and recovery, with the safety rules made explicit." minutes={18} sections={sections} sources={sources} diagram={<Flow title="The Raft lifecycle" steps={['Elect leader','Replicate log','Commit on quorum','Apply in order']}/>} related={[{title:'Consensus and Raft',href:'/topics/distributed-consensus'},{title:'The transactional outbox',href:'/blog/transactional-outbox'}]}>
 <section id="basics" tabIndex={-1}><h2>1–3: servers, terms and elections</h2><p>Raft is a consensus algorithm for maintaining a replicated state machine. These original simplified diagrams use fixed membership and omit some message fields; they illustrate the rules rather than every possible execution. <Citation n={1} sources={sources}/></p><Figures start={0} end={3}/></section>
 <section id="election" tabIndex={-1}><h2>4–5: winning and accepting work</h2><Figures start={3} end={5}/><p>Servers persist the current term and vote before responding, so a restart does not allow a second vote in the same term. Clients should handle leader changes and ambiguous responses.</p></section>
 <section id="replication" tabIndex={-1}><h2>6–7: replication and application</h2><Figures start={5} end={7}/><p>Replication, commitment and application are distinct. A service’s client response policy depends on its implementation; a lost response can still leave the client uncertain, so retry semantics need application-level design. <Citation n={1} sources={sources}/></p></section>

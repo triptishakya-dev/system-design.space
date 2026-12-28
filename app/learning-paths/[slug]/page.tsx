@@ -1,3 +1,4 @@
+import { pageMetadata, BreadcrumbData } from "@/lib/seo";
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import { site } from "@/data/site";
 import type { Metadata } from "next";
@@ -12,29 +13,40 @@ import styles from "./detail.module.css";
 
 const slug = "beginner-to-advanced";
 const title = "Beginner to Advanced System Design";
-export const metadata: Metadata = { title };
+export const metadata: Metadata = pageMetadata({title:'Beginner to Advanced System Design',description:'Follow a self-paced system design learning path covering networking, traffic, data, scalability and reliability.',path:'/learning-paths/beginner-to-advanced'});
 export function generateStaticParams() { return [{ slug }]; }
 
 type CurriculumModule = {
   category: string;
   title: string;
   summary: string;
-  count: number;
-  unit: "topics" | "challenges";
   minutes: number;
-  lesson?: { title: string; href: string };
+  unit: "topics" | "case studies";
+  lessons: { title: string; href: string }[];
 };
 
 const modules: CurriculumModule[] = [
-  { category: "Foundations", title: "Start with the request", summary: "Networking, DNS, HTTP, and the path from client to server.", count: 4, unit: "topics", minutes: 20 },
-  { category: "Traffic & compute", title: "One server is never enough", summary: "Load balancing, health checks, and horizontal scale.", count: 5, unit: "topics", minutes: 25, lesson: { title: "Load balancing", href: "/topics/load-balancing" } },
-  { category: "Performance", title: "Keep the hot path fast", summary: "Caching, CDNs, and making repeated reads inexpensive.", count: 4, unit: "topics", minutes: 30 },
-  { category: "Data at scale", title: "Store data with intent", summary: "Indexes, replication, partitioning, and data choices.", count: 6, unit: "topics", minutes: 35 },
-  { category: "Distributed systems", title: "Expect partial failure", summary: "Queues, retries, consistency, and graceful recovery.", count: 7, unit: "topics", minutes: 40 },
-  { category: "Capstone", title: "Bring it all together", summary: "Design a complete system and explain its trade-offs.", count: 3, unit: "challenges", minutes: 45 },
+  { category: "Foundations", title: "Start with the request", summary: "Networking, DNS, HTTP, and the path from client to server.", minutes: 20, unit: "topics", lessons: [
+    {title:"Introduction to system design",href:"/topics/introduction-to-system-design"}, {title:"How the internet works",href:"/topics/how-the-internet-works"}, {title:"Client-server architecture",href:"/topics/client-server-architecture"}, {title:"DNS architecture",href:"/topics/dns-architecture"},
+  ]},
+  { category: "Traffic & compute", title: "One server is never enough", summary: "Load balancing, health checks, and horizontal scale.", minutes: 25, unit: "topics", lessons: [
+    {title:"Load balancing",href:"/topics/load-balancing"}, {title:"Scalability fundamentals",href:"/topics/scalability-fundamentals"}, {title:"Reverse proxies",href:"/topics/reverse-proxies"}, {title:"API gateways",href:"/topics/api-gateways"}, {title:"High availability",href:"/topics/high-availability"},
+  ]},
+  { category: "Performance", title: "Keep the hot path fast", summary: "Caching, CDNs, and making repeated reads inexpensive.", minutes: 30, unit: "topics", lessons: [
+    {title:"Performance fundamentals",href:"/topics/performance-fundamentals"}, {title:"Caching fundamentals",href:"/topics/caching-fundamentals"}, {title:"Redis architecture",href:"/topics/redis-architecture"}, {title:"CDN architecture",href:"/topics/cdn-architecture"},
+  ]},
+  { category: "Data at scale", title: "Store data with intent", summary: "Indexes, replication, partitioning, and data choices.", minutes: 35, unit: "topics", lessons: [
+    {title:"Database fundamentals",href:"/topics/database-fundamentals"}, {title:"Database indexing",href:"/topics/database-indexing"}, {title:"Database replication",href:"/topics/database-replication"}, {title:"Database partitioning",href:"/topics/database-partitioning"}, {title:"Database transactions",href:"/topics/database-transactions"}, {title:"Object storage",href:"/topics/object-storage"},
+  ]},
+  { category: "Distributed systems", title: "Expect partial failure", summary: "Queues, retries, consistency, and graceful recovery.", minutes: 40, unit: "topics", lessons: [
+    {title:"Distributed systems fundamentals",href:"/topics/distributed-systems-fundamentals"}, {title:"Message queues",href:"/topics/message-queues"}, {title:"Message delivery guarantees",href:"/topics/message-delivery-guarantees"}, {title:"Data consistency",href:"/topics/data-consistency"}, {title:"Fault tolerance",href:"/topics/fault-tolerance"}, {title:"Distributed consensus",href:"/topics/distributed-consensus"}, {title:"Distributed failure handling",href:"/topics/distributed-failure-handling"},
+  ]},
+  { category: "Capstone", title: "Bring it all together", summary: "Design a complete system and explain its trade-offs.", minutes: 45, unit: "case studies", lessons: [
+    {title:"Design a URL shortener",href:"/topics/design-a-url-shortener"}, {title:"Design a notification system",href:"/topics/design-a-notification-system"}, {title:"Design a payment gateway",href:"/topics/design-a-payment-gateway"},
+  ]},
 ];
-const totals = { topics: 0, challenges: 0 };
-for (const { unit, count } of modules) totals[unit] += count;
+const topicCount = modules.filter(module => module.unit === "topics").reduce((sum, module) => sum + module.lessons.length, 0);
+const caseStudyCount = modules.filter(module => module.unit === "case studies").reduce((sum, module) => sum + module.lessons.length, 0);
 
 const stages = [
   ["network", "Request", "Networking"],
@@ -51,7 +63,7 @@ const outcomes = [
 export default async function PathDetail({ params }: { params: Promise<{ slug: string }> }) {
   if ((await params).slug !== slug) notFound();
 
-  return <Shell>
+  return <Shell><BreadcrumbData items={[{name:"Home",path:"/"},{name:"Learning paths",path:"/learning-paths"},{name:"Beginner to Advanced",path:"/learning-paths/beginner-to-advanced"}]}/>
     <div className={`learning-paths-page ${paths.page}`}>
       <section className={hero.hero} aria-labelledby="path-title">
         <div className={hero.wrap}>
@@ -94,17 +106,22 @@ export default async function PathDetail({ params }: { params: Promise<{ slug: s
               <h3>{name}</h3><p>{copy}</p>
             </li>)}</ul>
           </section>
+          <section aria-labelledby="how-to-use-path">
+            <h2 id="how-to-use-path">Prerequisites and how to practice</h2>
+            <p>Familiarity with a programming language, basic HTTP requests, and a database-backed application will help. If those are new, start with the foundations links and revisit unfamiliar terms as you go; no particular cloud provider is required.</p>
+            <p>Work through each module in order. After a lesson, explain one request flow and one trade-off in your own words, then try the interactive exercise. For a case study, state assumptions, sketch the main components, estimate one bottleneck, and discuss a failure before comparing the example. The suggested times are for an initial review; practice and depth vary by learner.</p>
+          </section>
           <section aria-labelledby="modules">
             <h2 id="modules" className={styles.target} tabIndex={-1}>Modules</h2>
-            <p>{modules.length} modules · {totals.topics} topics · {totals.challenges} challenges</p>
+            <p>{modules.length} modules · {topicCount} topics · {caseStudyCount} case studies</p>
             <ol className={styles.modules}>{modules.map((module, index) => <li key={module.title}>
               <span className={styles.number} aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
               <div>
                 <span className={paths.label}>{module.category}</span>
                 <h3>{module.title}</h3>
                 <p>{module.summary}</p>
-                <div className={styles.facts}>{module.count} {module.unit} · {module.minutes} min</div>
-                {module.lesson && <Link className={paths.pathLink} href={module.lesson.href}>Read the {module.lesson.title.toLowerCase()} lesson <NavSymbol name="arrow"/></Link>}
+                <div className={styles.facts}>{module.lessons.length} {module.unit} · About {module.minutes} min for an initial review</div>
+                <ul className={styles.lessonLinks}>{module.lessons.map(lesson => <li key={lesson.href}><Link className={paths.pathLink} href={lesson.href}>{lesson.title} <NavSymbol name="arrow"/></Link></li>)}</ul>
               </div>
             </li>)}</ol>
           </section>

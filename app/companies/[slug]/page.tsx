@@ -1,3 +1,4 @@
+import { pageMetadata, BreadcrumbData } from "@/lib/seo";
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -21,18 +22,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const company = companyPrep.find(item => item.id === slug);
   if (!company || !companyGuides[slug]) return {};
   const title = `${company.name} Engineering Interview Preparation`;
-  const description = `Research-backed ${company.name} engineering interview preparation, original practice questions, and related system design lessons.`;
-  return { title, description, alternates: { canonical: `/companies/${slug}` }, openGraph: { title, description } };
+  const description = `Prepare for ${company.name} engineering interviews with sourced guidance, candidate-reported examples, original practice questions, and system design lessons.`;
+  return pageMetadata({title,description,path:`/companies/${slug}`});
 }
 export default async function CompanyGuidePage({ params }: Props) {
   const { slug } = await params;
   const company = companyPrep.find(item => item.id === slug);
   const guide = companyGuides[slug];
   if (!company || !guide) notFound();
-  return <Shell><div className={`companies-page ${styles.page}`}>
+  return <Shell><BreadcrumbData items={[{name:"Home",path:"/"},{name:"Companies",path:"/companies"},{name:company.name,path:`/companies/${slug}`}]}/><div className={`companies-page ${styles.page}`}>
     <div className={styles.hero}><div className={styles.wrap}>
       <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/companies">Companies</Link><span aria-hidden="true">/</span><span aria-current="page">{company.name}</span></nav>
-      <header className={styles.header}><span className={styles.logo} data-company={company.id}><Image src={company.logo} alt="" width={64} height={48}/></span><div><span className={styles.eyebrow}>Engineering interview preparation</span><h1>{company.name}</h1><p>{company.summary}</p><p className={styles.reviewed}>Sources reviewed {reviewed} · {company.sector}</p></div></header>
+      <header className={styles.header}><span className={styles.logo} data-company={company.id}><Image src={company.logo} alt="" width={64} height={48}/></span><div><span className={styles.eyebrow}>Engineering interview preparation</span><h1>{company.name} engineering interview preparation</h1><p>{company.summary}</p><p className={styles.reviewed}>Sources reviewed {reviewed} · {company.sector}</p></div></header>
       <p className={styles.scope}><strong>Scope:</strong> {guide.scope} Interview formats, expectations and tools can change by team, location, role and level. Your recruiter’s instructions take priority.</p>
     </div></div>
     <div className={`${styles.wrap} ${styles.layout}`}><nav className={styles.contents} aria-label="Guide sections"><h2>On this page</h2><a href="#research">What the sources say</a><a href="#preparation">How to prepare</a><a href="#practice">Practice questions</a><a href="#checklist">Preparation checklist</a><a href="#related">Related lessons</a><a href="#sources">Sources</a></nav>

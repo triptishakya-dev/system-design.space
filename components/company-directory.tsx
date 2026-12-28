@@ -33,7 +33,7 @@ function CompanyHero() {
         <div className={hero.copy}>
           <span className={hero.eyebrow}>Interview prep</span>
           <h1 id="companies-title">Know the company.<br/><em>Show how you think.</em></h1>
-          <p>Explore sample interview paths, practice questions, and focused prep topics for the engineering teams you want to join.</p>
+          <p>Prepare for engineering interviews with company-specific guides, practice questions, and sourced information about interview processes.</p>
           <div className={hero.actions}><a href="#co-discovery-title">Explore company guides <NavSymbol name="arrow"/></a></div>
           <HeroSocialLinks/>
           <div className={hero.trust}>{companyPrep.length} company guides · Free to explore</div>

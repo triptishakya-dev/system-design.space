@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -7,7 +8,7 @@ import { NavSymbol } from "@/components/nav-symbol";
 import { Shell } from "@/components/site";
 import styles from "./paths.module.css";
 
-export const metadata: Metadata = { title: "Learning Paths" };
+export const metadata: Metadata = pageMetadata({title:'System Design Learning Paths',description:'Explore structured learning paths for system design, distributed systems and engineering interview preparation.',path:'/learning-paths'});
 
 const paths = [
   {

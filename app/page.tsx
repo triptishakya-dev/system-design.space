@@ -1,3 +1,4 @@
+import { StructuredData, pageMetadata } from "@/lib/seo";
 import { site } from "@/data/site";
 import { curriculumParts } from "@/data/system-design-curriculum";
 import Image from "next/image";
@@ -78,7 +79,8 @@ function FlowDiagram({ nodes }: { nodes: readonly [string, string, string, strin
   </svg>;
 }
 
-export default function Home(){return <Shell><div className="home-page">
+export const metadata = pageMetadata({title:"System Design Interview Preparation & Architecture Lessons",description:"Learn system design and software architecture with interactive lessons, real-world case studies, and interview preparation.",path:"/"});
+export default function Home(){return <Shell><StructuredData data={{"@context":"https://schema.org","@type":"WebSite",name:site.name,url:site.origin}}/><div className="home-page">
   <HomeHero/>
   <section className={`home-section ${categoryStyles.section}`} aria-labelledby="categories-title">
     <div className="home-wrap">
@@ -119,7 +121,7 @@ export default function Home(){return <Shell><div className="home-page">
       </article>
       <article className={styles.lesson}>
         <span className={styles.label}>03 — Master</span><h3>Prove it under interview pressure</h3>
-        <div className={styles.example}><div className={styles.answer}><strong>✓ B</strong>Write-through keeps cache and DB in sync.</div><div className={styles.answer}><span>C</span>Write-back is always safer.</div></div>
+        <div className={styles.example}><div className={styles.answer}><strong>✓ B</strong>Write-through updates the cache along the write path.</div><div className={styles.answer}><span>C</span>Write-back is always safer.</div></div>
         <ul><li>Dynamic quizzes</li><li>Interview preparation</li><li>ORB AI explanations</li></ul>
       </article>
     </div>

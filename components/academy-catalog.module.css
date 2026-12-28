@@ -36,7 +36,8 @@
 .topics { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .topic, .path { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
 .topic { position: relative; }
-.topicRoute { position: absolute; inset: 0; z-index: 1; border-radius: var(--home-radius); }
+.topicRoute::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: var(--home-radius); }
+.topic:has(.topicRoute:focus-visible) { outline: 3px solid var(--home-focus); outline-offset: 3px; }
 .topicRoute:focus-visible { outline: 3px solid var(--home-focus); outline-offset: 3px; }
 .topic h4, .path h3, .guides strong { margin: 0; font-size: clamp(18px,1.5vw,22px); font-weight: 600; line-height: 1.22; letter-spacing: -.033em; }
 .topic p, .path p { margin: 0; color: var(--home-copy); font-size: 15px; line-height: 1.55; }

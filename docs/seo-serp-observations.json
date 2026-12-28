@@ -1,0 +1,3152 @@
+{
+  "date": "2026-12-28",
+  "method": "One individual web search per page plus refined searches where initial results were ambiguous. Search results are a sampled tool response, not a location-specific ranking, traffic, or volume report. Titles and links are discovery leads, not endorsements; validate before relying on them.",
+  "searches": [
+    {
+      "path": "/",
+      "query": "system design interview preparation",
+      "hits": [
+        {
+          "title": "Systems design interview guide | Outtalent Docs",
+          "url": "https://docs.outtalent.com/guides/passing-interviews/system-design-interviews"
+        },
+        {
+          "title": "Cracking the System Design Interview Round - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/system-design/how-to-crack-system-design-round-in-interviews/"
+        },
+        {
+          "title": "System Design Concepts Course and Interview Prep - YouTube",
+          "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4"
+        },
+        {
+          "title": "Preparing for the Systems Design and Coding Interview - The Pragmatic Engineer",
+          "url": "https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/"
+        }
+      ]
+    },
+    {
+      "path": "/academy",
+      "query": "system design course topics",
+      "hits": [
+        {
+          "title": "System Design Syllabus: A Complete Guide",
+          "url": "https://www.scaler.com/blog/system-design-syllabus/"
+        },
+        {
+          "title": "System Design Course for Beginners",
+          "url": "https://www.programguru.org/system-design/index/"
+        },
+        {
+          "title": "System Design Course | Live Course with Job Assistance",
+          "url": "https://logicmojo.com/system-design-course/"
+        },
+        {
+          "title": "System Design One Shot Full Course - YouTube",
+          "url": "https://www.youtube.com/watch?v=Vnm-ycSfJx4"
+        }
+      ]
+    },
+    {
+      "path": "/companies",
+      "query": "software engineering company interview preparation",
+      "hits": [
+        {
+          "title": "Compile Ready — AI-Powered Interview Preparation",
+          "url": "https://www.compileready.com/"
+        },
+        {
+          "title": "How Technical Interviews Work | Devana Interview Guide",
+          "url": "https://www.joindevana.com/guide"
+        },
+        {
+          "title": "Software Engineering Interview Preparation — Free Guides",
+          "url": "https://www.interviewtech.in/"
+        },
+        {
+          "title": "A Jane Street Software Engineering Mock Interview with Grace and Nolen - YouTube",
+          "url": "https://www.youtube.com/watch?v=V8DGdPkBBxg"
+        }
+      ]
+    },
+    {
+      "path": "/blog",
+      "query": "system design engineering blog",
+      "hits": [
+        {
+          "title": "About Us - The System Design",
+          "url": "https://thesystemdesign.in/about-us/"
+        },
+        {
+          "title": "Byte-Sized Design — Helping engineers build better judgment",
+          "url": "https://bytesizeddesign.com/"
+        },
+        {
+          "title": "System Design: The Framework I Use for Every Problem | Krishna's Tech Blog",
+          "url": "https://www.krishnapatil.com/blog/system-design-framework-how-i-approach-every-problem"
+        },
+        {
+          "title": "System Design: From Zero to Production - Ioodu's Blog",
+          "url": "https://blog.ioodu.com/tech/system-design-interview/"
+        }
+      ]
+    },
+    {
+      "path": "/reels",
+      "query": "system design short videos",
+      "hits": [
+        {
+          "title": "System Design Explained in 6 Mins - YouTube",
+          "url": "https://www.youtube.com/watch?v=E60Fs-DQQOg"
+        },
+        {
+          "title": "System Design Reels",
+          "url": "https://fuzetek.org/system-design-reels/"
+        },
+        {
+          "title": "What is System Design - roadmap.sh",
+          "url": "https://roadmap.sh/videos/what-is-system-design"
+        },
+        {
+          "title": "System Design — SkillPilotAI",
+          "url": "https://www.skillpilotai.com/courses/system-design"
+        }
+      ]
+    },
+    {
+      "path": "/playground",
+      "query": "system design architecture diagram playground",
+      "hits": [
+        {
+          "title": "10×arch",
+          "url": "https://www.10xarch.com/"
+        },
+        {
+          "title": "Architecture Playground | Sysiq",
+          "url": "https://sysiq.shharsh.dev/playground"
+        },
+        {
+          "title": "ArchFlow - Curated Architecture Playground",
+          "url": "https://archflow.zadanly.dev/"
+        },
+        {
+          "title": "GitHub - mingrammer/diagrams: :art: Diagram as Code for prototyping cloud system architectures · GitHub",
+          "url": "https://github.com/mingrammer/diagrams"
+        }
+      ]
+    },
+    {
+      "path": "/learning-paths",
+      "query": "system design learning paths",
+      "hits": [
+        {
+          "title": "Learning Paths - Algoroq",
+          "url": "https://algoroq.io/learning/"
+        },
+        {
+          "title": "System Design Roadmap: Learning Path | Dometrain",
+          "url": "https://dometrain.com/learning-path/learn-system-design/"
+        },
+        {
+          "title": "System Designer - Learn System Design & Software Architecture",
+          "url": "https://www.systemdesigner.net/learn"
+        },
+        {
+          "title": "System Design Tutorials | LIZIU",
+          "url": "https://www.liziu.com/system-design-overview"
+        }
+      ]
+    },
+    {
+      "path": "/learning-paths/beginner-to-advanced",
+      "query": "system design learning roadmap for beginners",
+      "hits": [
+        {
+          "title": "System Design for Beginners Course - YouTube",
+          "url": "https://www.youtube.com/watch?v=m8Icp_Cid5o"
+        },
+        {
+          "title": "System Design Roadmap for Beginners | How to Start Learning System Design - YouTube",
+          "url": "https://www.youtube.com/watch?v=Bm087RZDIBY"
+        },
+        {
+          "title": "System Design Roadmap: What to Learn, in Order | Codemia",
+          "url": "https://codemia.io/system-design-roadmap"
+        },
+        {
+          "title": "Roadmap - System Design Docs",
+          "url": "https://shay-ff.github.io/systemdesign-docs/05-study-plan/roadmap/"
+        }
+      ]
+    },
+    {
+      "path": "/editorial",
+      "query": "system design space editorial team",
+      "hits": [
+        {
+          "title": "Updates — System Design Space",
+          "url": "https://system-design.space/en/updates/"
+        },
+        {
+          "title": "New structure at SPACE and Hotel Designs • Hotel Designs",
+          "url": "https://hoteldesigns.net/new-structure-at-space-and-hotel-designs/"
+        },
+        {
+          "title": "Книжный куб – Telegram",
+          "url": "https://t.me/s/book_cube/3202?q=%23Career"
+        },
+        {
+          "title": "Editorial Team & Board",
+          "url": "https://systemic-design.org/contexts/editorial/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/introduction-to-system-design",
+      "query": "introduction to system design explained",
+      "hits": [
+        {
+          "title": "ChatWhole Learn — Free Programming & Data Science Tutorials",
+          "url": "https://www.chatwhole.com/learn/system-design/01-introduction-to-system-design/"
+        },
+        {
+          "title": "System Design Series Part 1: Introduction to System Design - Wasil Zafar",
+          "url": "https://www.wasilzafar.com/pages/series/system-design/system-design-introduction.html"
+        },
+        {
+          "title": "What is System Design? A Complete Beginner's Guide from 0 to 1 (Must-Read for Frontend and Backend Engineers)",
+          "url": "https://hogantechs.com/en/introduction-to-system-design/"
+        },
+        {
+          "title": "Introduction to System Design | System Design Documentation",
+          "url": "https://design.khuong.dev/docs/intro/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/how-the-internet-works",
+      "query": "how the internet works explained",
+      "hits": [
+        {
+          "title": "How does the Internet work? | Learning Center",
+          "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/"
+        },
+        {
+          "title": "How does the Internet work? - Learn web development | MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+        },
+        {
+          "title": "How does the Internet work? | Learning Center",
+          "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/?utm_source=chatgpt.com"
+        },
+        {
+          "title": "How does the Internet work? | Cloudflare",
+          "url": "https://www.cloudflare.com/en-ca/learning/network-layer/how-does-the-internet-work/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/client-server-architecture",
+      "query": "client-server architecture explained",
+      "hits": [
+        {
+          "title": "Client-server systems | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/topic/client-server-systems/"
+        },
+        {
+          "title": "Module 1: e-Learning",
+          "url": "https://pqc.icai.org/assets/ISACourse2.0DVD/Reading%20Materials/Background_Materials/Volume%20I/DISA%202.0%20Background%20Material%20Vol%20I.pdf#page=126"
+        },
+        {
+          "title": "Client-Server Architecture | EN.601.421: Object-Oriented Software Engineering (OOSE)",
+          "url": "https://jhu-oose-sp26.github.io/cs421/docs/readings/wk1/client_server/"
+        },
+        {
+          "title": "Client-Server Architecture Explained",
+          "url": "https://sidechair.io/learn/programming/client-server-architecture/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/application-architecture",
+      "query": "application architecture explained",
+      "hits": [
+        {
+          "title": "Modern Web Application Architecture Explained | Digital Skills and Jobs Platform",
+          "url": "https://digital-skills-jobs.europa.eu/en/learning-space/learning-content/modern-web-application-architecture-explained"
+        },
+        {
+          "title": "What is an Application Architecture? | Definition from TechTarget",
+          "url": "https://www.techtarget.com/it-infrastructure/definition/What-is-an-application-architecture"
+        },
+        {
+          "title": "What is an application architecture?",
+          "url": "https://www.techtarget.com/news/What-is-an-application-architecture/858350/"
+        },
+        {
+          "title": "What is an application architecture?",
+          "url": "https://www.redhat.com/en/topics/cloud-native-apps/what-is-an-application-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/networking-fundamentals",
+      "query": "networking fundamentals explained",
+      "hits": [
+        {
+          "title": "04-Ch01-SA428",
+          "url": "https://booksite.elsevier.com/samplechapters/9781597494281/02~Chapter_1.pdf#page=1"
+        },
+        {
+          "title": "EITC/IS/CNF Curriculum Self-Learning Preparatory Materials",
+          "url": "https://eitca.org/wp-content/uploads/materials/eitca_exam_mat_short_eitc-is-cnf.pdf#page=4"
+        },
+        {
+          "title": "Networking Fundamentals | Chasing Cloud Careers",
+          "url": "https://chasingcloudcareers.com/learn/foundations/networking-fundamentals/"
+        },
+        {
+          "title": "Unit 1: How Networks Communicate — Networking Fundamentals",
+          "url": "https://oxford.edu.eu/training/networking-fundamentals/1/?lang=en"
+        }
+      ]
+    },
+    {
+      "path": "/topics/api-fundamentals",
+      "query": "api fundamentals explained",
+      "hits": [
+        {
+          "title": "What is an API? - Application Programming Interfaces Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/api/"
+        },
+        {
+          "title": "# 2. API Fundamentals",
+          "url": "https://dgov.tdra.gov.ae/-/media/dgov/pdfs/publications/api-first-guideline-en.pdf#page=16"
+        },
+        {
+          "title": "..............",
+          "url": "https://beta.government.ae/-/media/APIFirst/UAE-Government-API-Guidelines-First-Version.pdf#page=16"
+        },
+        {
+          "title": "What is an API? - Application Programming Interfaces Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/api//"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-fundamentals",
+      "query": "database fundamentals explained",
+      "hits": [
+        {
+          "title": "Database Administrator: 01 - Database Fundamentals",
+          "url": "https://skill-maps.com/domains/database-administrator/database-fundamentals"
+        },
+        {
+          "title": "Lecture 1: Database Fundamentals",
+          "url": "https://lmss.nu.edu.sd/pluginfile.php/55304/mod_resource/content/1/DB-Lecture1-Database-Fundamental.pdf#page=1"
+        },
+        {
+          "title": "Database Fundamentals: Everything You Need To Know",
+          "url": "https://erieit.edu/database-fundamentals-everything-you-need-to-know/"
+        },
+        {
+          "title": "Database Fundamentals for Beginners | LetUsLearn",
+          "url": "https://www.letuslearn.edu.et/fundamental_of_database_tutorial/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/data-storage-fundamentals",
+      "query": "data storage fundamentals explained",
+      "hits": [
+        {
+          "title": "What Is Data Storage? | IBM",
+          "url": "https://www.ibm.com/think/topics/data-storage"
+        },
+        {
+          "title": "What Is Data Storage? Types and Architectures | Snowflake",
+          "url": "https://www.snowflake.com/en/data-engineering/data-storage/"
+        },
+        {
+          "title": "What Is Data Storage? - Palo Alto Networks",
+          "url": "https://www.paloaltonetworks.com/cyberpedia/data-storage"
+        },
+        {
+          "title": "What Is Data Storage? A Complete Guide and Glossary for Modern IT",
+          "url": "https://www.cdw.com/content/cdw/en/articles/datacenter/what-is-data-storage-guide-and-glossary.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/performance-fundamentals",
+      "query": "performance fundamentals explained",
+      "hits": [
+        {
+          "title": "Performance - Engineering Fundamentals Playbook",
+          "url": "https://microsoft.github.io/code-with-engineering-playbook/non-functional-requirements/performance/"
+        },
+        {
+          "title": "Performance fundamentals - Performance | MDN",
+          "url": "https://monge.univ-eiffel.fr/~forax/MDN/en-US/docs/Web/Performance/Guides/Fundamentals.html"
+        },
+        {
+          "title": "Performance Explained | IT Glossary",
+          "url": "https://it-glossary.org/term/performance/"
+        },
+        {
+          "title": "Performance - explained simply",
+          "url": "https://eisenhorn.com/en-li/training/glossary/performance-capacity/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/scalability-fundamentals",
+      "query": "scalability fundamentals explained",
+      "hits": [
+        {
+          "title": "Scalability - Engineering Fundamentals Playbook",
+          "url": "https://microsoft.github.io/code-with-engineering-playbook/non-functional-requirements/scalability/"
+        },
+        {
+          "title": "ChatWhole Learn — Free Programming & Data Science Tutorials",
+          "url": "https://chatwhole.com/learn/system-design/02-scalability-fundamentals/"
+        },
+        {
+          "title": "Scalability — Kieran Potts",
+          "url": "https://kieranpotts.com/garden/scalability"
+        },
+        {
+          "title": "Scalability Basics | System Designer",
+          "url": "https://www.systemdesigner.net/fundamentals/scalability-basics"
+        }
+      ]
+    },
+    {
+      "path": "/topics/reliability-and-availability",
+      "query": "reliability and availability explained",
+      "hits": [
+        {
+          "title": "c01.indd",
+          "url": "https://catalogimages.wiley.com/images/db/pdf/9780470604656.excerpt.pdf#page=3"
+        },
+        {
+          "title": "Cambridge University Press",
+          "url": "https://assets.cambridge.org/97811070/99500/excerpt/9781107099500_excerpt.pdf#page=6"
+        },
+        {
+          "title": "Reliability vs. Availability: Key System Metrics | Atlassian",
+          "url": "https://www.atlassian.com/incident-management/kpis/reliability-vs-availability"
+        },
+        {
+          "title": "e. Reliability and Maintainability",
+          "url": "https://www.fai.gov/sites/fai/files/2022-02/FAI-Project-Managers-Guidebook_Logo_Updated_2.6.22.pdf#page=106"
+        }
+      ]
+    },
+    {
+      "path": "/topics/system-design-workflow",
+      "query": "system design workflow explained",
+      "hits": [
+        {
+          "title": "What Is System Design in Software Engineering? A-to-Z Guide!",
+          "url": "https://www.oflox.com/blog/what-is-system-design-in-software-engineering/"
+        },
+        {
+          "title": "System Design for Beginners Course - YouTube",
+          "url": "https://www.youtube.com/watch?v=m8Icp_Cid5o"
+        },
+        {
+          "title": "02slide.pdf",
+          "url": "https://www.cs.utexas.edu/~scottm/cs303e/handouts/slides/liang/02slide_4up.pdf#page=10"
+        },
+        {
+          "title": "Software Design Workflow",
+          "url": "https://www.process.st/software-design-workflow/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/dns-architecture",
+      "query": "dns architecture architecture explained",
+      "hits": [
+        {
+          "title": "DNS Architecture in Windows Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/windows-server/networking/dns/dns-architecture?WT.mc_id=studentamb_165290"
+        },
+        {
+          "title": "DNS Architecture in Windows Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/windows-server/networking/dns/resource-record-types"
+        },
+        {
+          "title": "DNS Architecture in Windows Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-architecture"
+        },
+        {
+          "title": "How DNS works: DNS architecture, resolution, and propagation explained",
+          "url": "https://www.manageengine.com/products/oputils/tech-topics/how-dns-works.html?dns-forwarding-opu="
+        }
+      ]
+    },
+    {
+      "path": "/topics/load-balancing",
+      "query": "load balancing architecture explained",
+      "hits": [
+        {
+          "title": "What is Load Balancing? - Load Balancing Algorithm Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/load-balancing/"
+        },
+        {
+          "title": "What is Load Balancing? - Load Balancing Algorithm Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/load-balancing/?pg=comparison_bottom_contextual_links%5C"
+        },
+        {
+          "title": "Load Balancing in Distributed Systems | AWS Builder Center",
+          "url": "https://builder.aws.com/content/3HKYT1QMXxutVqQMDDN4K8ASEy5"
+        },
+        {
+          "title": "What Is Load Balancing | Lenovo US",
+          "url": "https://www.lenovo.com/us/en/knowledgebase/what-is-load-balancing/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/reverse-proxies",
+      "query": "reverse proxies architecture explained",
+      "hits": [
+        {
+          "title": "What Is A Reverse Proxy? | Proxy Servers Explained",
+          "url": "https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/?utm_source=pocket_mylist"
+        },
+        {
+          "title": "Reverse Proxy Explained: How It Works and Why It Matters | Dyeware",
+          "url": "https://www.dyeware.com/resources/reverse-proxies-explained"
+        },
+        {
+          "title": "What Is A Reverse Proxy? | Proxy Servers Explained",
+          "url": "https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/?utm_source=chatgpt.com"
+        },
+        {
+          "title": "What is Reverse Proxy? | HTTPS and Routing Explained",
+          "url": "https://www.techiebroadband.com/post/what-is-reverse-proxy"
+        }
+      ]
+    },
+    {
+      "path": "/topics/caching-fundamentals",
+      "query": "caching fundamentals architecture explained",
+      "hits": [
+        {
+          "title": "Caching Guidance - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-sg/azure/architecture/best-practices/caching"
+        },
+        {
+          "title": "What is Caching and How it Works | AWS",
+          "url": "https://aws.amazon.com/caching/?trk=faq_card%5C"
+        },
+        {
+          "title": "Understanding Caching: Principles, Architecture, and Practical Guide - scmGalaxy",
+          "url": "https://www.scmgalaxy.com/tutorials/understanding-caching-principles-architecture-and-practical-guide/"
+        },
+        {
+          "title": "Fundamentals of System Design (Try Exponent) | Course Notes",
+          "url": "https://courses.dwf.dev/docs/system-design/fundamentals/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/redis-architecture",
+      "query": "redis architecture architecture explained",
+      "hits": [
+        {
+          "title": "Chapter 1: Redis Architecture - System Design Architecture Handbook",
+          "url": "https://system.supanroy.com/chapter_1_redis_architecture/"
+        },
+        {
+          "title": "What is Redis? In-memory database, cache, and message broker",
+          "url": "https://redis.io/tutorials/what-is-redis/"
+        },
+        {
+          "title": "Database Architecture",
+          "url": "https://redis.io/glossary/database-architecture/"
+        },
+        {
+          "title": "Redis Explained - by Mahdi Yusuf",
+          "url": "https://architecturenotes.co/p/redis"
+        }
+      ]
+    },
+    {
+      "path": "/topics/cdn-architecture",
+      "query": "cdn architecture architecture explained",
+      "hits": [
+        {
+          "title": "What Is CDN Architecture? Components & Design | Fastly",
+          "url": "https://www.fastly.com/learning/what-is-cdn-architecture"
+        },
+        {
+          "title": "What Is CDN Architecture? Components & Design | Fastly",
+          "url": "https://quic.fastly.com/learning/what-is-cdn-architecture"
+        },
+        {
+          "title": "CDN guidance - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/cdn"
+        },
+        {
+          "title": "Content Delivery Network (CDN) Reference Architecture · Cloudflare Reference Architecture docs",
+          "url": "https://developers.cloudflare.com/reference-architecture/architectures/cdn/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-indexing",
+      "query": "database indexing architecture explained",
+      "hits": [
+        {
+          "title": "Database System Concepts, Seventh Edition",
+          "url": "https://www.mpgcamb.com/wp-content/uploads/2024/12/Abraham-Silberschatz-Henry-F.-Korth-S.-Sudarshan-Database-System-Concepts-McGraw-Hill-Education-2019.pdf#page=655"
+        },
+        {
+          "title": "Indexing in Grokking Software Architecture · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/tensor-indexing--language-feature/grokking-software-architecture"
+        },
+        {
+          "title": "Database index",
+          "url": "https://en.wikipedia.org/wiki/Database_index"
+        },
+        {
+          "title": "# MUTHAYAMMAL ENGINEERING COLLEGE",
+          "url": "https://mec.edu.in/mvlc/lecture_handouts/l_cse/lh_dbms.pdf#page=91"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-replication",
+      "query": "database replication architecture explained",
+      "hits": [
+        {
+          "title": "What is Database Replication and How Does it Work?",
+          "url": "https://www.techtarget.com/data-technologies/definition/database-replication"
+        },
+        {
+          "title": "What is Data Replication? - Data Replication Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/data-replication/"
+        },
+        {
+          "title": "Replication a",
+          "url": "https://api.pageplace.de/preview/DT0400.9781847199713_A23441858/preview-9781847199713_A23441858.pdf#page=21"
+        },
+        {
+          "title": "Data replication explained: types, examples & use cases",
+          "url": "https://redis.io/blog/what-is-data-replication/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-partitioning",
+      "query": "database partitioning architecture explained",
+      "hits": [
+        {
+          "title": "Scalable Database Fundamentals - Foundations of Scalable Systems: Designing Distributed Architectures",
+          "url": "https://erenow.org/common/foundations-scalable-systems-designing-distributed-architectures/10.php"
+        },
+        {
+          "title": "Microsoft Word - twp_partitioning_19c_2019_02.docx",
+          "url": "https://www.oracle.com/a/tech/docs/database/partitioning-technical-brief-12c.pdf#page=5"
+        },
+        {
+          "title": "VLDB and Partitioning Guide",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/18/vldbg/vldb-and-partitioning-guide.pdf#page=43"
+        },
+        {
+          "title": "Partitioning Concepts",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/vldbg/partition-concepts.html?source=%3Aow%3Alp%3Acpo%3A%3A%2C%3Aow%3Alp%3Acpo%3A%3A%2C%3Aow%3Alp%3Acpo%3A%3A%2C%3Aow%3Alp%3Acpo%3A%3A"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-transactions",
+      "query": "database transactions architecture explained",
+      "hits": [
+        {
+          "title": "Introduction - Architecture of DBMS, Organizational matters & Recap",
+          "url": "https://adrem.uantwerpen.be/files/db2-lect11.pdf#page=16"
+        },
+        {
+          "title": "8.3 Relational Database Management Systems - Introduction to Computer Science | OpenStax",
+          "url": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems"
+        },
+        {
+          "title": "ACID Properties in DBMS Explained | MongoDB",
+          "url": "https://www.mongodb.com/resources/basics/databases/acid-transactions?tck=docs"
+        },
+        {
+          "title": "Basic Knowledge of Database",
+          "url": "https://link.springer.com/chapter/10.1007/978-981-19-3032-4_2"
+        }
+      ]
+    },
+    {
+      "path": "/topics/message-queues",
+      "query": "message queues architecture explained",
+      "hits": [
+        {
+          "title": "What Is a Message Queue? | IBM",
+          "url": "https://www.ibm.com/think/topics/message-queues"
+        },
+        {
+          "title": "What is a Message Queue?",
+          "url": "https://aws.amazon.com/message-queue/"
+        },
+        {
+          "title": "Message Queues - System Design - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/system-design/message-queues-system-design/"
+        },
+        {
+          "title": "What Is a Message Broker? - Message Brokers Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/message-broker/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/event-driven-architecture",
+      "query": "event-driven architecture architecture explained",
+      "hits": [
+        {
+          "title": "What Is Event-Driven Architecture? | IBM",
+          "url": "https://www.ibm.com/think/topics/event-driven-architecture"
+        },
+        {
+          "title": "What is event-driven architecture? | Google Cloud",
+          "url": "https://cloud.google.com/discover/what-is-event-driven-architecture"
+        },
+        {
+          "title": "Event-Driven Architecture Style - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Event-Driven Architecture",
+          "url": "https://aws.amazon.com/event-driven-architecture//"
+        }
+      ]
+    },
+    {
+      "path": "/topics/object-storage",
+      "query": "object storage architecture explained",
+      "hits": [
+        {
+          "title": "What is Object Storage? Use cases & benefits | Google Cloud",
+          "url": "https://cloud.google.com/learn/what-is-object-storage"
+        },
+        {
+          "title": "What is Object Storage? - Object Storage Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/object-storage/"
+        },
+        {
+          "title": "What is Object Storage? | IBM",
+          "url": "https://www.ibm.com/think/topics/object-storage"
+        },
+        {
+          "title": "What Is Object Storage? How It Works & Uses | Snowflake",
+          "url": "https://www.snowflake.com/en/data-engineering/data-storage/object-storage/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/rate-limiting",
+      "query": "rate limiting architecture explained",
+      "hits": [
+        {
+          "title": "Rate Limiting Pattern - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/Azure/architecture/patterns/rate-limiting-pattern"
+        },
+        {
+          "title": "System Design Interview – An insider's guide, Second Edition: Step by Step Guide, Tips and 15 System Design Interview Questions with Detailed Solutions",
+          "url": "https://sbc.gov.sa/ar/buildingtechniquesreport/Documents/System%20Design%20Interview%20An%20Insider%E2%80%99s%20Guide%20by%20Alex%20Xu%20%28z-lib.org%29.pdf#page=51"
+        },
+        {
+          "title": "Rate Limiting | System Design Study",
+          "url": "https://www.systemdesignstudy.com/scalability/rate-limiting/"
+        },
+        {
+          "title": "System Design Interview – An insider's guide, Second Edition: Step by Step Guide, Tips and 15 System Design Interview Questions with Detailed Solutions",
+          "url": "https://sbc.gov.sa/ar/buildingtechniquesreport/Documents/System%20Design%20Interview%20An%20Insider%E2%80%99s%20Guide%20by%20Alex%20Xu%20%28z-lib.org%29.pdf#page=62"
+        }
+      ]
+    },
+    {
+      "path": "/topics/api-gateways",
+      "query": "api gateways architecture explained",
+      "hits": [
+        {
+          "title": "What Is an API Gateway? | IBM",
+          "url": "https://www.ibm.com/think/topics/api-gateway?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+        },
+        {
+          "title": "API gateways - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway"
+        },
+        {
+          "title": "What Is an API Gateway? | IBM",
+          "url": "https://www.ibm.com/think/topics/api-gateway"
+        },
+        {
+          "title": "What Is an API Gateway? Architecture & Use Cases - API7.ai",
+          "url": "https://api7.ai/learning-center/api-gateway-guide/what-is-an-api-gateway?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ]
+    },
+    {
+      "path": "/topics/object-oriented-programming",
+      "query": "object-oriented programming low level design examples",
+      "hits": [
+        {
+          "title": "Object-Oriented Programming",
+          "url": "https://www.state-machine.com/oop?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Beginning Software Engineering",
+          "url": "https://pctech.surftodigitalhorizon.com/Programs/Free-PDF-Tutorials/Beginning_Software_Engineering_2nd_Edition.pdf#page=196"
+        },
+        {
+          "title": "Low Level Design Basics - Astik Anand",
+          "url": "https://astikanand.github.io/techblogs/low-level-system-design/low-level-design-basics"
+        },
+        {
+          "title": "/LocalLibrary/Papers/OOPCern.frame",
+          "url": "https://www.slac.stanford.edu/pubs/slacpubs/5500/slac-pub-5629.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "path": "/topics/solid-principles",
+      "query": "solid principles low level design examples",
+      "hits": [
+        {
+          "title": "Design Principles | Hello Interview Low Level Design",
+          "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/design-principles"
+        },
+        {
+          "title": "Solid Design Principle | Day 1 | 5 Days Low Level System Design Challenge - YouTube",
+          "url": "https://www.youtube.com/watch?v=9P52y4d8gWc"
+        },
+        {
+          "title": "Using this guide | The SOLID principles | Design patterns for game development |",
+          "url": "https://www.crearevideogiochi.it/wp-content/uploads/2025/02/Level_up_your_code_with_design_patterns_and_SOLID_e-book.pdf#page=37"
+        },
+        {
+          "title": "Design Principles | Hello Interview Low Level Design",
+          "url": "https://benwendell.com/pdfs/lld-design-principles.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "path": "/topics/uml-diagrams",
+      "query": "uml diagrams low level design examples",
+      "hits": [
+        {
+          "title": "Microsoft PowerPoint - 1 - Introduction",
+          "url": "https://home.agh.edu.pl/~pszwed/pub/uml/UML-2.0-Tutorial.pdf#page=4"
+        },
+        {
+          "title": "PowerPoint Presentation",
+          "url": "https://people.dsv.su.se/~perjons/supcom_em/RequirementsModellingWithUMLUseCase.pdf#page=5"
+        },
+        {
+          "title": "Module 41: Software Engineering   UML - Overview",
+          "url": "https://cse.iitkgp.ac.in/~sourangshu/coursefiles/se24s/W10-C2-UML-1.pdf#page=19"
+        },
+        {
+          "title": "Low-Level Design Diagrams | Learn with Danish",
+          "url": "https://learn.danishraza.dev/low-level-design/diagrams"
+        }
+      ]
+    },
+    {
+      "path": "/topics/creational-design-patterns",
+      "query": "creational design patterns low level design examples",
+      "hits": [
+        {
+          "title": "Design Patterns for Low-Level Design (LLD) | PRISM",
+          "url": "https://www.prismhld.com/low-level-design-patterns"
+        },
+        {
+          "title": "Creational Design Patterns - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/system-design/creational-design-pattern/"
+        },
+        {
+          "title": "General | Creational Design Patterns | Codecademy",
+          "url": "https://www.codecademy.com/resources/docs/general/creational-design-patterns"
+        },
+        {
+          "title": "Introduction to Creational Patterns | Low Level Design Mastery",
+          "url": "https://www.lowleveldesignmastery.com/design-patterns/creational/00-introduction-to-creational-patterns/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/structural-design-patterns",
+      "query": "structural design patterns low level design examples",
+      "hits": [
+        {
+          "title": "Design Patterns | Hello Interview Low Level Design",
+          "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/patterns"
+        },
+        {
+          "title": "Structural patterns | VG",
+          "url": "https://sdeway.com/low-level-design/patterns/structural-patterns/"
+        },
+        {
+          "title": "Design Patterns for Low-Level Design (LLD) | PRISM",
+          "url": "https://www.prismhld.com/low-level-design-patterns"
+        },
+        {
+          "title": "ECSS-E-HB-40A",
+          "url": "https://ecss.nl/wp-content/uploads/handbooks/ecss-e-hb/ECSS-E-HB-40A11December2013.pdf#page=71"
+        }
+      ]
+    },
+    {
+      "path": "/topics/behavioral-design-patterns",
+      "query": "behavioral design patterns low level design examples",
+      "hits": [
+        {
+          "title": "Behavioural Patterns | VG",
+          "url": "https://sdeway.com/low-level-design/patterns/behavioural-patterns/"
+        },
+        {
+          "title": "Design Patterns | Hello Interview Low Level Design",
+          "url": "https://www.hellointerview.com/learn/low-level-design/in-a-hurry/patterns"
+        },
+        {
+          "title": "Maz Development Directory - 'Design Patterns: Behavioral (Part 1)'",
+          "url": "https://mazyod.com/blog/2013/12/12/design-patterns-behavioral-part-1/"
+        },
+        {
+          "title": "Behavioral Design Patterns (Intro)",
+          "url": "https://www.gofpattern.com/design-patterns/module6/intro-behavioral-designPatterns.php"
+        }
+      ]
+    },
+    {
+      "path": "/topics/dependency-injection",
+      "query": "dependency injection low level design examples",
+      "hits": [
+        {
+          "title": "Dependency Inversion Principle",
+          "url": "https://www.oodesign.com/dependency-inversion-principle"
+        },
+        {
+          "title": "Design Principles | Hello Interview Low Level Design",
+          "url": "https://benwendell.com/pdfs/lld-design-principles.pdf#page=10"
+        },
+        {
+          "title": "Dependency injection in Low-Level Design | Simvora",
+          "url": "https://simvora.dev/concepts/lld/dependency-injection"
+        },
+        {
+          "title": "# Dependency Inversion Principle",
+          "url": "https://www.monterail.com/hubfs/PDF%20content/SOLID_cheatsheet.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "path": "/topics/repository-pattern",
+      "query": "repository pattern low level design examples",
+      "hits": [
+        {
+          "title": "Repository Pattern",
+          "url": "https://www.cosmicpython.com/book/chapter_02_repository"
+        },
+        {
+          "title": "GitHub - ShyrenMore/LLD-interview-usecases-in-Spring-Boot: Implementation of commonly asked Low-Level-Design (LLD) interview usecases and questions in Spring Boot · GitHub",
+          "url": "https://github.com/ShyrenMore/LLD-interview-usecases-in-Spring-Boot"
+        },
+        {
+          "title": "GitHub - amit0117/low_level_design · GitHub",
+          "url": "https://github.com/amit0117/low_level_design"
+        },
+        {
+          "title": "UMLBoard",
+          "url": "https://www.umlboard.com/design-patterns/repository.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/clean-architecture",
+      "query": "clean architecture low level design examples",
+      "hits": [
+        {
+          "title": "Clean Architecture: A Craftsman's Guide to Software Structure and Design (Robert C. Martin Series)",
+          "url": "https://raw.githubusercontent.com/sdcuike/Clean-Code-Collection-Books/master/Clean%20Architecture%20A%20Craftsman%27s%20Guide%20to%20Software%20Structure%20and%20Design.pdf#page=150"
+        },
+        {
+          "title": "Clean Architecture",
+          "url": "https://plefebvre91.github.io/resources/clean-architecture.pdf#page=1"
+        },
+        {
+          "title": "Understand the Theory behind Clean Architecture | by Teddy Morin | Level Up Coding",
+          "url": "https://levelup.gitconnected.com/understand-the-theory-behind-clean-architecture-4d4b4e9bfcb3"
+        },
+        {
+          "title": "Clean Architecture: A Craftsman's Guide to Software Structure and Design (Robert C. Martin Series)",
+          "url": "https://sumiratjourney.wordpress.com/wp-content/uploads/2026/11/clean-architecture-a-craftsmans-guide-to-software-structure-and-design.pdf#page=150"
+        }
+      ]
+    },
+    {
+      "path": "/topics/domain-driven-design",
+      "query": "domain-driven design low level design examples",
+      "hits": [
+        {
+          "title": "Modeling a Domain With Domain-Driven Design From Scratch | DDD - YouTube",
+          "url": "https://www.youtube.com/watch?v=fO2T5tRu3DE"
+        },
+        {
+          "title": "Domain-Driven Design - Speaker Deck",
+          "url": "https://speakerdeck.com/ivanpaulovich/domain-driven-design"
+        },
+        {
+          "title": "GitHub - ddd-by-examples/factory: The missing, complete example of Domain-Driven Design enterprise application backed by Spring stack · GitHub",
+          "url": "https://github.com/ddd-by-examples/factory"
+        },
+        {
+          "title": "Domain-driven design (DDD) — Kieran Potts",
+          "url": "https://kieranpotts.com/garden/domain-driven-design.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/concurrency-fundamentals",
+      "query": "concurrency fundamentals low level design examples",
+      "hits": [
+        {
+          "title": "Introduction to Concurrency | Hello Interview Low Level Design",
+          "url": "https://www.hellointerview.com/learn/low-level-design/concurrency/intro?dslateid=cmlz3dswl018d3cad1onzd8au&dslateposition=1"
+        },
+        {
+          "title": "Microsoft PowerPoint - 02-LowLevelShMem",
+          "url": "https://www.cl.cam.ac.uk/teaching/1415/ConcDisSys/02-LowLevelShMem-2up.pdf#page=1"
+        },
+        {
+          "title": "Introduction to Concurrency | Hello Interview Low Level Design",
+          "url": "https://www.hellointerview.com/learn/low-level-design/concurrency/intro"
+        },
+        {
+          "title": "Concurrency Fundamentals",
+          "url": "https://circlecoder.com/low-level-design/concurrency-fundamentals"
+        }
+      ]
+    },
+    {
+      "path": "/topics/lld-interview-practice",
+      "query": "lld interview practice low level design examples",
+      "hits": [
+        {
+          "title": "Low Level Design Guided Practice",
+          "url": "https://www.hellointerview.com/practice/low-level-design"
+        },
+        {
+          "title": "Mock Low Level System Design Interview with Qualcomm Sr. Engineer - Design Meeting Scheduler - YouTube",
+          "url": "https://www.youtube.com/watch?v=MRx40JVmmF4"
+        },
+        {
+          "title": "Low-Level Design Interview Questions: LLD Rounds | Natively",
+          "url": "https://heynatively.com/interview-questions/low-level-design"
+        },
+        {
+          "title": "ChatGPT Mock LLD Interview | ChatGPT Solves Low Level Design Question | Cricbuzz LLD by ChatGPT - YouTube",
+          "url": "https://www.youtube.com/watch?v=ZagqfI3biq0"
+        }
+      ]
+    },
+    {
+      "path": "/topics/hld-fundamentals",
+      "query": "hld fundamentals architecture explained",
+      "hits": [
+        {
+          "title": "HLD Fundamentals | Backend Engineering Knowledge Base",
+          "url": "https://taukhir.github.io/shopverse-docs/architecture/hld-lld/HLD-FUNDAMENTALS/"
+        },
+        {
+          "title": "# STRUCTURED ANALYSIS & DESIGN",
+          "url": "https://www.imit.ac.in/assets/documents/lecture-notes/lecture-notes-mca/se.pdf#page=87"
+        },
+        {
+          "title": "CSE 6TH  SEMESTER",
+          "url": "https://gpkaimur.ac.in/uploads/notes/notes_1772456070_1832.pdf#page=66"
+        },
+        {
+          "title": "Embedded Product Design Engineer (1).cdr",
+          "url": "https://essc-india.org/images/participanthandbook/ENGLISH-71/PH_English_Embedded%20Product%20Design%20Engineer%20Technical%20Lead_ELE_Q1403_V3.0.pdf#page=26"
+        }
+      ]
+    },
+    {
+      "path": "/topics/monolithic-architecture",
+      "query": "monolithic architecture architecture explained",
+      "hits": [
+        {
+          "title": "What is Monolithic Architecture? | IBM",
+          "url": "https://www.ibm.com/think/topics/monolithic-architecture"
+        },
+        {
+          "title": "What is monolithic architecture in software? | Definition from TechTarget",
+          "url": "https://whatis.techtarget.com/definition/monolithic-architecture/"
+        },
+        {
+          "title": "Monolithic architecture",
+          "url": "https://en.wikipedia.org/wiki/Monolithic_architecture"
+        },
+        {
+          "title": "What is monolithic architecture in software?",
+          "url": "https://www.techtarget.com/news/monolithic-architecture/872302/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/microservices-architecture",
+      "query": "microservices architecture architecture explained",
+      "hits": [
+        {
+          "title": "Microservices Architecture Style - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/"
+        },
+        {
+          "title": "Microservices Architecture Style - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/architecture/microservices/"
+        },
+        {
+          "title": "Microservices Guide",
+          "url": "https://martinfowler.com/microservices/"
+        },
+        {
+          "title": "What is Microservices Architecture? - Microservices Architecture Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/microservices-architecture/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/service-communication",
+      "query": "service communication architecture explained",
+      "hits": [
+        {
+          "title": "Understanding the Communication Service Architecture",
+          "url": "https://docs.oracle.com/communications/E64613_01/doc.61/e64618/com_about.htm"
+        },
+        {
+          "title": "Service communication: explained in 3 Manning books · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/service-communication--domain-concept"
+        },
+        {
+          "title": "Dr. P. Deivendran, Associate Professor, Department of IT",
+          "url": "https://velammalitech.edu.in/wp-content/uploads/2024/10/2.2.1_b_IT_Final2023-2024.pdf#page=17"
+        },
+        {
+          "title": "No Title",
+          "url": "https://lig-membres.imag.fr/krakowia/Files/MW-Book/Chapters/XComm/comm-body.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/service-discovery",
+      "query": "service discovery architecture explained",
+      "hits": [
+        {
+          "title": "Web Services Architecture",
+          "url": "https://www.w3.org/TR/ws-arch/"
+        },
+        {
+          "title": "Service Discovery Explained | Consul | HashiCorp Developer",
+          "url": "https://developer.hashicorp.com/consul/docs/use-case/service-discovery?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Service Discovery Explained | Consul | HashiCorp Developer",
+          "url": "https://docs.hashicorp.com/consul/docs/use-case/service-discovery"
+        },
+        {
+          "title": "Srv Discovery | Architecture Design Patterns | Microservices Tutorial",
+          "url": "https://www.swiftorial.com/tutorials/software_architecture/microservices/architecture_design_patterns/srv_discovery/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/api-design-at-scale",
+      "query": "api design at scale architecture explained",
+      "hits": [
+        {
+          "title": "API Architecture: Layers, Components, Types & Best Practices",
+          "url": "https://www.astera.com/type/blog/api-architecture?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "On the Design, Development, and Testing of",
+          "url": "https://insights.sei.cmu.edu/documents/5953/On_the_Design_Development_and_Testing_of_Modern_APIs.pdf#page=60"
+        },
+        {
+          "title": "4. Services and API Management: The API Architecture - Data Management at Scale [Book]",
+          "url": "https://www.oreilly.com/library/view/data-management-at/9781492054771/ch04.html"
+        },
+        {
+          "title": "Future of engineering",
+          "url": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2026/api-governance-agentic-ai.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-architecture",
+      "query": "database architecture architecture explained",
+      "hits": [
+        {
+          "title": "What Is Database Architecture? | MongoDB",
+          "url": "https://www.mongodb.com/resources/basics/databases/database-architecture"
+        },
+        {
+          "title": "Database Architecture",
+          "url": "https://redis.io/glossary/database-architecture/"
+        },
+        {
+          "title": "What Is Database Architecture? | MongoDB",
+          "url": "https://www.mongodb.com/resources/basics/databases/database-architecture?msockid=3253e003069e63d20bfcf6de07fd6253"
+        },
+        {
+          "title": "What Is Database Architecture? | MongoDB",
+          "url": "https://www.mongodb.com/resources/basics/databases/database-architecture?msockid=3f71c02118a663011ac9d6c919e962de"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-caching",
+      "query": "distributed caching architecture explained",
+      "hits": [
+        {
+          "title": "What is a Distributed Cache? | Hazelcast",
+          "url": "https://hazelcast.com/foundations/caching/distributed-cache/"
+        },
+        {
+          "title": "Application Modernization - Architecture Styles, Trade-offs and Practices (Working)",
+          "url": "https://www.redhat.com/tracks/_pfcdn/assets/10330/contents/430073/7bad8a07-d9f0-4465-be1f-a4d591350eee.pdf#page=61"
+        },
+        {
+          "title": "Understanding Distributed Caching - NCache",
+          "url": "https://www.alachisoft.com/foundations/distributed-systems/understanding-distributed-caching/"
+        },
+        {
+          "title": "Cache Layer Architecture: A Practical Guide to Speed & Scale",
+          "url": "https://redis.io/blog/cache-layer-architecture-guide/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/data-consistency",
+      "query": "data consistency architecture explained",
+      "hits": [
+        {
+          "title": "Data Consistency Explained: Guide for 2024",
+          "url": "https://atlan.com/data-consistency-101/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Data consistency",
+          "url": "https://en.wikipedia.org/wiki/Data_consistency"
+        },
+        {
+          "title": "Application Consistency: Programming Models For Reliable Apps",
+          "url": "https://www.ituonline.com/blogs/designing-applications-with-effective-programming-models-for-consistency/"
+        },
+        {
+          "title": "Strong Consistency - Foundations of Scalable Systems: Designing Distributed Architectures",
+          "url": "https://erenow.org/common/foundations-scalable-systems-designing-distributed-architectures/12.php"
+        }
+      ]
+    },
+    {
+      "path": "/topics/cap-theorem",
+      "query": "cap theorem architecture explained",
+      "hits": [
+        {
+          "title": "What is the CAP Theorem? | Hazelcast",
+          "url": "https://hazelcast.com/foundations/distributed-computing/cap-theorem/"
+        },
+        {
+          "title": "CAP Theorem in System Design - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/courses/amazon-solution-architect-interview/system-design-interviews/cap-theorem"
+        },
+        {
+          "title": "CAP Theorem - System Design for Beginners | NeetCode",
+          "url": "https://neetcode.io/courses/system-design-for-beginners/cap-theorem"
+        },
+        {
+          "title": "The CAP FAQ | Paper Trail",
+          "url": "https://www.the-paper-trail.org/page/cap-faq/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-transactions",
+      "query": "distributed transactions architecture explained",
+      "hits": [
+        {
+          "title": "What is a Distributed Transaction? | Hazelcast",
+          "url": "https://hazelcast.com/foundations/distributed-computing/distributed-transaction/"
+        },
+        {
+          "title": "Chapter 6: Distributed… · Think Distributed Systems | Manning",
+          "url": "https://www.manning.com/preview/think-distributed-systems/chapter-6"
+        },
+        {
+          "title": "Microsoft Word - Distributed Transactions - June 2010.doc",
+          "url": "https://www.oracle.com/technetwork/database/clustering/overview/distributed-transactions-and-xa-163941.pdf#page=4"
+        },
+        {
+          "title": "Patterns for distributed transactions within a microservices architecture | Red Hat Developer",
+          "url": "https://developers.redhat.com/blog/2018/10/01/patterns-for-distributed-transactions-within-a-microservices-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/eventual-consistency-in-practice",
+      "query": "eventual consistency in practice architecture explained",
+      "hits": [
+        {
+          "title": "Architecting Safe Eventually Consistent Systems",
+          "url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/bf00bcda-4046-4ea9-a027-ebf0d2a5e43c/content#page=44"
+        },
+        {
+          "title": "Eventual Consistency in Practice - EventSourcingDB",
+          "url": "https://docs.eventsourcingdb.io/best-practices/eventual-consistency-in-practice/"
+        },
+        {
+          "title": "Understanding Eventual Consistency",
+          "url": "https://software.imdea.org/~gotsman/papers/distrmm.pdf#page=3"
+        },
+        {
+          "title": "# De-mystifying “eventual consistency” in distributed systems",
+          "url": "https://www.oracle.com/technetwork/consistency-explained-1659908.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-messaging",
+      "query": "distributed messaging architecture explained",
+      "hits": [
+        {
+          "title": "Distributed Messaging System | System Design - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/system-design/distributed-messaging-system-system-design/"
+        },
+        {
+          "title": "Message-driven - Multi-agent Reference Architecture",
+          "url": "https://microsoft.github.io/multi-agent-reference-architecture/docs/agents-communication/Message-Driven.html"
+        },
+        {
+          "title": "Introduction - Enterprise Integration Patterns",
+          "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/Introduction.html"
+        },
+        {
+          "title": "Introduction to Messaging System | Learn System Design",
+          "url": "https://www.designgurus.io/learn-system-design/introduction-to-messaging-system"
+        }
+      ]
+    },
+    {
+      "path": "/topics/fault-tolerance",
+      "query": "fault tolerance architecture explained",
+      "hits": [
+        {
+          "title": "Fault tolerance | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/topic/fault-tolerance/"
+        },
+        {
+          "title": "Fault tolerance | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/area/fault-tolerance/"
+        },
+        {
+          "title": "What is Fault Tolerance? | Glossary | HPE INT",
+          "url": "https://www.hpe.com/int/en/what-is/fault-tolerance.html"
+        },
+        {
+          "title": "Fault tolerant computing | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/topic/fault-tolerant-computing/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/high-availability",
+      "query": "high availability architecture explained",
+      "hits": [
+        {
+          "title": "High availability | ArcGIS Architecture Center",
+          "url": "https://architecture.arcgis.com/en/framework/architecture-pillars/reliability/high-availability.html"
+        },
+        {
+          "title": "What Is High Availability?",
+          "url": "https://www.cisco.com/site/us/en/learn/topics/networking/what-is-high-availability.html"
+        },
+        {
+          "title": "What is High Availability? | IBM",
+          "url": "https://www.ibm.com/think/topics/high-availability"
+        },
+        {
+          "title": "What is High Availability? - High Availability Systems Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/high-availability/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-systems-fundamentals",
+      "query": "distributed systems fundamentals architecture explained",
+      "hits": [
+        {
+          "title": "What Are Distributed Systems? | IBM",
+          "url": "https://www.ibm.com/think/topics/distributed-systems/jcr%3Acontent"
+        },
+        {
+          "title": "Distributed Systems Foundations and Communication",
+          "url": "https://people.cs.rutgers.edu/pxk/classes/417/notes/intro-guide.html"
+        },
+        {
+          "title": "Distributed Systems Foundations and Communication",
+          "url": "https://pk.org/classes/417/notes/intro-guide.html"
+        },
+        {
+          "title": "A brief introduction to distributed systems",
+          "url": "https://link.springer.com/article/10.1007/s00607-016-0508-7"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-consensus",
+      "query": "distributed consensus architecture explained",
+      "hits": [
+        {
+          "title": "# Tutorial: Consensus Algorithms from Classical to Blockchain: Quickly Program, Configure, Run, and Check",
+          "url": "https://www3.cs.stonybrook.edu/~stoller/papers/icdcs2024.pdf#page=1"
+        },
+        {
+          "title": "Google SRE: Distributed Consensus algorithms and CAP Theorem",
+          "url": "https://sre.google/sre-book/managing-critical-state/"
+        },
+        {
+          "title": "Consensus in Think Distributed Systems · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/consensus--domain-concept/think-distributed-systems"
+        },
+        {
+          "title": "Chapter 10: Distributed consensus · what you will learn in Think Distributed Systems",
+          "url": "https://livebook.manning.com/learn/think-distributed-systems/chapter-10"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-coordination",
+      "query": "distributed coordination architecture explained",
+      "hits": [
+        {
+          "title": "What is a Distributed Architecture? - Distributed Systems Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/distributed-architecture/"
+        },
+        {
+          "title": "2.3.3.3 **Distributed, Layered Architecture**",
+          "url": "https://gridarchitecture.pnnl.gov/media/Modern-Distribution-Grid-Volume-III.pdf#page=25"
+        },
+        {
+          "title": "What Are Distributed Systems? | IBM",
+          "url": "https://www.ibm.com/think/topics/distributed-systems/jcr%3Acontent"
+        },
+        {
+          "title": "Distributed Calculus and Coordination",
+          "url": "https://computerscience.unicam.it/merelli/calcolo11/l2.pdf#page=52"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-id-generation",
+      "query": "distributed id generation architecture explained",
+      "hits": [
+        {
+          "title": "Distributed ID Generation | System Design — Paper to Code",
+          "url": "https://papertocode.dev/system-design/distributed-id-generation"
+        },
+        {
+          "title": "Detailed Explanation of Distributed ID-ByteNews",
+          "url": "https://www.bytebits.cn/archives/detailedexplanationofdistributedid"
+        },
+        {
+          "title": "Scalability concepts: distributed ID generation",
+          "url": "https://avikdas.com/2020/03/23/scalability-concepts-distributed-id-generation.html"
+        },
+        {
+          "title": "Distributed ID Generation | System Design Guide",
+          "url": "https://makeitcoder.com/distributed-id-generation/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/apache-kafka-architecture",
+      "query": "apache kafka architecture architecture explained",
+      "hits": [
+        {
+          "title": "Introduction | Apache Kafka",
+          "url": "https://kafka.apache.org/intro/"
+        },
+        {
+          "title": "Design | Apache Kafka",
+          "url": "https://kafka.apache.org/design/"
+        },
+        {
+          "title": "TIBCO solution brief",
+          "url": "https://www.tibco.com/content/dam/tibco/documents/data-sheet/getting-started-with-apache-kafka.pdf#page=1"
+        },
+        {
+          "title": "Understanding Apache Kafka: Distributed streaming concepts | IBM Cloud Docs",
+          "url": "https://cloud.ibm.com/docs/EventStreams-gen2?topic=EventStreams-gen2-apache_kafka"
+        }
+      ]
+    },
+    {
+      "path": "/topics/message-delivery-guarantees",
+      "query": "message delivery guarantees architecture explained",
+      "hits": [
+        {
+          "title": "Web Services Architecture",
+          "url": "https://www.w3.org/TR/ws-arch/"
+        },
+        {
+          "title": "Web Services Architecture",
+          "url": "https://www.w3.org/TR/ws-arch/wsa.pdf#page=27"
+        },
+        {
+          "title": "Guarantees",
+          "url": "https://historicalmodeling.com/distributed-systems/guarantees.html"
+        },
+        {
+          "title": "Delivery guarantee in Kafka for Architects · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/delivery-guarantee--domain-concept/kafka-for-architects"
+        }
+      ]
+    },
+    {
+      "path": "/topics/data-replication-strategies",
+      "query": "data replication strategies architecture explained",
+      "hits": [
+        {
+          "title": "What is Data Replication? - Data Replication Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/data-replication/"
+        },
+        {
+          "title": "What Is Data Replication? | Cloudera",
+          "url": "https://www.cloudera.com/resources/faqs/data-replication.html"
+        },
+        {
+          "title": "11.4.1: Data Replication Strategies - Engineering LibreTexts",
+          "url": "https://eng.libretexts.org/Courses/De_Anza_College/Introduction_to_Cloud_Computing/11%3A_Data_Management_in_the_Cloud/11.04%3A_Data_Replication_Strategies_and_Consistency_Models/11.4.01%3A_Data_Replication_Strategies"
+        },
+        {
+          "title": "What Is Data Replication? Types, Strategies & Use Cases",
+          "url": "https://www.astera.com/type/blog/data-replication"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-databases",
+      "query": "distributed databases architecture explained",
+      "hits": [
+        {
+          "title": "What is a Distributed Database? - Distributed Databases Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/distributed-database/"
+        },
+        {
+          "title": "What Is a Distributed Database? | Oracle Europe",
+          "url": "https://www.oracle.com/europe/database/distributed-database/what-is-distributed-database/"
+        },
+        {
+          "title": "What Is A Distributed Database? | MongoDB",
+          "url": "https://www.mongodb.com/resources/basics/databases/distributed-database"
+        },
+        {
+          "title": "What Is a Distributed Database?",
+          "url": "https://www.oracle.com/database/distributed-database/what-is-distributed-database/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-transaction-patterns",
+      "query": "distributed transaction patterns architecture explained",
+      "hits": [
+        {
+          "title": "Patterns for distributed transactions within a microservices architecture | Red Hat Developer",
+          "url": "https://developers.redhat.com/blog/2018/10/01/patterns-for-distributed-transactions-within-a-microservices-architecture"
+        },
+        {
+          "title": "Distributed transaction in Microservices Patterns, Second Edition · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/distributed-transaction--domain-concept/microservices-patterns-second-edition"
+        },
+        {
+          "title": "# Distributed transactions",
+          "url": "https://people.kth.se/~johanmon/courses/id2201/lectures/dtransactions.pdf#page=1"
+        },
+        {
+          "title": "Distributed Transactions: Ensuring Consistent State Across Systems | Software Patterns Lexicon",
+          "url": "https://softwarepatternslexicon.com/stream-processing/delivery-semantics/distributed-transactions/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/event-sourcing",
+      "query": "event sourcing architecture explained",
+      "hits": [
+        {
+          "title": "Event Sourcing Pattern - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing"
+        },
+        {
+          "title": "Virtual Panel: Succeeding with Event Sourcing - InfoQ",
+          "url": "https://www.infoq.com/articles/panel-event-sourcing/"
+        },
+        {
+          "title": "Event Sourcing",
+          "url": "https://martinfowler.com/eaaDev/EventSourcing.html?trk=public_post_comment-text"
+        },
+        {
+          "title": "Event Sourcing Pattern - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/architecture/patterns/event-sourcing?WT.mc_id=DT-MVP-10953"
+        }
+      ]
+    },
+    {
+      "path": "/topics/cqrs-architecture",
+      "query": "cqrs architecture architecture explained",
+      "hits": [
+        {
+          "title": "CQRS",
+          "url": "https://martinfowler.com/bliki/CQRS.html?source=post_page---------------------------"
+        },
+        {
+          "title": "CQRS",
+          "url": "https://martinfowler.com/bliki/CQRS.html?source=post_page-----57d33464cb21---------------------------------------"
+        },
+        {
+          "title": "CQRS Pattern - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs"
+        },
+        {
+          "title": "Command Query Responsibility Segregation (CQRS) :: Akka Guide",
+          "url": "https://doc.akka.io/libraries/guide/concepts/cqrs.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-failure-handling",
+      "query": "distributed failure handling architecture explained",
+      "hits": [
+        {
+          "title": "Design resilient systems | Well-Architected Framework | HashiCorp Developer",
+          "url": "https://docs.hashicorp.com/well-architected-framework/design-resilient-systems/principles/distributed-systems"
+        },
+        {
+          "title": "Distributed Systems Foundations",
+          "url": "https://pk.org/classes/417/notes/intro.html"
+        },
+        {
+          "title": "5. **Failure handling**",
+          "url": "https://mrcet.com/downloads/digital_notes/IT/DISTRIBUTED%20SYSTEMS.pdf#page=10"
+        },
+        {
+          "title": "14 An Introduction to Distributed Systems",
+          "url": "https://webdam.di.ens.fr/Jorge/html/wdmch15.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/cloud-architecture",
+      "query": "cloud architecture architecture explained",
+      "hits": [
+        {
+          "title": "Edge or cloud AI? Organizational capability decides",
+          "url": "https://www.techradar.com/pro/edge-or-cloud-ai-organizational-capability-decides"
+        },
+        {
+          "title": "Cloud Architecture | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/topic/cloud-architecture/"
+        },
+        {
+          "title": "What is cloud architecture? Benefits & Components | Google Cloud",
+          "url": "https://cloud.google.com/learn/what-is-cloud-architecture"
+        },
+        {
+          "title": "What is cloud architecture? | IBM",
+          "url": "https://www.ibm.com/think/topics/cloud-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/container-architecture",
+      "query": "container architecture architecture explained",
+      "hits": [
+        {
+          "title": "What Is Container Orchestration? Kubernetes and MongoDB Explained | MongoDB",
+          "url": "https://www.mongodb.com/resources/basics/container-orchestration"
+        },
+        {
+          "title": "Container Architecture: A Security Review | Wiz",
+          "url": "https://www.wiz.io/academy/container-security/container-architecture"
+        },
+        {
+          "title": "Containers vs Virtual Machines | Gcore",
+          "url": "https://gcore.com/learning/containers-vs-virtual-machines"
+        },
+        {
+          "title": "Containerization Architecture in System Design - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/system-design/containerization-architecture-in-system-design/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/kubernetes-architecture",
+      "query": "kubernetes architecture architecture explained",
+      "hits": [
+        {
+          "title": "Cluster Architecture | Kubernetes",
+          "url": "https://kubernetes.io/docs/concepts/architecture/"
+        },
+        {
+          "title": "Introduction to Kubernetes architecture",
+          "url": "https://www.redhat.com/en/topics/containers/kubernetes-architecture"
+        },
+        {
+          "title": "Introduction to Kubernetes architecture",
+          "url": "https://www.redhat.com/en/topics/containers/kubernetes-architecture?sc_cid=7013a000002DRQSAA4"
+        },
+        {
+          "title": "Architectural overview",
+          "url": "https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF#page=11"
+        }
+      ]
+    },
+    {
+      "path": "/topics/infrastructure-as-code",
+      "query": "infrastructure as code architecture explained",
+      "hits": [
+        {
+          "title": "Use infrastructure as code | Well-Architected Framework | HashiCorp Developer",
+          "url": "https://developer.hashicorp.com/well-architected-framework/define-and-automate-processes/define/as-code/infrastructure"
+        },
+        {
+          "title": "Use infrastructure as code | Well-Architected Framework | HashiCorp Developer",
+          "url": "https://docs.hashicorp.com/well-architected-framework/define-and-automate-processes/define/as-code/infrastructure"
+        },
+        {
+          "title": "What Is Infrastructure as Code (IaC)? | IBM",
+          "url": "https://www.ibm.com/think/topics/infrastructure-as-code"
+        },
+        {
+          "title": "What is Infrastructure as Code (IaC)? | Google Cloud",
+          "url": "https://cloud.google.com/discover/what-is-infrastructure-as-code"
+        }
+      ]
+    },
+    {
+      "path": "/topics/ci-cd-architecture",
+      "query": "ci/cd architecture architecture explained",
+      "hits": [
+        {
+          "title": "CI/CD for Microservices - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/architecture/microservices/ci-cd"
+        },
+        {
+          "title": "What Is CI/CD? | IBM",
+          "url": "https://www.ibm.com/think/topics/ci-cd"
+        },
+        {
+          "title": "What is CI/CD? - CI/CD Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/ci-cd/"
+        },
+        {
+          "title": "What is CI/CD?",
+          "url": "https://about.gitlab.com/topics/ci-cd/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+        }
+      ]
+    },
+    {
+      "path": "/topics/observability",
+      "query": "observability architecture explained",
+      "hits": [
+        {
+          "title": "Observability primer | OpenTelemetry",
+          "url": "https://opentelemetry.io/docs/concepts/observability-primer/"
+        },
+        {
+          "title": "What Is Observability Engineering? | IBM",
+          "url": "https://www.ibm.com/think/topics/observability-engineering"
+        },
+        {
+          "title": "Observability: A Guide to Modern System Visibility | Snowflake",
+          "url": "https://www.snowflake.com/en/observability/"
+        },
+        {
+          "title": "Chapter 6: End-to-End Observability in Your Cloud and Hybrid Environments - Azure Architecture Explained [Book]",
+          "url": "https://www.oreilly.com/library/view/azure-architecture-explained/9781837634811/B19515_06.xhtml"
+        }
+      ]
+    },
+    {
+      "path": "/topics/monitoring-and-alerting",
+      "query": "monitoring and alerting architecture explained",
+      "hits": [
+        {
+          "title": "GSM Association",
+          "url": "https://www.gsma.com/newsroom/wp-content/uploads//NG.133-v2.0.pdf#page=133"
+        },
+        {
+          "title": "Effective Monitoring and Alerting",
+          "url": "https://api.pageplace.de/preview/DT0400.9781449333508_A25088434/preview-9781449333508_A25088434.pdf#page=16"
+        },
+        {
+          "title": "Best Practices for Monitoring and Diagnostics - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/architecture/best-practices/monitoring"
+        },
+        {
+          "title": "Architecture Strategies for Designing a Monitoring System - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/architecture/framework/devops/checklist"
+        }
+      ]
+    },
+    {
+      "path": "/topics/security-architecture",
+      "query": "security architecture architecture explained",
+      "hits": [
+        {
+          "title": "security architecture - Glossary | CSRC",
+          "url": "https://csrc.nist.gov/glossary/term/security_architecture"
+        },
+        {
+          "title": "architecture - Glossary | CSRC",
+          "url": "https://csrc.nist.gov/glossary/term/architecture"
+        },
+        {
+          "title": "What is Security Architecture? - Security Architecture Explained - AWS",
+          "url": "https://aws.amazon.com/what-is/security-architecture/"
+        },
+        {
+          "title": "# 2 Basic knowledge of security architecture",
+          "url": "https://www.ipa.go.jp/en/security/jisec/g6ovkg00000068qn-att/SecurityArchitectureGuide_e.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "path": "/topics/advanced-network-security",
+      "query": "advanced network security architecture explained",
+      "hits": [
+        {
+          "title": "Network Security",
+          "url": "https://link.springer.com/chapter/10.1007/978-981-96-3596-2_11"
+        },
+        {
+          "title": "What Is Network Security? Types, Threats & Best Practices",
+          "url": "https://www.vectra.ai/topics/network-security"
+        },
+        {
+          "title": "Understanding Network Security Technologies - KINGSANIT",
+          "url": "https://kingsanit.com/understanding-network-security-technologies/"
+        },
+        {
+          "title": "Network Security Architecture: Definition and Key Concepts",
+          "url": "https://www.securview.com/ai-security-essentials/network-security-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/disaster-recovery",
+      "query": "disaster recovery architecture explained",
+      "hits": [
+        {
+          "title": "Develop a disaster recovery plan for multi-region deployments - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/well-architected/design-guides/disaster-recovery"
+        },
+        {
+          "title": "Outline of Disaster Recovery Architecture: NEC Technical Journal | NEC",
+          "url": "https://www.nec.com/en/global/techrep/journal/popular/2019first/01.html"
+        },
+        {
+          "title": "Develop a disaster recovery plan for multi-region deployments - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-gb/azure/well-architected/design-guides/disaster-recovery"
+        },
+        {
+          "title": "Architecture strategies for disaster recovery - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery"
+        }
+      ]
+    },
+    {
+      "path": "/topics/multi-tenant-architecture",
+      "query": "multi-tenant architecture architecture explained",
+      "hits": [
+        {
+          "title": "What is multi-tenancy (multi-tenant architecture)?",
+          "url": "https://www.techtarget.com/news/multi-tenancy/872306/"
+        },
+        {
+          "title": "What is multi-tenancy (multi-tenant architecture)?",
+          "url": "https://whatis.techtarget.com/definition/multi-tenancy/"
+        },
+        {
+          "title": "What Is Multi-Tenant? | IBM",
+          "url": "https://www.ibm.com/think/topics/multi-tenant/jcr%3Acontent"
+        },
+        {
+          "title": "Multi-Tenant Architecture: How It Works, Pros, and Cons | Frontegg",
+          "url": "https://frontegg.com/guides/multi-tenant-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/cost-optimization-and-capacity-planning",
+      "query": "cost optimization and capacity planning architecture explained",
+      "hits": [
+        {
+          "title": "Cost Optimization design principles - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/well-architected/cost-optimization/principles"
+        },
+        {
+          "title": "Salesforce Architects",
+          "url": "https://architect.salesforce.com/docs/architect/well-architected/guide/resource-and-cost-optimization.html?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Capacity Planning Framework Explained",
+          "url": "https://umbrex.com/resources/frameworks/strategy-frameworks/capacity-planning-framework/"
+        },
+        {
+          "title": "Engineering Resource Planning for A&E Firms | Sage Advice US",
+          "url": "https://www.sage.com/en-us/blog/engineering-resource-planning/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-a-url-shortener",
+      "query": "design a url shortener system design interview",
+      "hits": [
+        {
+          "title": "Design a URL Shortener (Bitly) - System Design Interview - YouTube",
+          "url": "https://www.youtube.com/watch?v=qSJAvd5Mgio"
+        },
+        {
+          "title": "Design a URL Shortener - System Design Interview - YouTube",
+          "url": "https://www.youtube.com/watch?v=nmcgMIBopSE"
+        },
+        {
+          "title": "Design a URL Shortener | System Design - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/courses/solution-architect-interview/system-design-interviews/url-shortener"
+        },
+        {
+          "title": "ByteByteGo | Technical Interview Prep",
+          "url": "https://bytebytego.com/courses/system-design-interview/design-a-url-shortener?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-whatsapp",
+      "query": "design whatsapp system design interview",
+      "hits": [
+        {
+          "title": "Design Whatsapp: System Design Interview w/ a Ex-Meta Senior Manager - YouTube",
+          "url": "https://www.youtube.com/watch?v=cr6p0n0N-VA"
+        },
+        {
+          "title": "How I Designed WhatsApp in a 45-Minute Interview | AWS Builder Center",
+          "url": "https://builder.aws.com/content/3KhQDPLuhooq1EXAgmNp2m46PE5/how-i-designed-whatsapp-in-a-45-minute-interview"
+        },
+        {
+          "title": "Design WhatsApp / Chat System | System Design Interview Question | BuildToOffer",
+          "url": "https://www.buildtooffer.com/system-design/questions/design-chat-system"
+        },
+        {
+          "title": "Design WhatsApp - System Design Interview",
+          "url": "https://www.linkedin.com/pulse/design-whatsapp-system-interview-akshay-kumar-aapoe"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-netflix",
+      "query": "design netflix system design interview",
+      "hits": [
+        {
+          "title": "System Design Interview: Design Netflix - YouTube",
+          "url": "https://www.youtube.com/watch?v=VvZf7lISfgs"
+        },
+        {
+          "title": "System Design Interview - Design Netflix featuring ‪@pkodes1‬ - YouTube",
+          "url": "https://www.youtube.com/watch?v=BwTyZmYEGpk"
+        },
+        {
+          "title": "Design Netflix | System Design - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/courses/ai-engineering/system-design-interviews/design-netflix"
+        },
+        {
+          "title": "HubSpot Interview Question – Design Netflix | Hotlist",
+          "url": "https://hotlistprep.com/questions/hubspot/design-netflix"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-youtube",
+      "query": "design youtube system design interview",
+      "hits": [
+        {
+          "title": "System Design Interview: Design YouTube - YouTube",
+          "url": "https://www.youtube.com/watch?v=IUrQ5_g3XKs"
+        },
+        {
+          "title": "Design Youtube - System Design Interview - YouTube",
+          "url": "https://www.youtube.com/watch?v=jPKTo1iGQiE"
+        },
+        {
+          "title": "How to Nail the System Design Interview + Top System Design Interview Questions and Answers – Career Connections Center University of Florida",
+          "url": "https://careerhub.ufl.edu/blog/2024/03/21/how-to-nail-the-system-design-interview-top-system-design-interview-questions-and-answers/"
+        },
+        {
+          "title": "System Design Interview - Design Youtube - DEV Community",
+          "url": "https://dev.to/renaissanceengineer/system-design-interview-design-youtube-oad"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-instagram",
+      "query": "design instagram system design interview",
+      "hits": [
+        {
+          "title": "System Design Mock Interview: Design Instagram - YouTube",
+          "url": "https://www.youtube.com/watch?v=VJpfO6KdyWE"
+        },
+        {
+          "title": "Design Instagram | 6-Step System Design Framework - YouTube",
+          "url": "https://www.youtube.com/watch?v=M2H61M1iq2E"
+        },
+        {
+          "title": "[Doordash] [May 2026] Staff SWE Phone Screen: Design Instagram",
+          "url": "https://www.reddit.com/r/OfferEngineering/comments/1usv7ex"
+        },
+        {
+          "title": "Design Instagram - System Design Interview Question",
+          "url": "https://www.systemdesign.io/question/design-instagram"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-uber",
+      "query": "design uber system design interview",
+      "hits": [
+        {
+          "title": "Design Uber w/ a Ex-Meta Staff Engineer: System Design Interview breakdown - YouTube",
+          "url": "https://www.youtube.com/watch?v=lsKU38RKQSo"
+        },
+        {
+          "title": "System Design Interview: Design Uber w/ a Google Engineer - YouTube",
+          "url": "https://www.youtube.com/watch?v=TYl0HiOLKUc"
+        },
+        {
+          "title": "Design Uber · Ming Dao School",
+          "url": "https://mingdaoschool.com/events/2023-03-12-design_uber/"
+        },
+        {
+          "title": "Design Uber – Senior System Design Interview | Code Mirroring",
+          "url": "https://www.codemirroring.com/system-design/design-uber/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-amazon-e-commerce",
+      "query": "design amazon e-commerce system design interview",
+      "hits": [
+        {
+          "title": "Design Amazon (E-commerce Store): system design interview",
+          "url": "https://sysdesignprep.com/q/e-commerce"
+        },
+        {
+          "title": "Design Amazon Ecommerce | System Design Interview - YouTube",
+          "url": "https://www.youtube.com/watch?v=YHjH1VfUU6Q"
+        },
+        {
+          "title": "Design Amazon | Technical Book",
+          "url": "https://prasenjitmanna.com/tech-book/docs/systemdesign-tips/design-amazon/"
+        },
+        {
+          "title": "Design an e-commerce recommendation system | Amazon",
+          "url": "https://prachub.com/interview-questions/design-an-e-commerce-recommendation-system"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-a-notification-system",
+      "query": "design a notification system system design interview",
+      "hits": [
+        {
+          "title": "8.17 Design a notification system - The System Design Interview Handbook | System Design Interview",
+          "url": "https://www.systemdesigninterview.com/guides/system-design-interview-handbook/817-design-a-notification-system"
+        },
+        {
+          "title": "Stripe Recent System Design Interview - Design a Extensible Notification System",
+          "url": "https://www.reddit.com/r/OfferEngineering/comments/1yuz86w/stripe_recent_system_design_interview_design_a/"
+        },
+        {
+          "title": "Design a Notification System — System Design Interview Question",
+          "url": "https://www.scalemock.com/hld/design-notification-system"
+        },
+        {
+          "title": "Design a Notification System | Book Notes",
+          "url": "https://books.dwf.dev/docs/system-design/c11"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-a-search-engine",
+      "query": "design a search engine system design interview",
+      "hits": [
+        {
+          "title": "8.13 Design a search engine (Google Search) - The System Design Interview Handbook | System Design Interview",
+          "url": "https://www.systemdesigninterview.com/guides/system-design-interview-handbook/813-design-a-search-engine-google-search"
+        },
+        {
+          "title": "Design a Basic Search Engine (Google or Bing) | System Design Interview Prep - YouTube",
+          "url": "https://www.youtube.com/watch?v=0LTXCcVRQi0"
+        },
+        {
+          "title": "Design a web search engine · System Design interview · InterviewSam",
+          "url": "https://interviewsam.com/prepare/system-design/designs/web-search"
+        },
+        {
+          "title": "Design a Search Engine | System Design DevPro",
+          "url": "https://systemdesigndevpro.com/system-design/core/search-engine/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-google-drive",
+      "query": "design google drive system design interview",
+      "hits": [
+        {
+          "title": "Design file-sharing system like Google Drive / Dropbox  (System design interview with EM) - YouTube",
+          "url": "https://www.youtube.com/watch?v=4_qu1F9BXow"
+        },
+        {
+          "title": "System Design Interview: Design Google Drive - YouTube",
+          "url": "https://www.youtube.com/watch?v=1NdKq28Y4xI"
+        },
+        {
+          "title": "Design Google Drive: Frontend System Design",
+          "url": "https://completefrontend.com/system-design/problems/google-drive"
+        },
+        {
+          "title": "Design Google Drive | Book Notes",
+          "url": "https://books.dwf.dev/docs/system-design/c16"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-a-payment-gateway",
+      "query": "design a payment gateway system design interview",
+      "hits": [
+        {
+          "title": "Design a payment gateway for merchants (Razorpay) · System Design interview · InterviewSam",
+          "url": "https://interviewsam.com/prepare/system-design/designs/payment-gateway"
+        },
+        {
+          "title": "Payment Gateway Machine Coding / LLD | Java | SDE-2 Interview - YouTube",
+          "url": "https://www.youtube.com/watch?v=0J-6oo7sB4g"
+        },
+        {
+          "title": "Designing a Payment Gateway: System Design Interview Guide | Medium",
+          "url": "https://medium.com/%405_minute_read/designing-a-payment-gateway-system-5minread-df6d29375708"
+        },
+        {
+          "title": "Design a payment system (Stripe-like) · System Design interview · InterviewSam",
+          "url": "https://interviewsam.com/prepare/system-design/designs/payment-system"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-real-time-location-tracking",
+      "query": "design real-time location tracking system design interview",
+      "hits": [
+        {
+          "title": "Mock System Design Interview with an Airbnb Engineer (Design Uber's Map) - YouTube",
+          "url": "https://www.youtube.com/watch?v=jItLuOTsCX4"
+        },
+        {
+          "title": "Design Real-Time Vehicle Location Tracking | Zoox Backend Engineer Interview | Codemia",
+          "url": "https://codemia.io/practice/design-real-time-vehicle-location-tracking"
+        },
+        {
+          "title": "Uber | System Design Interview | Real-Time Driver Location Tracking",
+          "url": "https://practiceloop.dev/practice/uber/system-design-driver-locations"
+        },
+        {
+          "title": "How Uber Tracks Drivers in Real Time: A System Design Deep Dive | by PracHub | Medium",
+          "url": "https://medium.com/%40nianxiaoming/how-uber-tracks-drivers-in-real-time-a-system-design-deep-dive-10ff45916cc2"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-a-rate-limiter",
+      "query": "design a rate limiter system design interview",
+      "hits": [
+        {
+          "title": "Design a Distributed Rate Limiter w/ a Ex-Meta Staff Engineer: System Design Breakdown - YouTube",
+          "url": "https://www.youtube.com/watch?v=MIJFyUPG4Z4"
+        },
+        {
+          "title": "System Design Mock Interview: Design a Rate Limiter (with Meta Engineering Manager) - YouTube",
+          "url": "https://www.youtube.com/watch?v=SgWb6tWx3S8"
+        },
+        {
+          "title": "Design a Rate Limiter | System Design - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/courses/engineering-management/system-design-interviews/design-rate-limiter"
+        },
+        {
+          "title": "Design a Rate Limiter | System Design - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/courses/software-engineering/system-design-interviews/design-rate-limiter"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-a-logging-system",
+      "query": "design a logging system system design interview",
+      "hits": [
+        {
+          "title": "Design a distributed logging system: System Design Interview",
+          "url": "https://practick.io/system-design-interview-questions/design-a-distributed-logging-system"
+        },
+        {
+          "title": "Design a Logging System | Dataford Interview Questions",
+          "url": "https://dataford.io/questions/design-a-logging-system?list=bloomberg-software-engineer-questions"
+        },
+        {
+          "title": "Design a High-Throughput Logging System | System Design - YouTube",
+          "url": "https://www.youtube.com/watch?v=ak1wTYq_opQ"
+        },
+        {
+          "title": "Design a high-level logging system | Microsoft Interview Question",
+          "url": "https://prachub.com/interview-questions/design-a-high-level-logging-system"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-an-ai-inference-platform",
+      "query": "design an ai inference platform system design interview",
+      "hits": [
+        {
+          "title": "Edge or cloud AI? Organizational capability decides",
+          "url": "https://www.techradar.com/pro/edge-or-cloud-ai-organizational-capability-decides"
+        },
+        {
+          "title": "I made the Plaud One wearable my primary AI note taker for two weeks - and now it's my favorite meeting, interview and phone call transcriber",
+          "url": "https://www.tomsguide.com/ai/i-made-the-plaud-one-wearable-my-primary-ai-note-taker-for-two-weeks-and-now-its-my-favorite-meeting-interview-and-phone-call-transcriber"
+        },
+        {
+          "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs - cutting power draw and heat ahead of a possible 2030 launch",
+          "url": "https://www.techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch"
+        },
+        {
+          "title": "Design an LLM Inference Serving Layer: Interview with a FAANG Engineer - YouTube",
+          "url": "https://www.youtube.com/watch?v=XDn-uOSYz_k"
+        }
+      ]
+    },
+    {
+      "path": "/topics/serverless-architecture",
+      "query": "serverless architecture architecture explained",
+      "hits": [
+        {
+          "title": "What is Serverless Architecture? | Google Cloud",
+          "url": "https://cloud.google.com/discover/what-is-serverless-architecture"
+        },
+        {
+          "title": "What is Serverless and What Makes it Great? | Serverless Framework | Serverless Framework",
+          "url": "https://www.serverless.com/guides/what-is-serverless"
+        },
+        {
+          "title": "A Guide to Serverless Architecture | Serverless Framework",
+          "url": "https://www.serverless.com/blog/serverless-architecture"
+        },
+        {
+          "title": "What is Serverless Architecture? | Twilio",
+          "url": "https://www.twilio.com/docs/glossary/what-is-serverless-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/edge-computing",
+      "query": "edge computing architecture explained",
+      "hits": [
+        {
+          "title": "Edge or cloud AI? Organizational capability decides",
+          "url": "https://www.techradar.com/pro/edge-or-cloud-ai-organizational-capability-decides"
+        },
+        {
+          "title": "Edge computing | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/topic/edge-computing/"
+        },
+        {
+          "title": "What is Edge Computing – Distributed architecture",
+          "url": "https://www.cisco.com/site/us/en/learn/topics/computing/what-is-edge-computing.html"
+        },
+        {
+          "title": "Edge Computing Basics │ Intel Topics in Depth",
+          "url": "https://www.intel.com/content/www/us/en/edge-computing/topics/edge-computing-basics.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/multi-region-systems",
+      "query": "multi-region systems architecture explained",
+      "hits": [
+        {
+          "title": "Multi-Region Architecture - AWS Prescriptive Guidance",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/multi-region-architecture.html"
+        },
+        {
+          "title": "TREND 6  DESIGNING RESILIENCY FOR CRITICAL APPLICATIONS",
+          "url": "https://pages.awscloud.com/rs/112-TZM-766/images/banking-on-the-cloud-2026.pdf#page=44"
+        },
+        {
+          "title": "AWS Prescriptive Guidance - AWS multi-Region fundamentals",
+          "url": "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/aws-multi-region-fundamentals/aws-multi-region-fundamentals.pdf#page=6"
+        },
+        {
+          "title": "Multi-region architecture | Global Tech Stack",
+          "url": "https://www.globaltechstack.com/terms/m/multi-region-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/real-time-systems",
+      "query": "real-time systems architecture explained",
+      "hits": [
+        {
+          "title": "Real-time systems | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/area/real-time-systems/"
+        },
+        {
+          "title": "What is Real Time and Why Do I Need It?",
+          "url": "https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.sys_arch/topic/what_is_realtime.html"
+        },
+        {
+          "title": "Real-Time Systems and Time Predictability",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781118790229.ch1"
+        },
+        {
+          "title": "Real-time system architecture design practices",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1877050921010401"
+        }
+      ]
+    },
+    {
+      "path": "/topics/ai-system-architecture",
+      "query": "ai system architecture architecture explained",
+      "hits": [
+        {
+          "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations'",
+          "url": "https://apnews.com/article/5b7aa3f3314ba696ee0e8996325be8bb"
+        },
+        {
+          "title": "Why reliable AI depends on accurate, structured information",
+          "url": "https://www.techradar.com/pro/why-reliable-ai-depends-on-accurate-structured-information"
+        },
+        {
+          "title": "AI System Architecture | AI Model Playbook",
+          "url": "https://aiplaybook.epri.com/overview/architecture.html"
+        },
+        {
+          "title": "AI Architecture: Build Scalable, Secure AI Systems - IABAC",
+          "url": "https://iabac.org/blog/ai-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/vector-database-architecture",
+      "query": "vector database architecture architecture explained",
+      "hits": [
+        {
+          "title": "What is a Vector Database? | NVIDIA cuVS",
+          "url": "https://docs.nvidia.com/cuvs/getting-started/introduction/vector-database"
+        },
+        {
+          "title": "Vector Database Architecture: Key Patterns for Enterprise Scale",
+          "url": "https://www.morsoftware.com/blog/vector-database-architecture"
+        },
+        {
+          "title": "Vector Database: Architecture, Indexing & Use Cases",
+          "url": "https://online.iitkgp.ac.in/blog/vector-database"
+        },
+        {
+          "title": "Financial Services Data and Analytics Newsletter",
+          "url": "https://www.pwc.in/assets/pdfs/financial-services-data-and-analytics-newsletter-march-2024.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "path": "/topics/agentic-system-architecture",
+      "query": "agentic system architecture architecture explained",
+      "hits": [
+        {
+          "title": "Edge or cloud AI? Organizational capability decides",
+          "url": "https://www.techradar.com/pro/edge-or-cloud-ai-organizational-capability-decides"
+        },
+        {
+          "title": "AI Agent Architecture Explained",
+          "url": "https://www.jetbrains.com/pages/ai-agents/architecture/ai-agent-architecture/"
+        },
+        {
+          "title": "# 2.2. BASELINE SYSTEM DESIGN",
+          "url": "https://isomer-user-content.by.gov.sg/36/0ab94192-1a2b-4570-9e02-641f266bac66/Securing%20Agentic%20AI%E2%80%93An%20Addendum%20to%20the%20Guidelines%20and%20Companion%20Guide%20on%20Securing%20AI%20Systems%20%2820.pdf#page=15"
+        },
+        {
+          "title": "Agentic Architecture: Components, Patterns & Design",
+          "url": "https://www.astera.com/type/blog/agentic-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/gpu-infrastructure",
+      "query": "gpu infrastructure architecture explained",
+      "hits": [
+        {
+          "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
+          "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100"
+        },
+        {
+          "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs - cutting power draw and heat ahead of a possible 2030 launch",
+          "url": "https://www.techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch"
+        },
+        {
+          "title": "What Is GPU Architecture? | GPU Architecture Explained",
+          "url": "https://wf.coreweave.com/topics/what-is-gpu-architecture"
+        },
+        {
+          "title": "GPU Computing Explained: Architecture, Benefits, Cloud - Fluence Cloud",
+          "url": "https://fluence.ai/blog/gpu-computing/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/large-scale-data-processing",
+      "query": "large-scale data processing architecture explained",
+      "hits": [
+        {
+          "title": "There's no one-size-fits-all approach to AI infrastructure",
+          "url": "https://www.techradar.com/pro/theres-no-one-size-fits-all-approach-to-ai-infrastructure"
+        },
+        {
+          "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs - cutting power draw and heat ahead of a possible 2030 launch",
+          "url": "https://www.techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch"
+        },
+        {
+          "title": "Big Data Architectures - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/databases/guide/big-data-architectures"
+        },
+        {
+          "title": "What is a data pipeline architecture? | IBM",
+          "url": "https://www.ibm.com/think/topics/data-pipeline-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/system-architecture-trade-offs",
+      "query": "system architecture trade-offs architecture explained",
+      "hits": [
+        {
+          "title": "Unit 2: Software Design and Architecture — Foundations of Software Engineering » Oxford College",
+          "url": "https://oxford.edu.eu/training/software-engineering/2"
+        },
+        {
+          "title": "Tradeoff in Software Architecture Decision-Making · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/tradeoff--domain-concept/software-architecture-decision-making"
+        },
+        {
+          "title": "Architectural Thinking",
+          "url": "https://swordxu.com/Book/Fundamentals%20of%20Software%20Architecture_%20An%20Engineering%20Approach%282020%29/OEBPS/ch02.html"
+        },
+        {
+          "title": "# Chapter 7 – Choosing the best Architecture: Trade-off Techniques",
+          "url": "https://cesames.cn/wp-content/uploads/2020/06/CESAM-Systems-Architecting-Method-Pocket-Guide-CESAMES.pdf#page=101"
+        }
+      ]
+    },
+    {
+      "path": "/companies/google",
+      "query": "google engineering interview preparation questions",
+      "hits": [
+        {
+          "title": "# Interview Tips",
+          "url": "https://services.google.com/fh/files/misc/preparing_for_google_technical_internship_interviews.pdf#page=7"
+        },
+        {
+          "title": "Google Software Engineer Interview (questions, process, prep) - IGotAnOffer",
+          "url": "https://igotanoffer.com/blogs/tech/google-software-engineer-interview"
+        },
+        {
+          "title": "How to prepare for Google’s technical interview questions - YouTube",
+          "url": "https://www.youtube.com/watch?v=we7ba0slWrc"
+        },
+        {
+          "title": "Google India Engineers in a Mock Coding Interview - YouTube",
+          "url": "https://www.youtube.com/watch?v=21pmwl0hrME"
+        }
+      ]
+    },
+    {
+      "path": "/companies/amazon",
+      "query": "amazon engineering interview preparation questions",
+      "hits": [
+        {
+          "title": "Amazon job interview for software development engineer: Recruiter tips",
+          "url": "https://www.aboutamazon.com/news/workplace/amazon-job-interview-software-development-engineer-recruiter-tips"
+        },
+        {
+          "title": "Amazon Software Development Interview Topics",
+          "url": "https://atoz.amazon/en-us/jobs/hiring-process/interview-prep/software-development-topics?origref=https%3A%2F%2Fwww.amazon.jobs%2Fen%2Flanding_pages%2Fsoftware-development-topics&origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fhow-we-hire%2Finterview-prep%2Fsoftware-development-topics"
+        },
+        {
+          "title": "Amazon Software Development Interview Topics",
+          "url": "https://atoz.amazon/en-us/jobs/hiring-process/interview-prep/software-development-topics?origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fhow-we-hire%2Finterview-prep%2Fsoftware-development-topics"
+        },
+        {
+          "title": "Amazon Engineering interview guide: process, rounds and questions · 2daysbeforeinterview",
+          "url": "https://2daysbeforeinterview.com/companies/amazon/guides/engineering"
+        }
+      ]
+    },
+    {
+      "path": "/companies/flipkart",
+      "query": "flipkart engineering interview preparation questions",
+      "hits": [
+        {
+          "title": "SDE",
+          "url": "https://www.flipkartcareers.com/flipkart/assets/flipkart_pdf/SDE.pdf#page=1"
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://www.flipkartcareers.com/flipkart/assets/flipkart_pdf/Product_Manager.pdf#page=1"
+        },
+        {
+          "title": "Flipkart SDE Sheet for Interview Preparation - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/interview-experiences/flipkart-topics-interview-preparation/"
+        },
+        {
+          "title": "SSD3",
+          "url": "https://www.flipkartcareers.com/assets/flipkart_pdf/SSD3.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "path": "/companies/atlassian",
+      "query": "atlassian engineering interview preparation questions",
+      "hits": [
+        {
+          "title": "Atlassian Engineering Interview Guide | Atlassian",
+          "url": "https://www.atlassian.com/company/careers/resources/interviewing/engineering"
+        },
+        {
+          "title": "Atlassian System Design Interview (2026 Guide) - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/blog/atlassian-system-design-interview"
+        },
+        {
+          "title": "Welcome! We",
+          "url": "https://www.atlassian.com/dam/jcr%3Ac0aa929a-3391-4e9c-9202-3f3ba0eeb859/P30-P50-Frontend-Interview-Guide.pdf?cdnVersion=1457#page=5"
+        },
+        {
+          "title": "# VALUES INTERVIEW",
+          "url": "https://wac-cdn.atlassian.com/dam/jcr%3A362ddddf-a360-49bf-a208-fd5e8ee9432e/P60%20Frontend%20Engineer%20Guide.pdf?cdnVersion=2689#page=5"
+        }
+      ]
+    },
+    {
+      "path": "/companies/meta",
+      "query": "meta engineering interview preparation questions",
+      "hits": [
+        {
+          "title": "practice! Make sure you’re setting your practice sessions up for success by following these tips from engineers who’ve been through the process.",
+          "url": "https://d3no4ktch0fdq4.cloudfront.net/public/course/files/Meta_ML_initial_interview_prep.pdf#page=4"
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://d3no4ktch0fdq4.cloudfront.net/public/course/files/Meta_SWE_tech_screen_guide.pdf#page=1"
+        },
+        {
+          "title": "Meta Software Engineer (SWE) Interview Guide | Sample Questions (2026) - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/guides/meta-software-engineer-interview"
+        },
+        {
+          "title": "How to prepare for a meta engineer interview",
+          "url": "https://www.sitepoint.com/how-to-prepare-for-a-meta-engineer-interview/"
+        }
+      ]
+    },
+    {
+      "path": "/companies/uber",
+      "query": "uber engineering interview preparation questions",
+      "hits": [
+        {
+          "title": "Uber Software Engineer (SWE) Interview Guide | Sample Questions (2026) - Aced (formerly Exponent)",
+          "url": "https://www.aced.io/guides/uber-software-engineer-interview"
+        },
+        {
+          "title": "Tell me a time when you influenced engineering to build a feature they didn't want to build.",
+          "url": "https://uploads-ssl.webflow.com/5ea4a389088154f012b2dee8/5f238b0c6d877109badf5caf_Uber%20Interview%20Prep.pdf#page=5"
+        },
+        {
+          "title": "Uber Backend Engineer Interview Questions & Answers - YouTube",
+          "url": "https://www.youtube.com/watch?v=hTSucdKcaCM"
+        },
+        {
+          "title": "Uber Engineering interview guide: process, rounds and questions · 2daysbeforeinterview",
+          "url": "https://2daysbeforeinterview.com/companies/uber/guides/engineering"
+        }
+      ]
+    },
+    {
+      "path": "/blog/transactional-outbox",
+      "query": "transactional outbox explained",
+      "hits": [
+        {
+          "title": "AWS Prescriptive Guidance - Cloud design patterns, architectures, and implementations",
+          "url": "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/cloud-design-patterns/cloud-design-patterns.pdf#page=98"
+        },
+        {
+          "title": "Designing Event-Driven Microservices - The Transactional Outbox Pattern",
+          "url": "https://developer.confluent.io/courses/microservices/the-transactional-outbox-pattern/?creative=&device=c&placement="
+        },
+        {
+          "title": "AWS Prescriptive Guidance - Cloud design patterns, architectures, and implementations",
+          "url": "https://device.report/m/4ad25fc9732c7fc0a29cd83585a9275235f1f90d3276c1d2044ae79e3741c71a.pdf#page=49"
+        },
+        {
+          "title": "Designing Event-Driven Microservices - The Transactional Outbox Pattern",
+          "url": "https://developer.confluent.io/courses/microservices/the-transactional-outbox-pattern/"
+        }
+      ]
+    },
+    {
+      "path": "/blog/composite-indexes",
+      "query": "composite indexes explained",
+      "hits": [
+        {
+          "title": "Composite Index: Definition and Meaning | Capital.com",
+          "url": "https://capital.com/en-int/learn/glossary/composite-index-definition"
+        },
+        {
+          "title": "Master’s Programme in Chemical, Biochemical and Materials Engineering",
+          "url": "https://aaltodoc.aalto.fi/bitstream/handle/123456789/120191/master_Lindberg_Henrik_2023.pdf?isAllowed=y&sequence=1#page=50"
+        },
+        {
+          "title": "Composite index: explained in 3 Manning books · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/composite-index--data-structure"
+        },
+        {
+          "title": "Introduction.xps",
+          "url": "https://ignoubaba.com/?ignoubaba_pdf_download=ignou-study-material%2Fbecs-184%2Fblock-04.pdf&ignoubaba_pdf_sig=bccd8eb13b3d62ded49c5d22442b77abf0f7ff65f077a1860b4e4c3d9304379d#page=4"
+        }
+      ]
+    },
+    {
+      "path": "/blog/raft",
+      "query": "raft consensus algorithm explained",
+      "hits": [
+        {
+          "title": "Raft Consensus Algorithm",
+          "url": "https://raft.github.io/?trk=public_post_comment-text"
+        },
+        {
+          "title": "In Search of an Understandable Consensus Algorithm",
+          "url": "https://raft.github.io/raft.pdf?file=raft.pdf#page=3"
+        },
+        {
+          "title": "Raft Consensus Algorithm",
+          "url": "https://raft.github.io/?fileGuid=xxQTRXtVcqtHK6j8"
+        },
+        {
+          "title": "TiKV | Raft",
+          "url": "https://tikv.org/deep-dive/consensus-algorithm/raft/"
+        }
+      ]
+    },
+    {
+      "path": "/blog/cache-stampede",
+      "query": "cache stampede explained",
+      "hits": [
+        {
+          "title": "Cache stampede",
+          "url": "https://en.wikipedia.org/wiki/Cache_stampede"
+        },
+        {
+          "title": "Optimal Probabilistic Cache Stampede Prevention",
+          "url": "https://cseweb.ucsd.edu/~avattani/papers/cache_stampede.pdf#page=1"
+        },
+        {
+          "title": "The Cache Stampede Problem | Scalar Dynamic",
+          "url": "https://scalardynamic.com/resources/articles/22-the-cache-stampede-problem"
+        },
+        {
+          "title": "Cache Stampede — Hammad Academy",
+          "url": "https://hammadabbasi.com/academy/failure-modes/cache-stampede"
+        }
+      ]
+    },
+    {
+      "path": "/blog/idempotency-keys",
+      "query": "idempotency keys explained",
+      "hits": [
+        {
+          "title": "3.1 ARCHITECTURE",
+          "url": "https://administraciondesistemas.com/wp-content/uploads/2023/10/Startup-CTO-Handbook-Oct16thFinal.pdf#page=205"
+        },
+        {
+          "title": "Idempotency key: explained in 2 Manning books · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/idempotency-key--data-structure"
+        },
+        {
+          "title": "Idempotency key | Thom Wright",
+          "url": "https://thomwright.co.uk/failure-patterns/idempotency-key/"
+        },
+        {
+          "title": "Idempotency key in Think Distributed Systems · liveBook",
+          "url": "https://livebook.manning.com/learn/concepts/idempotency-key--data-structure/think-distributed-systems"
+        }
+      ]
+    },
+    {
+      "path": "/blog/composite-indexes",
+      "query": "postgresql multicolumn btree index column order query plan example",
+      "hits": [
+        {
+          "title": "04 · B-tree Indexes in Depth - PostgreSQL Mastery Path",
+          "url": "https://learnmasterypath.com/postgresql-mastery-path/level-2/04-btree-indexes/"
+        },
+        {
+          "title": "Multicolumn indexes | DBDecoded",
+          "url": "https://dbdecoded.com/lessons/multicolumn-indexes"
+        },
+        {
+          "title": "PostgreSQL: Documentation: 19: 11.3. Multicolumn Indexes",
+          "url": "https://www.postgresql.org/docs/19/indexes-multicolumn.html"
+        },
+        {
+          "title": "PostgreSQL: Documentation: 17: 11.3. Multicolumn Indexes",
+          "url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html"
+        }
+      ]
+    },
+    {
+      "path": "/blog/idempotency-keys",
+      "query": "payment API idempotency keys retry example",
+      "hits": [
+        {
+          "title": "Idempotency and retries | Pay.com Docs",
+          "url": "https://docs.pay.com/developer-resources/idempotency-and-retries"
+        },
+        {
+          "title": "Safely retrying API requests | GoCardless",
+          "url": "https://gocardless.com/blog/idempotency-keys"
+        },
+        {
+          "title": "Idempotency Keys for Safe API Retries | Flute Payments API",
+          "url": "https://developer.flute.com/docs/integration-features/idempotency"
+        },
+        {
+          "title": "Idempotency in Payment APIs Explained Guide | Payments Training Hub",
+          "url": "https://www.paymentstraininghub.com/guides/idempotency-payment-apis"
+        }
+      ]
+    },
+    {
+      "path": "/topics/real-time-systems",
+      "query": "websocket server sent events realtime applications architecture",
+      "hits": [
+        {
+          "title": "WebSocket vs SSE: How to choose for real-time apps - Vercel",
+          "url": "https://vercel.com/i/websocket-vs-server-sent-events"
+        },
+        {
+          "title": "Real-Time Web Apps: WebSockets, SSE or Managed | PoliteTech",
+          "url": "https://politetechsoftware.com/insights/real-time-web-apps-websockets-sse-managed-services/"
+        },
+        {
+          "title": "Realtime Communication in Web Applications | CS 484: Secure Web Application Development",
+          "url": "https://484.cs.uic.edu/readings/chapter-3-server-side-web-development/realtime-communication/"
+        },
+        {
+          "title": "Using Server Sent Events to Simplify Real-time Streaming at Scale - Shopify",
+          "url": "https://shopify.engineering/server-sent-events-data-streaming"
+        }
+      ]
+    },
+    {
+      "path": "/topics/service-communication",
+      "query": "microservices synchronous asynchronous communication rest grpc messaging",
+      "hits": [
+        {
+          "title": "Interservice communication in microservices - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/architecture/microservices/design/interservice-communication"
+        },
+        {
+          "title": "How Microservices Communicate | Synchronous vs Asynchronous Patterns | Azion",
+          "url": "https://www.azion.com/en/learning/microservices/how-microservices-communicate/"
+        },
+        {
+          "title": "Implementing Microservices on AWS - AWS Whitepaper",
+          "url": "https://docs.aws.amazon.com/pdfs/whitepapers/latest/microservices-on-aws/microservices-on-aws.pdf#page=25"
+        },
+        {
+          "title": "AWS Prescriptive Guidance - Integrating microservices by using AWS serverless services",
+          "url": "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/modernization-integrating-microservices/modernization-integrating-microservices.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "path": "/topics/distributed-coordination",
+      "query": "distributed coordination leases locks fencing tokens etcd",
+      "hits": [
+        {
+          "title": "Coordination Services",
+          "url": "https://pk.org/classes/417/notes/coordination-services.html"
+        },
+        {
+          "title": "GitHub - ahrtr/disco: A distributed coordination system with lease-based locks and fencing tokens. · GitHub",
+          "url": "https://github.com/ahrtr/disco"
+        },
+        {
+          "title": "Then how does the lease mechanism guarantees mutual exclusion of the locking mechanism?",
+          "url": "https://docs.tecnisys.com.br/pgsys-ecosystem/pdf/etcd/3.5/etcd-3.5.pdf#page=150"
+        },
+        {
+          "title": "software-engineering-guide/10-distributed-systems/leases-and-fencing.md at main · Infinity-002/software-engineering-guide · GitHub",
+          "url": "https://github.com/Infinity-002/software-engineering-guide/blob/main/10-distributed-systems/leases-and-fencing.md"
+        }
+      ]
+    },
+    {
+      "path": "/topics/message-delivery-guarantees",
+      "query": "message delivery at most once at least once effectively once idempotent",
+      "hits": [
+        {
+          "title": "EDA Visuals 59",
+          "url": "https://eda-visuals.boyney.io/visuals/eda-visuals-v0.0.34.pdf#page=59"
+        },
+        {
+          "title": "SAND2014-20571R",
+          "url": "https://www.osti.gov/servlets/purl/1173205#page=44"
+        },
+        {
+          "title": "Delivery Guarantees | KubeMQ Developer Center",
+          "url": "https://docs.kubemq.io/learn/concepts/delivery-guarantees"
+        },
+        {
+          "title": "Weer_CH03.qxd",
+          "url": "https://ptgmedia.pearsoncmg.com/images/0131488740/samplechapter/0131488740_ch03.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "path": "/topics/design-an-ai-inference-platform",
+      "query": "LLM inference serving platform design GPU scheduling batching",
+      "hits": [
+        {
+          "title": "Capstone: design a production LLM inference platform",
+          "url": "https://inferenceacademy.com/learn/prod-architecture/capstone-design-a-production-inference-platform"
+        },
+        {
+          "title": "Designing an LLM Inference Platform: Architecture, GPU Scheduling, and Token Streaming | Roundz Blog",
+          "url": "https://roundz.ai/blog/system-design-llm-inference-platform"
+        },
+        {
+          "title": "NVIDIA Inference Reference Architecture | NVIDIA DSX Documentation",
+          "url": "https://docs.nvidia.com/dsx/ncp/inference-ra/home"
+        },
+        {
+          "title": "System design: Multi-tenant LLM inference platform — Gürkan Özkan",
+          "url": "https://gurkanozkan.ai/learn/design/applied-llm-sd-06/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/gpu-infrastructure",
+      "query": "GPU infrastructure machine learning inference batching tensor parallelism",
+      "hits": [
+        {
+          "title": "Scaling AI Inference Across Multiple GPUs Using NVIDIA TensorRT with Multi-Device Inference Support | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/scaling-ai-inference-across-multiple-gpus-using-nvidia-tensorrt-with-multi-device-inference-support/"
+        },
+        {
+          "title": "What is Inference Parallelism and how it works | CNCF",
+          "url": "https://www.cncf.io/blog/2024/12/18/what-is-inference-parallelism-and-how-it-works/"
+        },
+        {
+          "title": "Distributed & Multi-GPU — Good practices | Institut ACSS-PSL",
+          "url": "https://acss-dig.psl.eu/en/cluster/bonnes-pratiques/distributed-multi-gpu"
+        },
+        {
+          "title": "Mastering LLM Techniques: Inference Optimization | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/?p=73739"
+        }
+      ]
+    },
+    {
+      "path": "/topics/large-scale-data-processing",
+      "query": "stream processing event time windows checkpoint spark flink",
+      "hits": [
+        {
+          "title": "Timely Stream Processing | Apache Flink",
+          "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/"
+        },
+        {
+          "title": "Timely Stream Processing | Apache Flink",
+          "url": "https://nightlies.apache.org/flink/flink-docs-master/docs/concepts/time/"
+        },
+        {
+          "title": "MEAP Edition",
+          "url": "https://manning-content.s3.amazonaws.com/download/7/5c5664d-ba2d-41b0-bf48-e733601eb3b5/Wadkar_Flink_MEAP_V02_ch1.pdf#page=19"
+        },
+        {
+          "title": "Timely Stream Processing | Apache Flink",
+          "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/concepts/time/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/ai-system-architecture",
+      "query": "retrieval augmented generation LLM application architecture",
+      "hits": [
+        {
+          "title": "Retrieval augmented generation: Keeping LLMs relevant and current - Stack Overflow",
+          "url": "https://stackoverflow.blog/2023/10/18/retrieval-augmented-generation-keeping-llms-relevant-and-current"
+        },
+        {
+          "title": "Retrieval augmented generation (RAG) and indexes in Microsoft Foundry - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic"
+        },
+        {
+          "title": "RAG (Retrieval Augmented Generation) on Azure Databricks - Azure Databricks | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/databricks/generative-ai/retrieval-augmented-generation"
+        },
+        {
+          "title": "Retrieval augmented generation (RAG) and indexes in Microsoft Foundry - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/retrieval-augmented-generation?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ]
+    },
+    {
+      "path": "/topics/cloud-architecture",
+      "query": "cloud architecture compute storage networking identity design",
+      "hits": [
+        {
+          "title": "Cloud Architecture | IEEE Technology Navigator",
+          "url": "https://technav.ieee.org/topic/cloud-architecture/"
+        },
+        {
+          "title": "What is cloud architecture? | Glossary | HPE",
+          "url": "https://www.hpe.com/us/en/what-is/cloud-architecture.html"
+        },
+        {
+          "title": "What is cloud architecture? | Glossary | HPE United Kingdom",
+          "url": "https://www.hpe.com/uk/en/what-is/cloud-architecture.html"
+        },
+        {
+          "title": "What Is Cloud Architecture? | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-gb/resources/cloud-computing-dictionary/what-is-cloud-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/edge-computing",
+      "query": "edge computing CDN edge execution origin caching architecture",
+      "hits": [
+        {
+          "title": "What Is CDN Architecture? Components & Design | Fastly",
+          "url": "https://www.fastly.com/learning/what-is-cdn-architecture"
+        },
+        {
+          "title": "Content Delivery Network (CDN) Reference Architecture · Cloudflare Reference Architecture docs",
+          "url": "https://developers.cloudflare.com/reference-architecture/architectures/cdn/"
+        },
+        {
+          "title": "What Is an Edge CDN? How It Works vs Traditional CDNs",
+          "url": "https://www.flashedgecdn.com/blog/what-is-an-edge-cdn/"
+        },
+        {
+          "title": "What Is CDN Architecture? Components & Design | Fastly",
+          "url": "https://quic.fastly.com/learning/what-is-cdn-architecture"
+        }
+      ]
+    },
+    {
+      "path": "/topics/security-architecture",
+      "query": "software security architecture authentication authorization rbac abac",
+      "hits": [
+        {
+          "title": "Authentication and Authorization Explained - Palo Alto Networks",
+          "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-authentication-and-authorization"
+        },
+        {
+          "title": "Access control models: MAC, DAC, RBAC, ABAC explained | Cisco Duo",
+          "url": "https://duo.com/learn/access-control-models"
+        },
+        {
+          "title": "Access control models: Developer guide | Auth0",
+          "url": "https://auth0.com/intro-to-iam/access-control-models"
+        },
+        {
+          "title": "Authentication and authorization in a microservice architecture: Part 1 - Introduction",
+          "url": "https://microservices.io/post/architecture/2025/04/25/microservices-authn-authz-part-1-introduction.html"
+        }
+      ]
+    },
+    {
+      "path": "/topics/monitoring-and-alerting",
+      "query": "monitoring alerting SLI SLO error budget examples",
+      "hits": [
+        {
+          "title": "Monitoring and Alerting Strategy | Engineering Guidelines",
+          "url": "https://guidelines.ryanharrison.co.uk/observability/monitoring-alerting/"
+        },
+        {
+          "title": "Service-Level Objectives - Dynatrace docs",
+          "url": "https://docs.dynatrace.com/latest/operate/service-level-objectives-overview"
+        },
+        {
+          "title": "SLOs and alerting | MTTL",
+          "url": "https://www.meantimetolearn.com/en/technical/slo-and-alerting/"
+        },
+        {
+          "title": "Introduction",
+          "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/white-paper/slo-adoption-for-sre-service-delivery-white-paper#page=3"
+        }
+      ]
+    },
+    {
+      "path": "/topics/networking-fundamentals",
+      "query": "computer networking fundamentals TCP IP OSI model ports sockets",
+      "hits": [
+        {
+          "title": "Unit 1: How Networks Communicate — Networking Fundamentals",
+          "url": "https://oxford.edu.eu/training/networking-fundamentals/1/?lang=en"
+        },
+        {
+          "title": "Unit 1: How Networks Communicate — Networking Fundamentals",
+          "url": "https://oxford.edu.eu/training/networking-fundamentals/1/"
+        },
+        {
+          "title": "Networking Fundamentals: MTA 98-366",
+          "url": "https://fti.uajy.ac.id/wp-content/uploads/2018/02/Networking-Fundamentals.pdf#page=67"
+        },
+        {
+          "title": "Networking Fundamentals",
+          "url": "https://api.usaskillsinc.com/backend/files/3848g5LwhhAJDwnJDbOW.pdf#page=37"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-transactions",
+      "query": "database transaction ACID isolation levels examples",
+      "hits": [
+        {
+          "title": "Data Management - 09 Transaction Processing",
+          "url": "https://mboehm7.github.io/teaching/ss22_dbs/09_TransactionProcessing.pdf#page=15"
+        },
+        {
+          "title": "Microsoft PowerPoint - 09_TransactionProcessing.pptx",
+          "url": "https://mboehm7.github.io/teaching/ss19_dbs/09_TransactionProcessing.pdf#page=16"
+        },
+        {
+          "title": "PowerPoint Presentation",
+          "url": "https://kriha.de/docs/lectures/distributedsystems/distributedservices2/distributedservices2.pdf#page=54"
+        },
+        {
+          "title": "ADBS - 11 Modern Concurrency Control",
+          "url": "https://mboehm7.github.io/teaching/ws2122_adbs/11_ConcurrencyControl.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "path": "/topics/database-partitioning",
+      "query": "database partitioning sharding hash range key strategies",
+      "hits": [
+        {
+          "title": "Data partitioning recommendations for reliability - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/partition-data"
+        },
+        {
+          "title": "Fundamentals of Database Systems Seventh Edition",
+          "url": "https://drive.uqu.edu.sa/_/mskhayat/files/MySubjects/2019SS_AdvancedDatabases/Fundamentals%20of%20Database%20Systems%20%287th%20edition%29.pdf#page=926"
+        },
+        {
+          "title": "Sharding Pattern - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/architecture/patterns/sharding"
+        },
+        {
+          "title": "Partition strategies: range, hash and directory | ShardCraft",
+          "url": "https://shardcraft.dev/partitioning-and-sharding/partition-strategies/"
+        }
+      ]
+    },
+    {
+      "path": "/topics/dependency-injection",
+      "query": "dependency injection constructor injection inversion of control examples",
+      "hits": [
+        {
+          "title": "Dependency Injection :: Spring Framework",
+          "url": "https://docs.spring.io/spring-framework/reference/7.0/core/beans/dependencies/factory-collaborators.html"
+        },
+        {
+          "title": "Microsoft Word - Dependencies.doc",
+          "url": "https://maven.egovframe.go.kr/publist/HDD1/public/wiki_en/egovframe2.0/runtime/dependencies.pdf#page=1"
+        },
+        {
+          "title": "6. The IoC container",
+          "url": "https://docs.spring.io/spring-framework/docs/4.2.8.RELEASE/spring-framework-reference/html/beans.html"
+        },
+        {
+          "title": "Core Technologies",
+          "url": "https://docs.spring.io/spring-framework/docs/5.2.0.RELEASE/spring-framework-reference/pdf/core.pdf#page=29"
+        }
+      ]
+    },
+    {
+      "path": "/topics/api-design-at-scale",
+      "query": "API design versioning pagination idempotency backward compatibility",
+      "hits": [
+        {
+          "title": "API Design - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/design/api-design"
+        },
+        {
+          "title": "API Guideline",
+          "url": "https://guideline.api.bauhaus/"
+        },
+        {
+          "title": "ST.90",
+          "url": "https://www.wipo.int/documents/d/standards/docs-en-tracked-changes-03-90-01-changes-2023-01.pdf#page=17"
+        },
+        {
+          "title": "API Design - Azure Architecture Center | Microsoft Learn",
+          "url": "https://learn.microsoft.com/ga-ie/azure/architecture/microservices/design/api-design"
+        }
+      ]
+    },
+    {
+      "path": "/topics/client-server-architecture",
+      "query": "client server architecture request response example frontend backend",
+      "hits": [
+        {
+          "title": "Client-Server Architecture | Backend Development | Kahibaro",
+          "url": "https://kahibaro.com/course/91-backend-development/8837-client-server-architecture"
+        },
+        {
+          "title": "Spring Start Here",
+          "url": "https://abitap.com/wp-content/uploads/2024/02/spring-start-here-learn-what-you-need-and-learn-it-well-2021-laurentiu-spilca.pdf#page=160"
+        },
+        {
+          "title": "Client-server overview - Learn web development | MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview"
+        },
+        {
+          "title": "# Webserver Architecture",
+          "url": "https://indico.cern.ch/event/942142/contributions/4013889/attachments/2106847/3543352/geant-val-2020.pdf#page=21"
+        }
+      ]
+    }
+  ]
+}
