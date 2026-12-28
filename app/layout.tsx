@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import { site } from "@/data/site";
+import "./fonts.css";
 import "./globals.css";
-const geist=Geist({variable:"--font-geist-sans",subsets:["latin"]});
-const mono=Geist_Mono({variable:"--font-geist-mono",subsets:["latin"]});
 export const metadata: Metadata = {
   metadataBase: new URL(site.origin),
   title: { default: site.name, template: `%s — ${site.name}` },
@@ -19,4 +17,12 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary" },
 };
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" data-scroll-behavior="smooth" className={`${geist.variable} ${mono.variable}`}><body id="stratum-page-top">{children}</body></html>}
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return <html lang="en" data-scroll-behavior="smooth">
+    <head>
+      <link rel="preload" href="/fonts/geist/geist-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <link rel="preload" href="/fonts/geist/geist-mono-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+    </head>
+    <body id="stratum-page-top">{children}</body>
+  </html>;
+}
