@@ -1,5 +1,5 @@
 import { site } from "@/data/site";
-import { clientServerOrbLesson, dnsOrbLesson, internetOrbLesson, reverseProxyOrbLesson, loadBalancingOrbLesson, orbLessons, type OrbLesson } from "@/data/orb-lessons";
+import { introductionOrbLesson, clientServerOrbLesson, dnsOrbLesson, internetOrbLesson, reverseProxyOrbLesson, loadBalancingOrbLesson, orbLessons, type OrbLesson } from "@/data/orb-lessons";
 
 const MAX_MESSAGE_LENGTH = 1_200;
 const MAX_ASSISTANT_MESSAGE_LENGTH = 6_000;
@@ -232,7 +232,19 @@ function reverseProxyLessonReply(question: string) {
   return "A reverse proxy receives client requests on behalf of backend services and forwards them according to configured rules. Try the request journey to explore routing, caching, TLS, failures, WebSockets, and rate limits.";
 }
 
+function introductionLessonReply(question: string) {
+  const q = question.toLowerCase();
+  if (/cache|old price|stale/.test(q)) return "A cache can reuse a copy of product data and reduce database reads. If the stored price changes, the cached copy may stay old until a freshness or invalidation policy updates or removes it. Try Faster product browsing in the journey.";
+  if (/single point|failure|fail|unavailable/.test(q)) return "A single point of failure is a component whose failure can stop a service. Two application servers can still rely on one database. A second instance can help only if routing detects failure and the remaining instance has capacity. Try A server fails.";
+  if (/scal|traffic|many customers|busy|bottleneck/.test(q)) return "Scaling up gives an instance more resources; scaling out adds instances that can share work with routing. First measure the bottleneck: adding application servers may not help an overloaded shared database. Try A busy store.";
+  if (/database|storage|store data/.test(q)) return "The grocery app uses a database to store and retrieve information such as products and orders. The application reads product records to answer requests and writes orders according to its business rules.";
+  if (/client|server|request|diagram|step by step/.test(q)) return "The customer’s browser is the client. It requests a product from the application server. The server applies its rules and asks the database for the product; the database returns it, and the server responds so the browser can display it. Try View a product in the journey.";
+  if (/requirement|functional|non-functional/.test(q)) return "A functional requirement says what the system must do, such as placing an order. A non-functional requirement describes a quality or constraint, such as a response-time target, security, or budget.";
+  return "System design means deciding how a system’s parts, data, and interactions meet requirements, while considering cost, performance, security, and failures. In our grocery example, start with a client, application, and database, then explore what changes as the store grows.";
+}
+
 const lessonReplies: Record<OrbLesson, (question: string) => string> = {
+  [introductionOrbLesson.id]: introductionLessonReply,
   [reverseProxyOrbLesson.id]: reverseProxyLessonReply,
   [dnsOrbLesson.id]: dnsLessonReply,
   [internetOrbLesson.id]: internetLessonReply,
@@ -241,6 +253,7 @@ const lessonReplies: Record<OrbLesson, (question: string) => string> = {
 };
 
 const lessonContexts: Record<OrbLesson, string> = {
+  [introductionOrbLesson.id]: "Use beginner-friendly explanations grounded in the hypothetical grocery app. Explain clients, application servers, databases, request-response, requirements, scaling, failure, caching, and trade-offs. The journey has View a product, A busy store, A server fails, Faster product browsing, and Choose requirements. The journey is illustrative; do not claim to see its current state or live measurements.",
   [reverseProxyOrbLesson.id]: "Keep answers tied to reverse proxy routing, TLS termination and upstream TLS, caching, trusted forwarding headers, WebSockets, and failure handling. The interactive journey uses simplified examples.",
   [dnsOrbLesson.id]: "Keep answers tied to DNS architecture, DNS records, caching and TTL, delegation, lookup failures, DNSSEC, encrypted DNS, and the lesson's interactive lookup scenarios.",
   [internetOrbLesson.id]: "When relevant, connect your answer to its request journey, DNS scenarios, HTTP/2 and HTTP/3 comparison, or rendering step.",
