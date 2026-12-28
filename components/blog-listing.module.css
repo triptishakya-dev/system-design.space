@@ -40,9 +40,9 @@
 .layout,.grid { display: grid; gap: var(--home-grid-gap); }
 .layout { grid-template-columns: minmax(0,2.3fr) minmax(240px,1fr); align-items: start; }
 .grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-.card { scroll-margin-top: 100px; }
+.card { position: relative; scroll-margin-top: 100px; }
 @supports (grid-template-rows: subgrid) {
-  .card { display: grid; grid-row: span 6; grid-template-rows: subgrid; align-items: start; }
+  .card { display: grid; grid-row: span 7; grid-template-rows: subgrid; align-items: start; }
 }
 .card>small { padding-top: 4px; }
 .visual { display: grid; place-items: center; width: 100%; min-width: 0; min-height: 132px; padding: 12px; border: 1px solid #3c3c57; border-radius: 9px; }
@@ -58,7 +58,7 @@
 .graph div::before { content: ""; position: absolute; top: -7px; width: 50%; border-top: 1px solid #8883ac; }
 .graph b::after,.graph span::before { content: ""; position: absolute; left: 50%; height: 7px; border-left: 1px solid #8883ac; }
 .graph b::after { top: 100%; } .graph span::before { bottom: 100%; }
-.preview { width: 100%; border-top: 1px solid #39394f; }
+.preview { position: relative; z-index: 2; width: 100%; border-top: 1px solid #39394f; }
 .preview summary { min-height: 44px; padding-block: 12px; color: #cfbbff; font-size: 14px; cursor: pointer; }
 .guides h3 { margin-bottom: 12px; }
 .guides a { display: flex; justify-content: space-between; align-items: center; min-height: 44px; gap: 12px; padding-block: 14px; border-top: 1px solid #39394f; }
@@ -98,3 +98,11 @@
 @media (prefers-reduced-motion: reduce) {
   :is(.feature, .card, .guides, .empty) { transition: none; transform: none; }
 }
+
+.card[id] { scroll-margin-top: 110px; }
+
+.articleLink { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #d6c4ff; font-weight: 650; }
+.articleLink:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.articleLink::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.card:has(.articleLink:focus-visible) { outline: 3px solid var(--home-focus); outline-offset: 3px; }
