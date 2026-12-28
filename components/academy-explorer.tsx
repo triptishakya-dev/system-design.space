@@ -17,6 +17,7 @@ const featured = [
 ];
 const curriculum = parts.map((part, partIndex) => ({
   name: part.name,
+  id: `curriculum-part-${partIndex + 1}`,
   level: part.level,
   entries: part.lessons.map(([title, copy, slug], lessonIndex) => ({ title, copy, slug, number: parts.slice(0, partIndex).reduce((sum, previous) => sum + previous.lessons.length, 0) + lessonIndex + 1 })),
 }));
@@ -160,7 +161,7 @@ export default function AcademyExplorer(){
             </select>
           </div>
           <div className={catalog.curriculum} id="academy-curriculum" tabIndex={-1}>
-            {visibleGroups.map(group => <section key={group.name} aria-label={group.name}>
+            {visibleGroups.map(group => <section key={group.name} id={group.id} className={catalog.curriculumGroup} aria-label={group.name}>
               <header className={catalog.groupHead}><h3>{group.name}</h3><span className={catalog.badge} data-level={group.level}>{group.level}</span></header>
               <div className={catalog.topics}>{group.entries.map(topic => (
                 <article className={catalog.topic} key={topic.title} id={topic.title === "Load Balancing" ? "load-balancing" : undefined} tabIndex={topic.title === "Load Balancing" ? -1 : undefined}>
