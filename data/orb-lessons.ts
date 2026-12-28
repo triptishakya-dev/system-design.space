@@ -1,3 +1,19 @@
+export const introductionOrbLesson = {
+  id: "introduction-to-system-design",
+  title: "Introduction to System Design",
+  welcome: "Explore the grocery app, its building blocks, and the choices behind its design. Pick a question or ask your own.",
+  starters: [
+    "What is system design in simple words?",
+    "What is the difference between a client and a server?",
+    "Why does the grocery app need a database?",
+    "What happens when many customers use the app?",
+    "What is the difference between scaling up and scaling out?",
+    "Why can a cache show an old price?",
+    "What is a single point of failure?",
+    "Can you explain the grocery request step by step?",
+  ],
+} as const;
+
 export const internetOrbLesson = {
   id: "how-the-internet-works",
   title: "How the Internet Works",
@@ -73,6 +89,7 @@ export const reverseProxyOrbLesson = {
 } as const;
 
 export const orbLessons = {
+  [introductionOrbLesson.id]: introductionOrbLesson,
   [internetOrbLesson.id]: internetOrbLesson,
   [dnsOrbLesson.id]: dnsOrbLesson,
   [reverseProxyOrbLesson.id]: reverseProxyOrbLesson,
