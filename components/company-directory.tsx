@@ -2,7 +2,7 @@
 
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import { site } from "@/data/site";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { companyPrep, companyTracks, type CompanyPrep } from "@/data/companies";
@@ -52,11 +52,10 @@ function CompanyHero() {
 
 function RoundMap({ company }: { company: CompanyPrep }) {
   return <section className={styles.panel} aria-labelledby="round-heading">
-    <div className={styles.panelTitle}><h3 id="round-heading">Round map</h3><small>{company.rounds.length} sample rounds</small></div>
+    <div className={styles.panelTitle}><h3 id="round-heading">Illustrative preparation areas</h3><small>Examples, not a fixed interview sequence</small></div>
     <ol className={styles.rounds}>{company.rounds.map((round, index) => <li key={round.name}>
       <span className={styles.number} aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
       <div><h4>{round.name}</h4><p>{round.focus}</p><small>{round.level}</small></div>
-      <span className={styles.duration}>{round.duration}</span>
     </li>)}</ol>
   </section>;
 }
@@ -68,6 +67,27 @@ export default function CompanyDirectory() {
   const [selectedId, setSelectedId] = useState(companyPrep[0].id);
   const heading = useRef<HTMLHeadingElement>(null);
   const search = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    let frame = 0;
+    function openLinkedGuide() {
+      const id = window.location.hash.slice(1).replace(/^company-/, "");
+      if (!window.location.hash.startsWith("#company-") || !companyPrep.some(company => company.id === id)) return;
+      setQuery("");
+      setTrack("All");
+      setDifficulty("All levels");
+      setSelectedId(id);
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        frame = requestAnimationFrame(() => {
+          heading.current?.focus({ preventScroll: true });
+          heading.current?.scrollIntoView({ block: "start", behavior: "instant" });
+        });
+      });
+    }
+    frame = requestAnimationFrame(openLinkedGuide);
+    window.addEventListener("hashchange", openLinkedGuide);
+    return () => { cancelAnimationFrame(frame); window.removeEventListener("hashchange", openLinkedGuide); };
+  }, []);
   const term = query.trim().toLowerCase();
   const visible = companyPrep.filter(company =>
     (track === "All" || company.focus.includes(track)) &&
@@ -75,14 +95,6 @@ export default function CompanyDirectory() {
     [company.name, company.sector, company.summary, ...company.focus].join(" ").toLowerCase().includes(term)
   );
   const selected = visible.find(company => company.id === selectedId) ?? visible[0];
-
-  function openGuide(id: string) {
-    setSelectedId(id);
-    requestAnimationFrame(() => {
-      heading.current?.focus({ preventScroll: true });
-      heading.current?.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
-    });
-  }
 
   function resetFilters() {
     setQuery("");
@@ -98,14 +110,14 @@ export default function CompanyDirectory() {
         <div className={styles.sectionHead}>
           <div><span className={styles.label}>Company directory</span>
             <h2 id="co-discovery-title">Pick a team to prepare for.</h2>
-            <p>Search by company, filter by interview focus, then open a guide to see a sample round map.</p>
+            <p>Search by company, filter by interview focus, then open a research-backed preparation guide.</p>
           </div>
           <small role="status">{visible.length} of {companyPrep.length} guides</small>
         </div>
         <div className={styles.tools}>
           <label className={styles.search}><NavSymbol name="search"/><input ref={search} type="search" aria-label="Search companies" placeholder="Search companies or focus areas" value={query} onChange={event => setQuery(event.target.value)}/></label>
-          <label className={styles.level}>Difficulty
-            <select aria-label="Filter by difficulty" value={difficulty} onChange={event => setDifficulty(event.target.value)}>
+          <label className={styles.level}>Practice difficulty
+            <select aria-label="Filter by practice difficulty" value={difficulty} onChange={event => setDifficulty(event.target.value)}>
               <option>All levels</option>{Object.entries(difficultyNames).map(([key, name]) => <option key={key} value={key}>{name}</option>)}
             </select>
           </label>
@@ -114,20 +126,19 @@ export default function CompanyDirectory() {
           {companyTracks.map(item => <button key={item} type="button" aria-pressed={track === item} onClick={() => setTrack(item)}>{item}</button>)}
         </div>
         <div className={styles.grid}>
-          {visible.map(company => <button type="button" id={`company-${company.id}`} key={company.id} className={styles.card}
-            aria-controls="co-guide" aria-pressed={selected?.id === company.id} onClick={() => openGuide(company.id)}>
+          {visible.map(company => <Link href={`/companies/${company.id}`} id={`company-${company.id}`} key={company.id} className={styles.card}>
             <span className={styles.cardTop}><CompanyMark company={company}/><span className={styles.badge} data-level={company.difficulty}>{difficultyNames[company.difficulty]}</span></span>
             <strong>{company.name}</strong><span className={styles.sector}>{company.sector}</span>
             <span className={styles.summary}>{company.summary}</span>
             <span className={styles.tags}>{company.focus.map(tag => <span key={tag}>{tag}</span>)}</span>
-            <span className={styles.cardFoot}><small>{company.rounds.length} sample rounds</small><span>View guide ↓</span></span>
-          </button>)}
+            <span className={styles.cardFoot}><small>Engineering preparation</small><span>Open guide →</span></span>
+          </Link>)}
           {!selected && <div className={styles.empty}><p>No company guides match those filters.</p><button onClick={resetFilters}>Reset filters</button></div>}
         </div>
       </section>
       {selected && <section className={styles.section} id="co-guide" aria-labelledby="co-detail-title">
         <div className={styles.detailHead}><CompanyMark company={selected}/>
-          <div><span className={styles.label}>Sample prep guide</span><h2 id="co-detail-title" ref={heading} tabIndex={-1}>{selected.name}</h2><span className={styles.sector}>{selected.sector}</span></div>
+          <div><span className={styles.label}>Guide preview</span><h2 id="co-detail-title" ref={heading} tabIndex={-1}>{selected.name}</h2><span className={styles.sector}>{selected.sector}</span></div>
           <span className={styles.badge} data-level={selected.difficulty}>{difficultyNames[selected.difficulty]}</span>
         </div>
         <p className={styles.intro}>{selected.summary}</p>
@@ -143,7 +154,7 @@ export default function CompanyDirectory() {
             </section>
           </aside>
         </div>
-        <p className={styles.disclaimer}>Sample practice guide for learning. Interview rounds and expectations vary by role, level, team, and location.</p>
+        <p className={styles.disclaimer}>These are illustrative preparation areas and practice prompts, not a promised interview sequence. <Link href={`/companies/${selected.id}`}>Read the full guide and sources →</Link></p>
       </section>}
       <section className={styles.closing}><div><h2>Prep with purpose</h2><p>Use the round map as a starting point. Practice explaining your assumptions, choices, and trade-offs out loud.</p></div><Link href="/academy">Explore system design <NavSymbol name="arrow"/></Link></section>
     </div>
