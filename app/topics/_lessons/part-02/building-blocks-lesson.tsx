@@ -1,0 +1,30 @@
+import type { AcademyTopic, TopicSlug } from '@/data/system-design-curriculum';
+import InterviewQuestions from '../interview-questions';
+import LessonContents from '../lesson-contents';
+import SuggestedTopics from '../suggested-topics';
+import { TopicBreadcrumb } from '../topic-breadcrumb';
+import styles from '../lesson.module.css';
+import BuildingBlocksExercise from './building-blocks-exercise';
+import { buildingBlocks } from './building-blocks-data';
+
+const related: Partial<Record<TopicSlug, TopicSlug[]>> = {
+  'caching-fundamentals': ['redis-architecture', 'cdn-architecture', 'database-indexing'],
+  'redis-architecture': ['caching-fundamentals', 'rate-limiting', 'message-queues'],
+  'cdn-architecture': ['caching-fundamentals', 'dns-architecture', 'object-storage'],
+  'database-indexing': ['database-fundamentals', 'database-partitioning', 'database-transactions'],
+  'database-replication': ['database-fundamentals', 'database-partitioning', 'reliability-and-availability'],
+  'database-partitioning': ['database-indexing', 'database-replication', 'database-transactions'],
+  'database-transactions': ['database-fundamentals', 'message-queues', 'database-replication'],
+  'message-queues': ['event-driven-architecture', 'database-transactions', 'redis-architecture'],
+  'event-driven-architecture': ['message-queues', 'database-transactions', 'api-gateways'],
+  'object-storage': ['data-storage-fundamentals', 'cdn-architecture', 'caching-fundamentals'],
+  'rate-limiting': ['api-gateways', 'redis-architecture', 'load-balancing'],
+  'api-gateways': ['reverse-proxies', 'rate-limiting', 'api-fundamentals'],
+};
+export default function BuildingBlocksLesson({ topic }: { topic: AcademyTopic }) {
+  const lesson = buildingBlocks[topic.slug];
+  const sections: [string, string][] = [['exercise', 'Interactive journey'], ...lesson.sections.map((s, i): [string, string] => [`section-${i + 1}`, s.title]), ['interview', 'Interview questions'], ['suggested', 'Suggested topics']];
+  return <div className={`lesson-page ${styles.page}`}><div className={styles.hero}><div className={styles.wrap}><TopicBreadcrumb topic={topic}/><header className={styles.intro}><h1>{topic.title}</h1><p>{lesson.intro}</p></header><BuildingBlocksExercise key={topic.slug} slug={topic.slug}/></div></div>
+    <div className={`${styles.wrap} ${styles.readingLayout}`}><LessonContents sections={sections}/><div><article className={styles.article} aria-label={topic.title}>{lesson.sections.map((s, i) => <section id={`section-${i + 1}`} key={s.title}><h2>{s.title}</h2>{s.paragraphs.map(p => <p key={p}>{p}</p>)}</section>)}</article><InterviewQuestions questions={lesson.questions}/><SuggestedTopics slugs={related[topic.slug] ?? []}/></div></div>
+  </div>;
+}
