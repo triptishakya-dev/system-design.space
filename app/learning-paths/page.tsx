@@ -11,16 +11,19 @@ export const metadata: Metadata = { title: "Learning Paths" };
 
 const paths = [
   {
+    id: "beginner-to-advanced",
     title: "Beginner to Advanced System Design",
     description: "Build a practical foundation, then learn the patterns that shape large systems.",
     modules: 6, weeks: 6, icon: "layers", href: "/learning-paths/beginner-to-advanced",
   },
   {
+    id: "distributed-systems-foundations",
     title: "Distributed Systems Foundations",
     description: "Reason about consistency, coordination, and failure in real systems.",
     modules: 6, weeks: 4, icon: "cluster", href: null,
   },
   {
+    id: "interview-ready-system-design",
     title: "Interview Ready: System Design",
     description: "Practice turning open-ended prompts into clear, defensible designs.",
     modules: 5, weeks: 3, icon: "canvas", href: null,
@@ -67,7 +70,7 @@ export default function LearningPathsPage() {
         <h2 id="catalog-title">Choose your learning path</h2>
         <p>Pick the outcome that sounds like you. You can always change direction.</p>
         <div className={styles.grid}>
-          {paths.map(path => <article key={path.title} className={styles.card}>
+          {paths.map(path => <article key={path.title} id={path.id} className={styles.card}>
             <div className={styles.cardHead}>
               <span className={styles.icon}><NavSymbol name={path.icon}/></span>
               <span className={styles.status}>{path.href ? "Self-paced" : "Preview"}</span>
