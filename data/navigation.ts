@@ -1,7 +1,6 @@
 export const navigation = [
   { label: "Home", href: "/", terms: "overview", icon: "home" },
   { label: "System Design", href: "/academy", terms: "academy topics sharding caching", icon: "layers" },
-  { label: "Algorithm", href: "/algorithms", terms: "algorithms DSA graphs binary search sliding window", icon: "code" },
   { label: "Companies", href: "/companies", terms: "interview preparation Google Amazon Meta Uber Atlassian Flipkart", icon: "building" },
   { label: "Playground", href: "/playground", terms: "URL Shortener architecture canvas simulation", icon: "canvas" },
   { label: "Blogs", href: "/blog", terms: "blog engineering journal articles", icon: "book" },
