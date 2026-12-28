@@ -61,3 +61,5 @@
 @media (prefers-reduced-motion: reduce) {
   :is(.card, .steps) { transition: none; transform: none; }
 }
+
+.card[id] { scroll-margin-top: 110px; }
