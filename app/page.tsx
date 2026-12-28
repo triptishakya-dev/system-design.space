@@ -1,6 +1,5 @@
 import { site } from "@/data/site";
 import Image from "next/image";
-import { algorithmDemos } from "@/data/algorithms";
 import styles from "./home-sections.module.css";
 import { NavSymbol } from "@/components/nav-symbol";
 import categoryStyles from "./home-categories.module.css";
@@ -15,7 +14,6 @@ const categories = [
   ["High-Level Design", "Components, data flow and capacity estimates for end-to-end products.", "32 case studies", "layers", "/academy"],
   ["Low-Level Design", "Classes, interfaces, SOLID and the patterns that keep code changeable.", "26 exercises", "canvas", "/academy"],
   ["Distributed Systems", "Consensus, replication, partitions and what happens when the network lies.", "22 topics", "cluster", "/academy"],
-  ["Data Structures & Algorithms", "Patterns, complexity and step-by-step visual walkthroughs.", "140 algorithms", "code", "/algorithms"],
   ["Database Engineering", "Indexes, isolation levels, sharding and choosing the right store.", "30 topics", "database", "/academy"],
   ["Software Architecture", "Monoliths, microservices, hexagonal and event-driven styles.", "19 topics", "blocks", "/academy"],
   ["Backend Engineering", "APIs, auth, background jobs, observability and deployment.", "35 topics", "server", "/academy"],
@@ -88,7 +86,7 @@ export default function Home(){return <Shell><div className="home-page">
       <div className="home-section-title">
         <div>
           <span className={categoryStyles.eyebrow}>Learning categories</span>
-          <h2 id="categories-title">Eight disciplines. One map.</h2>
+          <h2 id="categories-title">Seven disciplines. One map.</h2>
         </div>
         <Link className={categoryStyles.browse} href="/academy">Browse all topics <NavSymbol name="arrow"/></Link>
       </div>
@@ -164,11 +162,6 @@ export default function Home(){return <Shell><div className="home-page">
   </div></section>
   <section className="home-section" aria-label="Explore engineering resources"><div className="home-wrap">
     <div className={styles.grid}>
-      <div id="algorithms" className={styles.directory}>
-        <h2>Popular algorithms</h2>
-        <ul>{algorithmDemos.map(item => <li key={item.id}><Link href={`/algorithms#demo-${item.id}`}><span><b>{item.title}</b><small>{item.category} · {item.complexity}</small></span><em className={styles.badge} data-level={item.difficulty}>{item.difficulty}</em></Link></li>)}</ul>
-        <Link className={styles.textLink} href="/algorithms">All algorithms <NavSymbol name="arrow"/></Link>
-      </div>
       <div id="companies" className={styles.directory}>
         <h2>Company interview prep</h2>
         <ul>{companies.map(([name,id,file,meta]) => <li key={id}><Link href={`/companies#company-${id}`}><span className={styles.companyLogo}><Image src={`/logo/${file}`} alt="" width={24} height={24}/></span><span><b>{name}</b><small>{meta}</small></span></Link></li>)}</ul>
