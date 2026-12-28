@@ -16,16 +16,21 @@ function load(path, dependencies = {}) {
 const model = load('app/topics/_lessons/part-07/case-model.ts');
 const deps = { '../part-07/case-model': model };
 const lessons = { ...load('app/topics/_lessons/part-08/emerging-core.ts', deps).coreLessons, ...load('app/topics/_lessons/part-08/emerging-data.ts', deps).dataLessons };
+const extras = load('app/topics/_lessons/part-08/emerging-scenarios.ts', deps).additionalScenarios;
 const expected = ['serverless-architecture','edge-computing','multi-region-systems','real-time-systems','ai-system-architecture','vector-database-architecture','agentic-system-architecture','gpu-infrastructure','large-scale-data-processing','system-architecture-trade-offs'];
-test('all ten Part 8 lessons are present', () => assert.deepEqual(Object.keys(lessons).sort(), expected.sort()));
+test('all ten Part 8 lessons and additional scenarios are present', () => {
+  assert.deepEqual(Object.keys(lessons).sort(), expected.sort());
+  assert.deepEqual(Object.keys(extras).sort(), expected.sort());
+});
 for (const [slug, lesson] of Object.entries(lessons)) test(`${slug} has complete and navigable scenarios`, () => {
   assert.ok(lesson.intro && lesson.diagram && lesson.sections.length >= 4);
   assert.ok(lesson.sections.every(section => section.title && section.paragraphs.length >= 2 && section.paragraphs.every(Boolean)));
   assert.deepEqual(Array.from(new Set(lesson.questions.map(question => question.difficulty))).sort(), ['Easy','Hard','Medium']);
   assert.ok(lesson.questions.every(question => question.prompt && question.answer));
-  assert.ok(lesson.scenarios.length >= 2);
-  assert.equal(new Set(lesson.scenarios.map(scenario => scenario.name)).size, lesson.scenarios.length);
-  for (const scenario of lesson.scenarios) {
+  const scenarios = [...lesson.scenarios, extras[slug]];
+  assert.ok(scenarios.length >= 3);
+  assert.equal(new Set(scenarios.map(scenario => scenario.name)).size, scenarios.length);
+  for (const scenario of scenarios) {
     assert.ok(scenario.nodes.length >= 2 && scenario.nodes.every(node => node.name && node.role));
     assert.ok(scenario.steps.length >= 4 && scenario.outcome && scenario.tradeoff);
     assert.ok(scenario.decision.prompt && scenario.decision.options.length === 2 && scenario.decision.options.every(Boolean));
