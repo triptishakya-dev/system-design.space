@@ -6,7 +6,7 @@ import { StratumMark } from "./nav-symbol";
 import styles from "./footer.module.css";
 
 const columns = [
-  { title: "Explore", links: [["System Design", "/academy"], ["Algorithms", "/algorithms"], ["Companies", "/companies"], ["Playground", "/playground"]] },
+  { title: "Explore", links: [["System Design", "/academy"], ["Companies", "/companies"], ["Playground", "/playground"]] },
   { title: "Learn", links: [["Learning paths", "/learning-paths"], ["Load balancing", "/topics/load-balancing"], ["Engineering blog", "/blog"], ["Reels", "/reels"], ["All topics", "/academy"]] },
   { title: "Get started", links: [["Browse the Academy", "/academy"], ["Build an architecture", "/playground"], ["Choose a learning path", "/learning-paths"]] },
 ] as const;
