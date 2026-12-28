@@ -1,4 +1,5 @@
 import { site } from "@/data/site";
+import { curriculumParts } from "@/data/system-design-curriculum";
 import Image from "next/image";
 import styles from "./home-sections.module.css";
 import { NavSymbol } from "@/components/nav-symbol";
@@ -10,22 +11,23 @@ import { HomeChatbot } from "@/components/home-chatbot";
 import { ReelsShowcase } from "@/components/reels-gallery";
 
 const categories = [
-  ["System Design", "Scalability, availability and the trade-offs behind real production systems.", "48 topics", "network", "/academy"],
-  ["High-Level Design", "Components, data flow and capacity estimates for end-to-end products.", "32 case studies", "layers", "/academy"],
-  ["Low-Level Design", "Classes, interfaces, SOLID and the patterns that keep code changeable.", "26 exercises", "canvas", "/academy"],
-  ["Distributed Systems", "Consensus, replication, partitions and what happens when the network lies.", "22 topics", "cluster", "/academy"],
-  ["Database Engineering", "Indexes, isolation levels, sharding and choosing the right store.", "30 topics", "database", "/academy"],
-  ["Software Architecture", "Monoliths, microservices, hexagonal and event-driven styles.", "19 topics", "blocks", "/academy"],
-  ["Backend Engineering", "APIs, auth, background jobs, observability and deployment.", "35 topics", "server", "/academy"],
+  ["System Design", "Scalability, availability and the trade-offs behind real production systems.", `${curriculumParts.reduce((total, part) => total + part.lessons.length, 0)} topics`, "network", "/academy#academy-curriculum", "Explore topics"],
+  ["High-Level Design", "Components, data flow and capacity estimates for end-to-end products.", `${curriculumParts[3].lessons.length} topics`, "layers", "/academy#curriculum-part-4", "Explore HLD"],
+  ["Low-Level Design", "Classes, interfaces, SOLID and the patterns that keep code changeable.", `${curriculumParts[2].lessons.length} topics`, "canvas", "/academy#curriculum-part-3", "Explore LLD"],
+  ["Distributed Systems", "Consensus, replication, partitions and what happens when the network lies.", `${curriculumParts[4].lessons.length} topics`, "cluster", "/academy#curriculum-part-5", "Explore distributed systems"],
+  ["Database Engineering", "Indexes, isolation levels, sharding and choosing the right store.", "Start with database architecture", "database", "/topics/database-architecture", "Open lesson"],
+  ["Software Architecture", "Monoliths, microservices, hexagonal and event-driven styles.", "Start with application architecture", "blocks", "/topics/application-architecture", "Open lesson"],
+  ["Backend Engineering", "APIs, auth, background jobs, observability and deployment.", "Start with API fundamentals", "server", "/topics/api-fundamentals", "Open lesson"],
 ] as const;
 const designs = [
-  ["BEGINNER", "18 min", "URL Shortener", "Base62 IDs, read-heavy caching and 301 vs 302 redirects at 100:1 read/write.", "Hashing", "Cache", "KV store"],
-  ["ADVANCED", "34 min", "WhatsApp Architecture", "Persistent connections, message fan-out, delivery receipts and E2E key exchange.", "WebSockets", "Erlang", "Queues"],
-  ["INTERMEDIATE", "27 min", "Instagram Architecture", "Feed generation with fan-out on write vs read, media pipelines and CDNs.", "Feeds", "CDN", "Sharding"],
-  ["ADVANCED", "31 min", "Netflix Architecture", "Open Connect edge caching, adaptive bitrate streaming and chaos engineering.", "CDN", "Microservices"],
-  ["INTERMEDIATE", "29 min", "YouTube Architecture", "Upload, transcode and serve: chunked uploads, DAG transcoding and view counting.", "Blob storage", "Workers"],
-  ["ADVANCED", "33 min", "Uber Architecture", "Geospatial indexing with H3, driver matching and surge pricing under load.", "Geohash", "Matching"],
+  ["BEGINNER", "URL Shortener", "Short-link creation, read-heavy caching, redirects and safe retries.", "IDs", "Cache", "Mappings"],
+  ["ADVANCED", "WhatsApp Architecture", "Encrypted messages, delivery acknowledgements, retries and offline recipients.", "Messaging", "Delivery", "Queues"],
+  ["INTERMEDIATE", "Instagram Architecture", "Feed generation, fan-out strategies, media storage and duplicate events.", "Feeds", "CDN", "Fan-out"],
+  ["ADVANCED", "Netflix Architecture", "Streaming playback, adaptive bitrate, CDN caching and resilient recommendations.", "CDN", "Streaming"],
+  ["INTERMEDIATE", "YouTube Architecture", "Upload, transcode and serve video with playback renditions and a CDN.", "Storage", "Workers"],
+  ["ADVANCED", "Uber Architecture", "Location updates, nearby drivers, matching and trip state transitions.", "Geospatial", "Matching"],
 ];
+const designLinks = ["/topics/design-a-url-shortener", "/topics/design-whatsapp", "/topics/design-instagram", "/topics/design-netflix", "/topics/design-youtube", "/topics/design-uber"] as const;
 const designFlows = [
   ["Redirect", "Cache", "URL store"],
   ["Sender", "Queue", "Phone", "Web"],
@@ -35,24 +37,21 @@ const designFlows = [
   ["Rider", "Geo index", "Match"],
 ] as const;
 const companies = [
-  ["Google", "google", "google_2702602.png", "DSA-heavy · 2 system design rounds"],
-  ["Amazon", "amazon", "Amazon.png", "Leadership principles · LLD + HLD"],
-  ["Flipkart", "flipkart", "flipkart.png", "Machine coding round · HLD"],
-  ["Atlassian", "atlassian", "atlassian.png", "Values round · code design"],
+  ["Google", "google", "google_2702602.png", "Engineering interview guide"],
+  ["Amazon", "amazon", "Amazon.png", "Engineering interview guide"],
+  ["Flipkart", "flipkart", "flipkart.png", "Engineering interview guide"],
+  ["Atlassian", "atlassian", "atlassian.png", "Engineering interview guide"],
 ];
 const recent = [
-  ["Idempotency keys, explained with a payment retry", "Backend · 11 min", "/blog#idempotency-keys"],
-  ["Why your cache stampede happened at 9:00 sharp", "Caching · 9 min", "/blog#cache-stampede"],
-  ["Raft in 12 diagrams", "Distributed · 16 min", "/blog#raft"],
+  ["Idempotency keys, explained with a payment retry", "Backend · 14 min", "/blog/idempotency-keys"],
+  ["Why your cache stampede happened at 9:00 sharp", "Caching · 14 min", "/blog/cache-stampede"],
+  ["Raft in 12 diagrams", "Distributed · 18 min", "/blog/raft"],
   ["The transactional outbox, without the hand-waving", "Architecture · 8 min", "/blog/transactional-outbox"],
 ];
 const paths = [
-  ["6 modules · 6 weeks", "ALL LEVELS", "System Design: Beginner to Advanced", "From DNS and HTTP to multi-region active-active."],
-  ["9 modules · 16 h", "INTERMEDIATE", "Master HLD", "Capacity estimation, APIs, data models and 15 case studies."],
-  ["8 modules · 14 h", "INTERMEDIATE", "Master LLD", "SOLID, 12 design patterns and 8 machine-coding drills."],
-  ["10 modules · 20 h", "ADVANCED", "Distributed Systems", "Clocks, consensus, replication and failure detection."],
-  ["11 modules · 18 h", "BEGINNER", "Backend Engineering", "APIs, auth, queues, caching and observability."],
-  ["14 modules · 40 h", "ALL LEVELS", "DSA Interview Preparation", "20 patterns, 180 problems, timed mock rounds."],
+  { meta: "6 modules · 6 weeks", level: "ALL LEVELS", title: "System Design: Beginner to Advanced", copy: "From DNS and HTTP to multi-region active-active.", href: "/learning-paths/beginner-to-advanced", action: "Open learning path" },
+  { meta: "6 modules · 4 weeks", level: "PREVIEW", title: "Distributed Systems Foundations", copy: "Reason about consistency, coordination, and failure in real systems.", href: "/learning-paths#distributed-systems-foundations", action: "View path preview" },
+  { meta: "5 modules · 3 weeks", level: "PREVIEW", title: "Interview Ready: System Design", copy: "Practice turning open-ended prompts into clear, defensible designs.", href: "/learning-paths#interview-ready-system-design", action: "View path preview" },
 ];
 
 function SectionTitle({ eyebrow, title, href, label }: { eyebrow: string; title: string; href?: string; label?: string }) {
@@ -91,14 +90,14 @@ export default function Home(){return <Shell><div className="home-page">
         <Link className={categoryStyles.browse} href="/academy">Browse all topics <NavSymbol name="arrow"/></Link>
       </div>
       <div className={categoryStyles.grid}>
-        {categories.map(([title, copy, count, icon, href]) => (
+        {categories.map(([title, copy, count, icon, href, action]) => (
           <Link key={title} href={href} className={categoryStyles.card}>
             <span className={categoryStyles.icon}><NavSymbol name={icon}/></span>
             <h3>{title}</h3>
             <p>{copy}</p>
             <div className={categoryStyles.meta}>
               <small>{count}</small>
-              <span>Explore <NavSymbol name="arrow"/></span>
+              <span>{action} <NavSymbol name="arrow"/></span>
             </div>
           </Link>
         ))}
@@ -127,13 +126,13 @@ export default function Home(){return <Shell><div className="home-page">
   </div></section>
   <section className="home-section"><div className="home-wrap">
     <SectionTitle eyebrow="Featured system designs" title="How the products you use are built" href="/academy" label="Browse the academy"/>
-    <div className={styles.grid}>{designs.map(([level, time, title, copy, ...tags], i) => (
+    <div className={styles.grid}>{designs.map(([level, title, copy, ...tags], i) => (
       <article className={styles.card} key={title} id={title.toLowerCase().replaceAll(" ", "-")}>
-        <div className={styles.meta}><span className={styles.badge} data-level={level}>{level}</span><small>{time}</small></div>
+        <div className={styles.meta}><span className={styles.badge} data-level={level}>{level}</span><small>Case study</small></div>
         <div className={styles.diagram}><FlowDiagram nodes={designFlows[i]}/></div>
         <h3>{title}</h3><p>{copy}</p>
         <div className={styles.tags}>{tags.map(tag => <span key={tag}>{tag}</span>)}</div>
-        <Link className={styles.cardLink} href={i === 0 ? "/playground" : "/academy#architecture-guides"}>{i === 0 ? "Build in the playground" : "Browse architecture guides"} <NavSymbol name="arrow"/></Link>
+        <Link className={styles.cardLink} href={designLinks[i]}>Open case study <NavSymbol name="arrow"/></Link>
       </article>
     ))}</div>
   </div></section>
@@ -164,24 +163,24 @@ export default function Home(){return <Shell><div className="home-page">
     <div className={styles.grid}>
       <div id="companies" className={styles.directory}>
         <h2>Company interview prep</h2>
-        <ul>{companies.map(([name,id,file,meta]) => <li key={id}><Link href={`/companies#company-${id}`}><span className={styles.companyLogo}><Image src={`/logo/${file}`} alt="" width={24} height={24}/></span><span><b>{name}</b><small>{meta}</small></span></Link></li>)}</ul>
+        <ul>{companies.map(([name,id,file,meta]) => <li key={id}><Link href={`/companies/${id}`}><span className={styles.companyLogo}><Image src={`/logo/${file}`} alt="" width={24} height={24}/></span><span><b>{name}</b><small>{meta}</small></span></Link></li>)}</ul>
         <Link className={styles.textLink} href="/companies">All companies <NavSymbol name="arrow"/></Link>
       </div>
       <div className={styles.directory}>
         <h2>Recently published</h2>
-        <ul>{recent.map(([title,meta,href]) => <li key={title}><Link href={href}><span><b>{title}</b><small>{meta}</small></span></Link></li>)}</ul>
+        <ul>{recent.map(([title,meta,href]) => <li key={title}><Link href={href}><span><b>{title}</b><small>{meta} · Full article</small></span></Link></li>)}</ul>
         <Link className={styles.textLink} href="/blog">Browse the journal <NavSymbol name="arrow"/></Link>
       </div>
     </div>
   </div></section>
   <section className="home-section"><div className="home-wrap">
     <SectionTitle eyebrow="Learning paths" title="Follow a route, not a reading list." href="/learning-paths" label="Browse learning paths"/>
-    <div className={styles.grid}>{paths.map(([meta,level,title,copy], i) => (
+    <div className={styles.grid}>{paths.map(({meta,level,title,copy,href,action}) => (
       <article className={styles.card} key={title}>
         <h3>{title}</h3>
         <p>{copy}</p>
         <div className={styles.pathMeta}><small>{meta}</small><span className={styles.badge} data-level={level}>{level}</span></div>
-        <Link href={i === 0 ? "/learning-paths/beginner-to-advanced" : "/learning-paths"} className={styles.cardLink}>{i === 0 ? "Open learning path" : "Browse learning paths"} <NavSymbol name="arrow"/></Link>
+        <Link href={href} className={styles.cardLink}>{action} <NavSymbol name="arrow"/></Link>
       </article>
     ))}</div>
   </div></section>
@@ -189,8 +188,8 @@ export default function Home(){return <Shell><div className="home-page">
     <SectionTitle eyebrow="Latest articles" title="From the engineering journal" href="/blog" label="Browse the journal"/>
     <div className={styles.grid}>
       <article className={styles.card}><div className={styles.diagram}><FlowDiagram nodes={["Writer","Outbox","Relay"]}/></div><span className={styles.label}>Architecture</span><h3>The transactional outbox, without the hand-waving</h3><p>How to publish events exactly when your database commits — and the edge cases that bite.</p><small>Oct 14, 2025 · 8 min read</small><Link className={styles.cardLink} href="/blog/transactional-outbox">Read article <NavSymbol name="arrow"/></Link></article>
-      <article className={styles.card}><div className={styles.diagram}><pre><b>SELECT</b> * <b>FROM</b> orders{"\n"}<b>WHERE</b> user_id = $1{"\n"}<b>ORDER BY</b> created_at <b>DESC</b></pre></div><span className={styles.label}>Databases</span><h3>Composite indexes: the column order actually matters</h3><p>Reading EXPLAIN output for the three queries every app runs.</p><small>Dec 2, 2026 · 10 min read</small><Link className={styles.cardLink} href="/blog#composite-indexes">View in journal <NavSymbol name="arrow"/></Link></article>
-      <article className={styles.card}><div className={styles.diagram}><FlowDiagram nodes={["Client","Leader","Replica A","Replica B"]}/></div><span className={styles.label}>Distributed systems</span><h3>Raft in 12 diagrams</h3><p>Leader election, log replication and why terms exist.</p><small>Nov 26, 2026 · 16 min read</small><Link className={styles.cardLink} href="/blog#raft">View in journal <NavSymbol name="arrow"/></Link></article>
+      <article className={styles.card}><div className={styles.diagram}><pre><b>SELECT</b> * <b>FROM</b> orders{"\n"}<b>WHERE</b> user_id = $1{"\n"}<b>ORDER BY</b> created_at <b>DESC</b></pre></div><span className={styles.label}>Databases</span><h3>Composite indexes: the column order actually matters</h3><p>Reading EXPLAIN output for the three queries every app runs.</p><small>Dec 2, 2026 · 16 min read</small><Link className={styles.cardLink} href="/blog/composite-indexes">Read article <NavSymbol name="arrow"/></Link></article>
+      <article className={styles.card}><div className={styles.diagram}><FlowDiagram nodes={["Client","Leader","Replica A","Replica B"]}/></div><span className={styles.label}>Distributed systems</span><h3>Raft in 12 diagrams</h3><p>Leader election, log replication and why terms exist.</p><small>Nov 26, 2026 · 18 min read</small><Link className={styles.cardLink} href="/blog/raft">Read article <NavSymbol name="arrow"/></Link></article>
     </div>
   </div></section>
   <ReelsShowcase variant="home"/>
