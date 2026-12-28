@@ -1,0 +1,13 @@
+.flow { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+.flow .flowPart { text-transform: none; letter-spacing: normal; margin: 0; display: inline-flex; align-items: center; gap: 7px; min-width: 0; }
+.flowPart b { color: #bcb1ff; font-weight: 600; }
+.flowPart code { border: 1px solid #354b54; border-radius: 6px; padding: 4px 8px; background: #11242a; color: #a9f3e8; font: 12px/1.5 var(--mono); overflow-wrap: anywhere; }
+.decision { border-top: 1px solid var(--line); padding: 18px clamp(12px, 2.8vw, 28px); background: #111628; }
+.decision fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.decision legend { color: #f4f2ff; font-size: 16px; font-weight: 650; line-height: 1.45; padding: 0; }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.choices button { border: 1px solid #454c69; border-radius: 8px; padding: 11px 13px; color: #e9e8fa; background: #1a2034; text-align: left; cursor: pointer; line-height: 1.45; }
+.choices button:hover, .choices button[aria-pressed="true"] { border-color: #bcb1ff; background: #302a50; }
+.feedback { border-left: 3px solid #78edde; padding: 9px 12px; margin: 12px 0 0; background: #14262b; color: #deeced; line-height: 1.55; }
+.feedback[data-correct="false"] { border-color: #f5cd86; background: #2a241e; color: #f2e4ce; }
+@media (max-width: 600px) { .choices { grid-template-columns: 1fr; } }
