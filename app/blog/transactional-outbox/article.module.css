@@ -44,7 +44,7 @@
 .contents a:hover { color: #d7c4ff; }
 .mobile { display: none; }
 .prose { min-width: 0; display: grid; grid-template-columns: minmax(0,1fr); gap: var(--home-section-space); font: 16px/1.7 var(--font); }
-.prose section { scroll-margin-top: 12px; }
+.prose section { scroll-margin-top: 18px; }
 .prose h2 { margin: 0 0 16px; font: 600 clamp(28px,3vw,42px)/1.13 var(--font); letter-spacing: -.045em; }
 .prose h3 { margin: 22px 0 6px; font: 600 clamp(18px,1.6vw,23px)/1.25 var(--font); letter-spacing: -.025em; }
 .prose p,.takeaways ul { margin: 0; color: var(--home-copy); }
@@ -122,3 +122,5 @@
 }
 
 .callout { border-left-color: #a58bd9; }
+
+.contents a[aria-current="location"] { color: #f4edff; font-weight: 700; border-left: 3px solid #a995ff; padding-left: 9px; background: #352b5077; }
