@@ -66,10 +66,8 @@
 @keyframes turnPlate { to { transform: rotate(1turn); } }
 @keyframes traceOrbit { to { stroke-dashoffset: -100; } }
 .orbitLight { filter: drop-shadow(0 0 3px #6a9cff); }
-@keyframes enter { from { opacity: 0; transform: translateY(7px); } }
 @keyframes light { to { opacity: .55; } }
 @media (prefers-reduced-motion: no-preference) {
-  .copy { animation: enter .45s ease-out; }
   .plateTurn { transform-origin: 0 0; animation: turnPlate 32s linear infinite; }
   .orbitLight { animation: traceOrbit 12s linear infinite; }
   .scene::before { animation: light 8s ease-in-out infinite alternate; }
