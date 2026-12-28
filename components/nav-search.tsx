@@ -138,7 +138,7 @@ export function NavSearch() {
           {page.label}<NavSymbol name="arrow"/>
         </li>)}
       </ul>
-      {!results.length && <p role="status">No matching pages. Try “algorithms” or “load balancing”.</p>}
+      {!results.length && <p role="status">No matching pages. Try “caching” or “load balancing”.</p>}
     </dialog>
   </>;
 }
