@@ -42,6 +42,8 @@ export default function ClientServerArticle() {
           <li><strong>The browser handles the outcome.</strong> It checks the status and parses the successful response. It then displays the list, including an empty state when the request succeeded and there are zero entries.</li>
         </ol>
 
+        <h4>A mobile customer’s order history</h4><p>A mobile app can send a GET request for the signed-in customer’s orders with a session credential. The server authenticates the caller, authorizes access to that customer’s records, queries the database, and returns a page of orders. The app displays the result or a useful error; it does not connect directly to the database or choose another customer’s identity as proof of access.</p>
+
         <h4>Read the messages</h4>
         <div className={styles.exchange}>
           <div><h4>Browser request</h4><pre>{`GET /api/reading-list HTTP/1.1
