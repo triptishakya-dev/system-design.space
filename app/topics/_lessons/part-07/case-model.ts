@@ -1,0 +1,13 @@
+import type { InterviewQuestion } from '../interview-questions';
+import type { VisualStep } from '../part-04/hld-visuals';
+type Section = { title:string; paragraphs:string[] };
+type Decision = { prompt:string; options:[string,string]; correct:0|1; feedback:[string,string] };
+type Step = { title:string; text:string; active:number[]; trace:string; visual:VisualStep; snapshot:{label:string;value:string}[] };
+type Scenario = { name:string; nodes:{name:string;role:string}[]; steps:Step[]; outcome:string; tradeoff:string; decision:Decision };
+export type CaseLesson = { intro:string; diagram:string; sections:Section[]; scenarios:Scenario[]; questions:InterviewQuestion[] };
+export const sec = (title:string,...paragraphs:string[]):Section => ({title,paragraphs});
+export const node = (name:string,role:string) => ({name,role});
+export const step = (title:string,text:string,from:number,to:number|null,state:VisualStep['state'],label:string,note:string,trace:string,a:string,av:string,b:string,bv:string):Step => ({title,text,active:to===null||to===from?[from]:[from,to],trace,visual:{from,to,state,label,note},snapshot:[{label:a,value:av},{label:b,value:bv}]});
+export const decision = (prompt:string,good:string,bad:string,why:string,correction:string):Decision => ({prompt,options:[good,bad],correct:0,feedback:[why,correction]});
+export const scene = (name:string,nodes:Scenario['nodes'],steps:Step[],outcome:string,tradeoff:string,decision:Decision):Scenario => ({name,nodes,steps,outcome,tradeoff,decision});
+export const q = (difficulty:InterviewQuestion['difficulty'],prompt:string,answer:string):InterviewQuestion => ({id:difficulty.toLowerCase(),difficulty,prompt,answer,mostAsked:true});
