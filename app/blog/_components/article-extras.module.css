@@ -1,0 +1,33 @@
+.figure { min-width: 0; margin: 18px 0; padding: clamp(14px,2vw,22px); border: 1px solid #4a506d; border-radius: 12px; background: #14192a; }
+.figure figcaption { color: #e9e4ff; font-weight: 650; font-size: 14px; margin-bottom: 10px; }
+.figure p { margin: 8px 0 0; color: #c4c9df; font-size: 14px; }
+.flow { list-style: none; display: flex; flex-wrap: nowrap; gap: 10px; padding: 0; margin: 0; }
+.flow li { position: relative; flex: 1 1 0; min-width: 0; padding: 10px; border: 1px solid #5a5e83; border-radius: 7px; color: #e6ebfa; background: #1b2034; font-size: 13px; text-align: center; overflow-wrap: anywhere; }
+.flow li:not(:last-child)::after { content: '→'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); color: #9fece1; z-index: 1; }
+.prose a { color: #d3c3ff; text-decoration: underline; text-underline-offset: 3px; }
+.prose ul, .prose ol { padding-left: 1.4em; color: #c4c9df; }
+.prose li + li { margin-top: 6px; }
+.citation { white-space: nowrap; font-weight: 650; }
+.sources li { margin-bottom: 15px; overflow-wrap: anywhere; }
+.sources span { display: block; color: #abb4ca; font-size: 13px; }
+.raftGrid { display: grid; gap: 12px; }
+.raftStep { margin: 0; }
+.raftStep figcaption { color: #f2edff; }
+.raftStep pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 8px 0; padding: 12px; background: #0c1120; font-size: 12px; }
+.raftStep p { line-height: 1.6; }
+.tableWrap { overflow-x: auto; border: 1px solid #3b425e; border-radius: 9px; margin: 18px 0; }
+.tableWrap table { border-collapse: collapse; min-width: 530px; width: 100%; font-size: 14px; }
+.tableWrap :is(th,td) { padding: 10px; border-bottom: 1px solid #3b425e; vertical-align: top; text-align: left; }
+.tableWrap th { color: #e9e4ff; }
+@media(max-width:600px) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: '↓'; right: auto; left: calc(50% - 5px); top: auto; bottom: -18px; transform: none; } }
+
+.prose .flow { list-style: none; padding: 0; }
+.prose .flow li + li { margin-top: 0; }
+@media (max-width: 600px) { .flow { gap: 18px; } }
+
+.codeHint { display: none; }
+@media (max-width: 600px) {
+  .codeHint { display: block; margin-top: 16px; color: #c4c9df; font-size: 12px; }
+  .codeHint + pre { margin-top: 6px; }
+  .tableWrap::before { content: 'Scroll horizontally to see all columns →'; display: block; position: sticky; left: 0; width: max-content; padding: 8px 10px; color: #c4c9df; font-size: 12px; }
+}
