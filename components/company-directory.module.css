@@ -76,7 +76,7 @@
 .questions li { padding: 12px 0 0 4px; }
 .questions li::marker { color: #c4adfa; font: 12px var(--mono); }
 .links { display: grid; }
-.links a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; gap: 8px; border-bottom: 1px solid #39394f; color: #d6c5ff; }
+.links a, .links > span { display: flex; align-items: center; justify-content: space-between; min-height: 44px; gap: 8px; border-bottom: 1px solid #39394f; color: #d6c5ff; }
 .signal { margin-top: 16px; border-left: 2px solid #8cd8cf; padding-left: 12px; }
 .signal .label { color: #8cd8cf; }
 .disclaimer { margin: 16px 0 0; color: var(--home-copy); font-size: 13px; }
@@ -128,3 +128,5 @@
   background: var(--home-card-hover);
   box-shadow: inset 3px 0 #a98be9, var(--home-card-hover-shadow);
 }
+
+.links > span { color: #c7c5d7; }
