@@ -46,3 +46,16 @@
   .edge[data-animate='true'][data-state='flow'] { stroke-dasharray: 100; animation: reveal-flow 650ms ease-out both; }
   @keyframes reveal-flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
 }
+
+.comparison { padding: 14px clamp(12px, 2.8vw, 28px); border-bottom: 1px solid var(--line); background: #111526; }
+.comparison summary { color: #e8dfff; font-size: 13px; font-weight: 650; cursor: pointer; }
+.comparison > p { margin: 8px 0 12px; color: #c4c9df; font-size: 12px; line-height: 1.5; }
+.comparisonGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 8px; }
+.comparisonCard { min-width: 0; padding: 12px; border: 1px solid #3d4a68; border-radius: 9px; background: #151b2e; }
+.comparisonCard[data-current] { border-color: #78edde; }
+.comparisonCard h3 { margin: 0 0 8px; color: #f0edff; font-size: 13px; }
+.comparisonCard p { margin: 7px 0; color: #c4c9df; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+.comparisonCard p strong { color: #ded7ff; }
+.comparisonCard button { min-height: 36px; margin-top: 5px; padding: 6px 10px; border: 1px solid #8c80c7; border-radius: 6px; background: #24213c; color: #f1edff; cursor: pointer; font-size: 12px; }
+.comparisonCard button[aria-pressed='true'] { border-color: #78edde; background: #173139; }
+.comparison :is(summary, button):focus-visible { outline: 2px solid #d6caff; outline-offset: 3px; }
