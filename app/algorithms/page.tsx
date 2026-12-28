@@ -1,10 +1,6 @@
-import "./algorithms.css";
-import type { Metadata } from "next";
-import { Shell } from "@/components/site";
-import AlgorithmLab from "@/components/algorithm-lab";
+import { notFound } from "next/navigation";
 
-export const metadata: Metadata = { title: "Algorithms" };
-
+// Keep the Algorithms implementation available for a future release.
 export default function AlgorithmsPage() {
-  return <Shell><AlgorithmLab /></Shell>;
+  notFound();
 }
