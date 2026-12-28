@@ -70,7 +70,7 @@ export default function InternetLesson({ topic }: { topic: AcademyTopic }) {
         <article id="article" className={styles.article} aria-labelledby="article-title">
           <h2 id="article-title">From address bar to web page</h2>
           <p>The internet is a network of networks. Your home or mobile network connects to an internet provider, which exchanges traffic with other networks. The web runs on top of that infrastructure. Your browser uses Hypertext Transfer Protocol (HTTP), the rules for requesting and delivering web resources, to ask for a document.</p>
-          <p>Each part of a fresh visit answers a different question. The Domain Name System (DNS) looks up an address for the site’s name. Internet Protocol (IP) gives each packet a destination address, and routers use it to move the packet toward the site. The transport carries data between programs, and Transport Layer Security (TLS) encrypts the conversation and helps the browser verify the server’s identity. HTTP gives the data meaning, such as a request for the home page. Finally, the browser turns the response and its linked resources into something you can see and use.</p>
+          <p>For example, after you type google.com, the browser resolves the name, connects to a suitable endpoint, requests the page, and renders the response and its resources; caches and existing connections can skip some steps. Each part of a fresh visit answers a different question. The Domain Name System (DNS) looks up an address for the site’s name. Internet Protocol (IP) gives each packet a destination address, and routers use it to move the packet toward the site. The transport carries data between programs, and Transport Layer Security (TLS) encrypts the conversation and helps the browser verify the server’s identity. HTTP gives the data meaning, such as a request for the home page. Finally, the browser turns the response and its linked resources into something you can see and use.</p>
           <p>The request journey above follows one simplified fresh visit. Real browsers often do work in parallel, reuse connections, and serve resources from a cache. Understanding the fresh path makes it easier to see which parts a repeat visit can skip.</p>
 
           <section id="address">
@@ -84,6 +84,7 @@ export default function InternetLesson({ topic }: { topic: AcademyTopic }) {
               <li><code>#dns</code> is a client-side fragment. Once the document is available, the browser can jump to the matching heading. The HTTP request leaves the fragment out.</li>
             </ul>
 
+            <p>IP addresses identify network interfaces so packets can be routed to them. IPv4 uses 32-bit addresses, commonly written as four decimal numbers; IPv6 uses 128-bit addresses, written in hexadecimal groups, and provides a much larger address space. A domain name is easier for people to use and can point to different addresses as a service changes.</p>
             <h4>Follow a DNS cache miss</h4>
             <p>The browser first needs an address it can connect to. A browser or operating-system cache may already hold a usable answer. On a local miss, the browser or OS asks a recursive resolver. The resolver often has an answer from a previous lookup. When it has to start from scratch for <code>example.com</code>, the exchange works in four stages.</p>
             <ol>
