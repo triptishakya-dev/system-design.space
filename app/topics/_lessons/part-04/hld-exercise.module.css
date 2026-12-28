@@ -1,0 +1,11 @@
+.path { margin-top: 15px; padding: 14px; border: 1px solid #3d4a68; border-radius: 10px; background: #0c1322; }
+.label { display: block; margin-bottom: 10px; color: #bcb1ff; font: 600 10px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.route { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.endpoint { display: inline-flex; align-items: center; min-height: 39px; padding: 7px 10px; border: 1px solid #548e90; border-radius: 7px; background: #173139; color: #f2fffd; font-size: 13px; font-weight: 650; }
+.link { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 7px; color: #bcb1ff; font-size: 13px; }
+.arrow { color: #78edde; font-size: 21px; line-height: 1; }
+.link[data-state='blocked'] .arrow { color: #ffb0bd; }
+.note { margin: 10px 0 0; color: #c4c9df; font-size: 13px; line-height: 1.55; }
+
+.example { margin: 8px 0 0; color: #a9f3e8; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+.example code { font-family: var(--mono); }
