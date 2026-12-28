@@ -1,0 +1,17 @@
+.diagram { padding: 18px clamp(12px, 2.8vw, 28px); border-block: 1px solid var(--line); background: #101526; }
+.diagramLabel { margin: 0 0 12px; color: var(--copy); font-size: 13px; }
+.nodes { display: flex; justify-content: center; align-items: stretch; gap: 8px; flex-wrap: wrap; }
+.node { flex: 1 1 145px; max-width: 230px; min-height: 90px; border: 1px solid #444c6d; border-radius: 10px; padding: 12px; background: #191e32; color: #efedff; cursor: pointer; text-align: left; }
+.node:hover, .node[aria-pressed="true"] { border-color: #bcb1ff; }
+.node:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
+.node[data-active="true"] { border-color: #78edde; background: #173139; box-shadow: inset 0 0 0 1px #78edde33; }
+.node strong, .node small { display: block; }
+.node strong { font-size: 14px; line-height: 1.3; }
+.node small { margin-top: 8px; color: #aeb9d5; font-size: 11px; }
+.node[data-active="true"] small { color: #a9f3e8; }
+.info { margin: 14px 0 0; color: #d9dcef; font-size: 14px; line-height: 1.55; }
+.insight { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.insight > div { border: 1px solid var(--line); border-radius: 9px; padding: 12px; background: #101526; }
+.insight strong { display: block; color: #bcb1ff; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; }
+.insight p { margin: 5px 0 0 !important; font-size: 14px; }
+@media (max-width: 600px) { .nodes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .node { max-width: none; min-width: 0; } .insight { grid-template-columns: 1fr; } }
