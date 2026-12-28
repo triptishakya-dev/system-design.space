@@ -92,3 +92,5 @@
 @media (prefers-reduced-motion: reduce) {
   :is(.categories, .topic, .path, .guides) { transition: none; transform: none; }
 }
+
+.curriculumGroup { scroll-margin-top: 110px; }
