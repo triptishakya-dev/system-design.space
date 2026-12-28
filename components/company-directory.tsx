@@ -14,7 +14,7 @@ import styles from "./company-directory.module.css";
 const difficultyNames = { EASY: "Easy", MED: "Medium", HARD: "Hard" };
 
 function topicHref(topic: string) {
-  if (/algorithm|graph|coding/i.test(topic)) return "/algorithms";
+  if (/algorithm|graph|coding/i.test(topic)) return null;
   if (/load balanc/i.test(topic)) return "/topics/load-balancing";
   return "/academy";
 }
@@ -138,14 +138,14 @@ export default function CompanyDirectory() {
               <ol className={styles.questions}>{selected.questions.map(question => <li key={question}>{question}</li>)}</ol>
             </section>
             <section className={styles.panel}><div className={styles.panelTitle}><h3>Focused prep</h3></div>
-              <div className={styles.links}>{selected.topics.map(topic => <Link key={topic} href={topicHref(topic)}>{topic}<NavSymbol name="arrow"/></Link>)}</div>
+              <div className={styles.links}>{selected.topics.map(topic => { const href = topicHref(topic); return href ? <Link key={topic} href={href}>{topic}<NavSymbol name="arrow"/></Link> : <span key={topic}>{topic}</span>; })}</div>
               <div className={styles.signal}><span className={styles.label}>What to show</span><p>{selected.signal}</p></div>
             </section>
           </aside>
         </div>
         <p className={styles.disclaimer}>Sample practice guide for learning. Interview rounds and expectations vary by role, level, team, and location.</p>
       </section>}
-      <section className={styles.closing}><div><h2>Prep with purpose</h2><p>Use the round map as a starting point. Practice explaining your assumptions, choices, and trade-offs out loud.</p></div><Link href="/algorithms">Explore algorithms <NavSymbol name="arrow"/></Link></section>
+      <section className={styles.closing}><div><h2>Prep with purpose</h2><p>Use the round map as a starting point. Practice explaining your assumptions, choices, and trade-offs out loud.</p></div><Link href="/academy">Explore system design <NavSymbol name="arrow"/></Link></section>
     </div>
     <HomeChatbot/>
   </div>;
