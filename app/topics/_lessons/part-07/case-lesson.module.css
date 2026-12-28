@@ -1,0 +1,5 @@
+.architecture { margin: 0 0 34px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: clamp(14px, 2.5vw, 22px); }
+.architecture figcaption { color: #f4f2ff; font-size: 19px; font-weight: 650; margin-bottom: 10px; }
+.architecture p { margin: 0 0 10px; color: var(--copy); }
+.architecture pre { margin: 0; padding: 14px; overflow-x: auto; border-radius: 8px; background: #0c1322; color: #a9f3e8; font: 12px/1.8 var(--mono); white-space: pre; }
+.architecture pre:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
