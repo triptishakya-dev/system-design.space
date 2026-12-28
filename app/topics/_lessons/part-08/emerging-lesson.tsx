@@ -8,6 +8,7 @@ import diagram from '../part-07/case-lesson.module.css';
 import DistributedExercise from '../part-05/distributed-exercise';
 import { coreLessons } from './emerging-core';
 import { dataLessons } from './emerging-data';
+import { additionalScenarios } from './emerging-scenarios';
 
 const lessons = { ...coreLessons, ...dataLessons };
 const related: Partial<Record<TopicSlug, TopicSlug[]>> = {
@@ -24,7 +25,8 @@ const related: Partial<Record<TopicSlug, TopicSlug[]>> = {
 };
 export default function EmergingLesson({ topic }: { topic: AcademyTopic }) {
   const lesson = lessons[topic.slug];
-  const snapshots = Object.fromEntries(lesson.scenarios.map(scenario => [scenario.name, scenario.steps.map(step => step.snapshot)]));
+  const scenarios = [...lesson.scenarios, additionalScenarios[topic.slug]];
+  const snapshots = Object.fromEntries(scenarios.map(scenario => [scenario.name, scenario.steps.map(step => step.snapshot)]));
   const sections: [string,string][] = [['exercise', 'Interactive design'], ['architecture', 'Architecture'], ...lesson.sections.map((section,i):[string,string] => [`section-${i+1}`, section.title]), ['interview','Interview questions'], ['suggested','Suggested topics']];
-  return <div className={`lesson-page ${styles.page}`}><div className={styles.hero}><div className={styles.wrap}><TopicBreadcrumb topic={topic}/><header className={styles.intro}><h1>{topic.title}</h1><p>{lesson.intro}</p></header><DistributedExercise key={topic.slug} scenarios={lesson.scenarios} snapshots={snapshots} title="Explore the architecture" showStateHeading showJourneyHistory/></div></div><div className={`${styles.wrap} ${styles.readingLayout}`}><LessonContents sections={sections}/><div><article className={styles.article} aria-label={topic.title}><section id="architecture"><figure className={diagram.architecture}><figcaption>Illustrative architecture</figcaption><p>Follow the components and interactions in this teaching example.</p><pre tabIndex={0} aria-label="Illustrative architecture diagram">{lesson.diagram}</pre></figure></section>{lesson.sections.map((section,i) => <section id={`section-${i+1}`} key={section.title}><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</section>)}</article><InterviewQuestions questions={lesson.questions}/><SuggestedTopics slugs={related[topic.slug] ?? []}/></div></div></div>;
+  return <div className={`lesson-page ${styles.page}`}><div className={styles.hero}><div className={styles.wrap}><TopicBreadcrumb topic={topic}/><header className={styles.intro}><h1>{topic.title}</h1><p>{lesson.intro}</p></header><DistributedExercise key={topic.slug} scenarios={scenarios} snapshots={snapshots} title="Explore the architecture" showStateHeading showJourneyHistory showScenarioComparison/></div></div><div className={`${styles.wrap} ${styles.readingLayout}`}><LessonContents sections={sections}/><div><article className={styles.article} aria-label={topic.title}><section id="architecture"><figure className={diagram.architecture}><figcaption>Illustrative architecture</figcaption><p>Follow the components and interactions in this teaching example.</p><pre tabIndex={0} aria-label="Illustrative architecture diagram">{lesson.diagram}</pre></figure></section>{lesson.sections.map((section,i) => <section id={`section-${i+1}`} key={section.title}><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</section>)}</article><InterviewQuestions questions={lesson.questions}/><SuggestedTopics slugs={related[topic.slug] ?? []}/></div></div></div>;
 }
