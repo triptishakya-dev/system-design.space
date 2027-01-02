@@ -2,7 +2,7 @@ import { pageMetadata, BreadcrumbData } from "@/lib/seo";
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import { site } from "@/data/site";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { notFound } from "next/navigation";
 import hero from "@/components/home-hero.module.css";
 import { HomeChatbot } from "@/components/home-chatbot";
