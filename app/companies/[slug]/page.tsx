@@ -2,7 +2,7 @@ import { pageMetadata, BreadcrumbData } from "@/lib/seo";
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/navigation-link';
 import { Shell } from '@/components/site';
 import { companyPrep } from '@/data/companies';
 import { companyGuides } from '@/data/company-guides';
