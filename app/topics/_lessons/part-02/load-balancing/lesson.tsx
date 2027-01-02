@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { academyTopics } from "@/data/system-design-curriculum";
 import { HomeChatbot } from "@/components/home-chatbot";
 import { Shell } from "@/components/site";
