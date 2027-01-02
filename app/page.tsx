@@ -6,7 +6,7 @@ import styles from "./home-sections.module.css";
 import { NavSymbol } from "@/components/nav-symbol";
 import categoryStyles from "./home-categories.module.css";
 import HomeHero from "@/components/home-hero";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { Shell } from "@/components/site";
 import { HomeChatbot } from "@/components/home-chatbot";
 import { ReelsShowcase } from "@/components/reels-gallery";
