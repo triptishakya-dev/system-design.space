@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/navigation-link';
 import type { AcademyTopic, TopicSlug } from '@/data/system-design-curriculum';
 import { introductionOrbLesson } from '@/data/orb-lessons';
 import { HomeChatbot } from '@/components/home-chatbot';
