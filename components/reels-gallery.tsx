@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { NavSymbol } from "./nav-symbol";
 import styles from "./reels-showcase.module.css";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { reels, type Reel } from "@/components/reels-data";
 
 export function PlatformMark({ platform }: { platform: Reel["platform"] }) {
