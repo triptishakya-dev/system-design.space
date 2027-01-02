@@ -20,6 +20,23 @@
 # production
 /build
 
+# Generated reel assets, voiceovers, and animation plans
+/output/reels/
+
+# Local audio and video files
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+
 # misc
 .DS_Store
 *.pem
