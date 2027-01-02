@@ -1,5 +1,5 @@
 import { HeroSocialLinks } from "@/components/hero-social-links";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import styles from "./home-hero.module.css";
 
 const paths = {
