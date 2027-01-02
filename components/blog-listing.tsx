@@ -2,7 +2,7 @@
 
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import { site } from "@/data/site";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { useEffect, useRef, useState } from "react";
 import { ReelsShowcase } from "./reels-gallery";
 import { HomeChatbot } from "./home-chatbot";
