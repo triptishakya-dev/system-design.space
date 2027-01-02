@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { site } from "@/data/site";
 import { HeroSocialLinks } from "./hero-social-links";
 import { StratumMark } from "./nav-symbol";
