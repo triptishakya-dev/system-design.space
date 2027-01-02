@@ -4,7 +4,7 @@ import BlogExercise from '../_components/blog-exercise';
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import { site } from "@/data/site";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import journal from "@/components/blog-listing.module.css";
 import hero from "@/components/home-hero.module.css";
 import { HomeChatbot, OrbPrompt } from "@/components/home-chatbot";
