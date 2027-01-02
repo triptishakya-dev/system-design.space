@@ -3,7 +3,7 @@
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { HomeChatbot } from "./home-chatbot";
 import hero from "./home-hero.module.css";
 
