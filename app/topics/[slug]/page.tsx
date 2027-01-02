@@ -1,7 +1,7 @@
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { Shell } from "@/components/site";
 import { NavSymbol } from "@/components/nav-symbol";
 import { academyTopics, type AcademyTopic } from "@/data/system-design-curriculum";
