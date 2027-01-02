@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/navigation-link';
 import { Shell } from '@/components/site';
 import { BreadcrumbData, pageMetadata } from '@/lib/seo';
 import styles from '@/app/topics/_lessons/lesson.module.css';
