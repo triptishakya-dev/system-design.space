@@ -1,5 +1,5 @@
 import { ArticleData, BreadcrumbData } from "@/lib/seo";
-import Link from 'next/link';
+import Link from '@/components/navigation-link';
 import type { ReactNode } from 'react';
 import { Shell } from '@/components/site';
 import { HomeChatbot } from '@/components/home-chatbot';
