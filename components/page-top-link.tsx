@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import type { ComponentProps } from "react";
 
 // Next handles the top fragment on route changes. Re-selecting the exact URL
