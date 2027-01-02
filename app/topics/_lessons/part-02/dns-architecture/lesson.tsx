@@ -1,7 +1,7 @@
 import type { AcademyTopic } from "@/data/system-design-curriculum";
 import { HomeChatbot } from "@/components/home-chatbot";
 import { dnsOrbLesson } from "@/data/orb-lessons";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import LessonOrb, { LessonOrbProvider } from "../../lesson-orb";
 import LessonContents from "../../lesson-contents";
 import InterviewQuestions from "../../interview-questions";
