@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { academyTopics, type TopicSlug } from "@/data/system-design-curriculum";
 import styles from "./lesson.module.css";
 
