@@ -1,7 +1,7 @@
 "use client";
 
 import { HeroSocialLinks } from "@/components/hero-social-links";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { useEffect, useRef, useState } from "react";
 
 import { NavSymbol } from "./nav-symbol";
