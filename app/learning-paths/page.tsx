@@ -1,7 +1,7 @@
 import { pageMetadata } from "@/lib/seo";
 import { HeroSocialLinks } from "@/components/hero-social-links";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import hero from "@/components/home-hero.module.css";
 import { HomeChatbot } from "@/components/home-chatbot";
 import { NavSymbol } from "@/components/nav-symbol";
