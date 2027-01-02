@@ -1,0 +1,43 @@
+.page { min-height: 80vh; background: radial-gradient(ellipse at 80% 0%, #211b3b 0, transparent 45%), #080a15; }
+.wrap { max-width: var(--home-width); margin: 0 auto; padding: 48px var(--home-gutter) 100px; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.bar, .line, .icon, .reelPoster, .canvasNodes span, .toolbar span { display: block; background: linear-gradient(100deg, #202437 20%, #303149 45%, #202437 70%); background-size: 220% 100%; border-radius: 6px; animation: shimmer 2s ease-in-out infinite; }
+.breadcrumb { width: 200px; max-width: 60%; height: 10px; margin-bottom: 44px; }
+.hero { display: flex; align-items: center; gap: 8%; padding: 30px 0 58px; }
+.heroCopy { flex: 1; min-width: 0; max-width: 760px; }
+.eyebrow { width: 150px; height: 10px; margin-bottom: 25px; }
+.title { width: 90%; height: clamp(32px, 4vw, 54px); margin-bottom: 12px; }
+.titleShort { width: 61%; height: clamp(32px, 4vw, 54px); margin-bottom: 25px; }
+.lines { display: grid; gap: 11px; width: 100%; }
+.line { width: 100%; height: 12px; }
+.line:nth-child(2n) { width: 86%; }
+.line:last-child { width: 65%; }
+.button { width: 145px; height: 43px; margin-top: 28px; border-radius: 9px; }
+.heroPanel, .detailPanel, .card, .sidebar, .playground { border: 1px solid #34394f; border-radius: 15px; background: #131626; }
+.heroPanel { flex: 1; min-height: 250px; padding: 32px; }
+.canvasNodes { display: flex; align-items: center; justify-content: space-around; gap: 18px; min-height: 150px; }
+.canvasNodes span { width: 23%; height: 55px; border-radius: 10px; }
+.section { padding-top: 38px; border-top: 1px solid #272c3d; }
+.sectionTitle { width: 220px; max-width: 70%; height: 25px; margin-bottom: 28px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { min-height: 200px; padding: 24px; }
+.reelsCards { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.reelCard { min-width: 0; min-height: 0; padding: 7px; }
+.reelPoster { width: 100%; aspect-ratio: 9 / 16; margin-bottom: 14px; border-radius: 10px; }
+.reelCard .lines { padding: 0 5px 12px; }
+.icon { width: 42px; height: 42px; margin-bottom: 26px; border-radius: 10px; }
+.detail { display: grid; grid-template-columns: minmax(180px, 240px) minmax(0, 1fr); gap: 38px; padding-top: 36px; border-top: 1px solid #272c3d; }
+.sidebar { align-self: start; padding: 24px; }
+.content { max-width: 850px; }
+.detailPanel { min-height: 170px; padding: 30px; margin: 32px 0; }
+.playground { min-height: 360px; overflow: hidden; }
+.toolbar { display: flex; gap: 12px; padding: 18px; border-bottom: 1px solid #34394f; }
+.toolbar span { width: 70px; height: 25px; }
+.playground .canvasNodes { min-height: 280px; }
+@keyframes shimmer { to { background-position: -220% 0; } }
+@media (prefers-reduced-motion: reduce) { .bar, .line, .icon, .reelPoster, .canvasNodes span, .toolbar span { animation: none; } }
+@media (max-width: 1100px) { .reelsCards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .reelsCards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .wrap { padding-top: 30px; padding-bottom: 70px; } .hero { padding: 20px 0 40px; } .heroPanel { display: none; } .detail { grid-template-columns: 1fr; gap: 24px; } .sidebar { display: none; } .cards { grid-template-columns: 1fr; } .card { min-height: 165px; } .breadcrumb { margin-bottom: 28px; } }
+@media (max-width: 700px) { .reelsCards { grid-template-columns: repeat(3, minmax(0, 1fr)); } .reelCard { min-height: 0; } }
+@media (max-width: 620px) { .reelsCards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
