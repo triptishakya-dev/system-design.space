@@ -4,7 +4,7 @@ import { HeroSocialLinks } from "@/components/hero-social-links";
 import { site } from "@/data/site";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { companyPrep, companyTracks, type CompanyPrep } from "@/data/companies";
 import { HomeChatbot } from "./home-chatbot";
 import { NavSymbol } from "./nav-symbol";
