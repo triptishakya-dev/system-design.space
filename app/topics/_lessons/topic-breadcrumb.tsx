@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/navigation-link";
 import { BreadcrumbData } from "@/lib/seo";
 import { curriculumParts } from "@/data/system-design-curriculum";
 import type { AcademyTopic } from "@/data/system-design-curriculum";
